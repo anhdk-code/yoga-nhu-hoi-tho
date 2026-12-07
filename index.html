@@ -1,0 +1,1217 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yoga Như Hơi Thở</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@700&text=%E6%81%AF%E5%BF%83%E9%9D%99&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@500&text=%E0%A5%90&display=swap">
+<style>
+/* VOICE: trầm mặc, lắng đọng, ân cần — như một người bạn cùng tuổi chỉ dẫn.
+   IDEA: cuốn sổ tay tập luyện đóng gáy, trang giấy dó, con dấu son "息" (hơi thở).
+   PICTURE: phong cảnh thủy mặc núi – hồ – biển, người trung niên Việt ngồi tĩnh lặng; hình vẽ từng bước tập.
+   COLOUR & TYPE: xanh rêu đậm chủ đạo, giấy dó, vàng nghệ (Ấn Độ), son đỏ con dấu (Trung Hoa). Lora + Be Vietnam Pro.
+   LAYOUT: dải rêu tràn mép, nội dung 1180px, mỗi bước tập: hình bên trái – lời bên phải, xếp chồng trên điện thoại. */
+:root{color-scheme:light dark;--bg:light-dark(#f4f0e4,#12170f);--card:light-dark(#fffcf3,#1a2116);--ink:light-dark(#1e2819,#ebe6d4);--mut:light-dark(#5d6653,#a7ad98);--line:light-dark(#dcd4bd,#313b2a);--moss:light-dark(#33432a,#1f2b19);--moss2:light-dark(#4b5e3b,#3b4c30);--paper:#f4f0e4;--gold:light-dark(#a8822f,#d4b25e);--seal:light-dark(#a3372a,#d4644f);--soft:light-dark(#e9e3cf,#232c1d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Lora,Georgia,serif;font-weight:600;line-height:1.15;text-wrap:balance;margin:0 0 .5em}
+h2{font-size:clamp(28px,3.4vw,40px)}h3{font-size:21px}
+a{color:inherit}p{margin:0 0 1em;max-width:68ch}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 20px;border-radius:999px;border:1.5px solid currentColor;background:none;color:inherit;font:600 15.5px "Be Vietnam Pro",sans-serif;text-decoration:none;cursor:pointer}
+.btn.fill{background:var(--gold);border-color:var(--gold);color:#1b1f14}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.seal{font-family:"Noto Serif SC",serif;color:#fff;background:var(--seal);display:inline-grid;place-items:center;border-radius:4px;font-weight:700}
+.kicker{font-size:14px;color:var(--gold);font-weight:600;margin:0 0 6px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--seal)"/></marker>
+<path id="petal" d="M0 0C14 -18 14 -46 0 -64C-14 -46 -14 -18 0 0Z"/>
+</defs></svg>
+
+<style>
+.top{background:var(--moss);color:var(--paper);position:sticky;top:0;z-index:20;border-bottom:1px solid #ffffff1a}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:10px max(5vw,16px)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 19px Lora,serif;margin-right:auto}
+.brand .seal{width:34px;height:34px;font-size:21px}
+.nav{display:flex;flex-wrap:wrap;gap:2px 4px}
+.nav a{padding:8px 11px;border-radius:8px;text-decoration:none;font-size:15px;opacity:.86}
+.nav a:hover{opacity:1;background:#ffffff14}.nav a.on{opacity:1;background:#ffffff1f;box-shadow:inset 0 -2px 0 var(--gold)}
+@media(max-width:600px){.nav{width:100%;overflow-x:auto;flex-wrap:nowrap}.nav a{flex:none}}
+</style>
+<header class="top"><div class="wrap">
+<a class="brand" href="#trang-chu"><span class="seal">息</span>Yoga Như Hơi Thở</a>
+<nav class="nav" id="nav">
+<a href="#trang-chu">Trang chủ</a><a href="#benh">Cải thiện sức khỏe</a><a href="#dong-tac">Động tác</a><a href="#bai-tap">Bài tập 22 phút</a><a href="#coi-nguon">Cội nguồn</a><a href="#goc-nhin">Góc nhìn</a><a href="#an-toan">An toàn</a><a href="#dung-cu">Dụng cụ</a><a href="#cua-hang">Cửa hàng</a>
+</nav></div></header>
+
+<main id="v-home">
+<style>
+.hero{position:relative;background:var(--moss);color:var(--paper);overflow:hidden;min-height:min(86vh,720px);display:grid;align-items:end}
+.hero .scene{position:absolute;inset:0;width:100%;height:100%}
+.ail{position:absolute;right:7px;bottom:5px;z-index:2;font-size:10.5px;line-height:1.3;color:#fff;opacity:.55;text-shadow:0 0 3px #0009;pointer-events:none;font-family:'Be Vietnam Pro',sans-serif}
+.ailbl{position:absolute;right:10px;bottom:7px;z-index:2;font-size:11px;color:#fff;opacity:.55;text-shadow:0 0 3px #0009}
+.hero .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,#1b2414e8 0%,#1b2414a8 42%,#1b241410 72%),linear-gradient(180deg,#1b241499 0%,#1b241400 30%,#1b241400 70%,#1b2414 100%)}
+.hero .txt{position:relative;padding:clamp(32px,6vw,80px) max(5vw,16px);max-width:1180px;margin:0 auto;width:100%}
+.hero h1{font-size:clamp(38px,6vw,64px);line-height:1.04;max-width:13ch;margin-bottom:16px}
+.hero .om{font-family:"Noto Serif Devanagari",serif;color:var(--gold);font-size:30px;line-height:1}
+.hero p.lede{font-size:clamp(17px,1.7vw,19.5px);max-width:52ch;opacity:.93}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.breath{position:absolute;right:max(5vw,16px);top:clamp(24px,5vw,56px);display:grid;justify-items:center;gap:8px;width:170px;text-align:center}
+.breath button{all:unset;cursor:pointer;width:150px;height:150px;border-radius:50%;display:grid;place-items:center;position:relative}
+.breath .rg{position:absolute;inset:0;border-radius:50%;border:1.5px solid #d4b25e88;animation:br 10s ease-in-out infinite}
+.breath .rg:nth-child(2){inset:18px;border-color:#d4b25ecc;animation-delay:.15s}
+.breath .rg:nth-child(3){inset:36px;background:#d4b25e2e;border-color:#d4b25e}
+.breath b{position:relative;font:500 15px Lora,serif}
+.breath small{font-size:13px;opacity:.8}
+@keyframes br{0%,100%{transform:scale(.78)}40%{transform:scale(1)}}
+@media(max-width:700px){.breath{position:relative;right:auto;top:auto;margin:0 0 18px}}
+</style>
+<section class="hero">
+<svg class="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c3a24"/><stop offset=".55" stop-color="#6d7a58"/><stop offset="1" stop-color="#a9ab88"/></linearGradient>
+<linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8d9674"/><stop offset="1" stop-color="#2f3d27"/></linearGradient>
+<filter id="blur"><feGaussianBlur stdDeviation="6"/></filter></defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<circle cx="1180" cy="250" r="70" fill="#c9553f" opacity=".85"/>
+<path d="M0 470 Q120 360 230 420 T470 380 Q600 300 720 400 T980 360 Q1120 280 1260 380 T1600 350 V620 H0Z" fill="#5c6a4a" opacity=".55" filter="url(#blur)"/>
+<path d="M0 540 Q160 420 300 500 Q380 450 450 470 Q560 360 690 480 Q800 430 900 470 Q1040 390 1160 490 Q1290 420 1400 470 Q1500 430 1600 460 V650 H0Z" fill="#43523a" opacity=".8"/>
+<path d="M0 600 Q140 520 260 580 Q420 500 560 590 Q700 540 820 600 Q980 520 1120 600 Q1260 550 1400 590 Q1500 560 1600 580 V660 H0Z" fill="#2c3a24"/>
+<rect y="640" width="1600" height="260" fill="url(#lake)"/>
+<path d="M0 640 Q140 700 260 660 Q420 720 560 650 Q700 690 820 645 Q980 710 1120 650 Q1260 690 1400 652 Q1500 680 1600 645 V640H0Z" fill="#2c3a24" opacity=".45"/>
+<g stroke="#d9d6bd" stroke-opacity=".25" stroke-width="2"><path d="M300 700h180M900 730h240M520 780h140M1200 790h200M80 760h120"/></g>
+<g transform="translate(1040 640)"><path d="M-160 0 Q-60 -40 40 -20 Q120 -30 200 0Z" fill="#1d2716"/>
+<g fill="#1a2213"><circle cx="20" cy="-150" r="17"/><path d="M-12 -132 Q20 -140 52 -132 L62 -70 Q20 -62 -22 -70Z"/><path d="M-50 -40 Q20 -78 90 -40 Q60 -26 20 -28 Q-20 -26 -50 -40Z"/><path d="M-20 -110 Q-46 -84 -30 -54 L-16 -56 Q-26 -80 -6 -102Z"/><path d="M60 -110 Q86 -84 70 -54 L56 -56 Q66 -80 46 -102Z"/></g>
+<path d="M110 -26 L150 -62 L190 -26Z" fill="#c8b37a" opacity=".9"/><path d="M118 -30 L150 -58 L182 -30" stroke="#8a7a4c" fill="none" stroke-width="2"/></g>
+<g stroke="#c9c7ad" stroke-opacity=".35" fill="none" stroke-width="2.5"><path d="M380 210q12-10 24 0q12-10 24 0"/><path d="M440 250q9-7 18 0q9-7 18 0"/></g>
+</svg>
+<img class="photo" src="img/hero.jpg" alt="" onerror="this.remove()">
+<div class="shade"></div>
+<span class="ailbl">Ảnh do AI tạo</span>
+<div class="breath"><button id="breathBtn" aria-label="Thở cùng vòng sen"><span class="rg"></span><span class="rg"></span><span class="rg"></span><b id="breathLbl">Thở cùng tôi</b></button><small id="breathSub">Hít 4 nhịp – thở ra 6 nhịp</small></div>
+<div class="txt">
+<div class="om" aria-hidden="true">ॐ</div>
+<h1>Yoga tự nhiên như hơi thở</h1>
+<p class="lede">Sổ tay tập yoga dành cho người trung niên đang mang trong mình những nỗi đau của tuổi tác: lưng mỏi, cổ cứng, đầu choáng, huyết áp, đường huyết. Ở đây không có tư thế để trầm trồ. Chỉ có những động tác hiền lành, hiểu vì sao mà tập, và hình vẽ từng bước để làm theo.</p>
+<div class="acts"><a class="btn fill" href="#benh">Tập yoga nâng cao sức khỏe</a><a class="btn" href="#bai-tap">Bài tập 22 phút mỗi sáng</a></div>
+</div>
+</section>
+
+<style>
+.intro{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,72px);align-items:start}
+.intro blockquote{margin:0;font:italic 500 clamp(20px,2.2vw,25px)/1.5 Lora,serif;border-left:3px solid var(--seal);padding-left:22px}
+.intro .who{font-size:15px;color:var(--mut);margin-top:16px}
+@media(max-width:800px){.intro{grid-template-columns:1fr}}
+.pill3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.pill3 div{border-top:2px solid var(--gold);padding-top:14px}
+.pill3 b{font:600 19px Lora,serif;display:block;margin-bottom:4px}
+@media(max-width:720px){.pill3{grid-template-columns:1fr}}
+</style>
+<section class="band"><div class="wrap">
+<div class="intro">
+<div>
+<p class="kicker">Lời ngỏ</p>
+<h2>Không cần dẻo. Chỉ cần đúng, và đều đặn.</h2>
+<p>Đến tuổi trung niên, ta thường tìm đến yoga khi cơ thể đã lên tiếng: một cơn đau lưng không dứt, những lần đứng dậy thấy tối sầm mắt, lời dặn của bác sĩ về huyết áp, đường huyết. Rồi ta lên mạng và thấy những tư thế uốn cong như cánh cung, trồng chuối bằng đầu… và nghĩ yoga không dành cho mình — hoặc tệ hơn, cố làm theo và bị thương.</p>
+<p>Trang này đi con đường ngược lại. Mỗi động tác đều được giải thích <b>cơ thể đang làm gì, vì sao nó giúp</b>, rồi mới hướng dẫn từng bước có hình vẽ. Bạn đang muốn chăm sóc vấn đề sức khỏe nào thì vào đúng mục ấy để tập. Yoga ở đây giúp nâng cao và cải thiện sức khỏe, đồng hành cùng việc điều trị của bác sĩ, chứ không thay thế việc chữa bệnh.</p>
+</div>
+<div>
+<blockquote>“Sthira sukham āsanam” — Tư thế phải vững vàng và an lạc.</blockquote>
+<p class="who">Kinh Yoga (Yoga Sutra) của Patanjali, câu II.46. Vững vàng và an lạc — chứ không phải khó và đẹp — là thước đo của một tư thế đúng.</p>
+</div>
+</div>
+<div class="pill3">
+<div><b>Hiểu rồi mới tập</b>Mỗi động tác bắt đầu bằng hiện tượng trong cơ thể — cơ, khớp, mạch máu, thần kinh.</div>
+<div><b>Vững trước, dẻo sau</b>Ưu tiên sức mạnh, thăng bằng và hơi thở. Độ dẻo là phần thưởng đến muộn.</div>
+<div><b>Mỗi bước một hình</b>Nhìn hình mà làm theo, mũi tên đỏ chỉ hướng chuyển động.</div>
+</div>
+</div></section>
+
+<style>
+.galrow{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px max(5vw,16px) 12px;scrollbar-width:thin}
+.gi{flex:none;width:min(80vw,560px);margin:0;scroll-snap-align:start;min-width:0}
+.gi .ph{aspect-ratio:16/9;border-radius:14px}
+.gi figcaption{padding:10px 2px;font-size:15.5px;color:var(--mut)}.gi figcaption b{display:block;font:600 19px Lora,serif;color:var(--ink)}
+.galnav{display:flex;gap:10px}
+</style>
+<section style="padding:clamp(28px,4vw,56px) 0"><div class="wrap" style="padding:0 max(5vw,16px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px"><div><p class="kicker">Thiên nhiên</p><h2 style="margin:0">Trở về với nhịp thở của đất trời</h2></div><div class="galnav"><button class="btn" id="galP" aria-label="Ảnh trước">←</button><button class="btn" id="galN" aria-label="Ảnh sau">→</button></div></div>
+<div class="galrow" id="gal" tabindex="0" style="margin-top:18px"></div></section>
+
+<style>
+.ill{background:var(--moss);color:var(--paper)}
+.ill .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.ill a.tile{display:block;text-decoration:none;border:1px solid #ffffff26;border-radius:14px;overflow:hidden;background:#ffffff0d;transition:transform .2s}
+.ill a.tile:hover{transform:translateY(-3px);border-color:var(--gold)}
+.tile .sc{display:block;aspect-ratio:16/7;width:100%}
+.tile .tt{padding:14px 16px 16px}
+.tile b{font:600 19px Lora,serif;display:block}
+.tile span{font-size:14.5px;opacity:.82}
+@media(max-width:900px){.ill .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.ill .grid{grid-template-columns:1fr}}
+</style>
+<section class="band ill"><div class="wrap">
+<p class="kicker">Cải thiện sức khỏe</p>
+<h2>Chăm sóc cơ thể theo từng vấn đề sức khỏe</h2>
+<p style="opacity:.88">Yoga giúp nâng cao và cải thiện sức khỏe, không thay thế việc chữa bệnh. Chọn đúng mục của mình: mỗi mục giải thích chuyện gì đang xảy ra trong cơ thể, điều cần tránh, khi nào phải đi khám ngay, và một bài tập riêng có hình từng bước.</p>
+<div class="grid" id="homeTiles"></div>
+</div></section>
+
+<style>
+.brz{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.brz .fg{max-width:420px}
+@media(max-width:760px){.brz{grid-template-columns:1fr}}
+</style>
+<section class="band"><div class="wrap brz">
+<div id="homeBreathFig"></div>
+<div>
+<p class="kicker">Bắt đầu từ hơi thở</p>
+<h2>Trước mọi tư thế là một hơi thở chậm</h2>
+<p>Khi lo âu, ta thở nông bằng ngực, vai gồng lên, tim đập nhanh. Khi thở chậm bằng bụng, và thở ra dài hơn hít vào, hệ thần kinh nhận tín hiệu “an toàn”: nhịp tim chậm lại, mạch máu giãn ra. Đó là lý do mọi buổi tập ở đây đều mở đầu bằng vài phút thở.</p>
+<p><b>Thước đo vàng:</b> nếu không còn thở đều được bằng mũi, bạn đang làm quá sức — hãy lùi lại một chút.</p>
+<a class="btn" href="#dt-ngoitho">Học cách thở bụng</a>
+</div>
+</div></section>
+</main>
+
+<main id="v-dyn" hidden></main>
+
+<style>
+footer{position:relative;color:#f4f0e4;font-size:15px;overflow:hidden;background:#1b2414}
+footer .fphoto{position:relative;min-height:clamp(360px,46vw,600px);display:flex;align-items:flex-start;justify-content:center}
+footer .fbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 22%}
+footer .fsh{position:absolute;inset:0;background:linear-gradient(180deg,#1b241480 0%,#1b241410 30%,#1b241400 60%,#1b2414 100%)}
+footer .fin{position:relative;max-width:1180px;margin:0 auto;padding:8px max(5vw,16px) 0}
+footer .fquote{position:relative;text-align:center;max-width:760px;padding:clamp(40px,6vw,80px) 16px 0}
+footer .lotus{width:120px;height:46px;display:block;margin:0 auto 14px;color:#e7c873;filter:drop-shadow(0 1px 6px #0008)}
+footer .fquote p{font:italic 500 clamp(21px,2.6vw,31px)/1.45 Lora,serif;margin:0 auto 10px;max-width:none;text-shadow:0 2px 14px #000a}
+footer .fquote small{opacity:.9;font-size:14.5px;text-shadow:0 1px 8px #000c}
+footer .fquote small{opacity:.75;font-size:14px}
+footer .fcols{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:clamp(22px,4vw,48px);padding:28px 0 36px;border-top:1px solid #d4b25e55}
+footer h4{font:600 17px Lora,serif;color:#e7c873;margin:0 0 12px}
+footer ul{list-style:none;margin:0;padding:0}footer li{margin:7px 0}
+footer a{color:#f4f0e4;text-decoration:none;opacity:.85}footer a:hover{opacity:1;color:#e7c873}
+footer .fbrand{display:flex;align-items:center;gap:12px;font:600 22px Lora,serif;margin-bottom:12px}
+footer .fbrand .seal{width:40px;height:40px;font-size:24px}
+footer .fdesc{opacity:.82;font-size:14.5px;max-width:38ch}
+footer .fcta{display:inline-flex;margin-top:14px;min-height:44px;align-items:center;padding:8px 18px;border-radius:999px;background:var(--gold);color:#1b1f14!important;font-weight:600;opacity:1!important}
+footer .fnote{display:flex;gap:16px;align-items:flex-start;max-width:860px;margin:0 auto;padding:26px 0 28px;border-top:1px solid #d4b25e55}
+footer .fnote .seal{flex:none;width:34px;height:34px;font-size:20px;margin-top:4px}
+footer .fnote p{margin:0;font:italic 500 17px/1.7 Lora,serif;opacity:.92;max-width:none}
+footer .fbot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;padding:14px 0 20px;border-top:1px solid #ffffff1a;font-size:12.5px;opacity:.6}
+footer .fbot p{margin:0;max-width:80ch}
+footer .fphoto .ail{bottom:auto;top:8px}
+@media(max-width:860px){footer .fcols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){footer .fcols{grid-template-columns:1fr}}
+/* dynamic views */
+.vhead{background:var(--moss);color:var(--paper);position:relative;overflow:hidden}
+.vhead .sc{position:absolute;inset:0;width:100%;height:100%;opacity:.95}
+.vhead .shade{position:absolute;inset:0;background:linear-gradient(90deg,#1b2414f0 0%,#1b2414b0 55%,#1b241440 100%)}
+.vhead .wrap{position:relative;padding:clamp(40px,6vw,84px) max(5vw,16px) clamp(32px,4vw,56px)}
+.vhead h1{font-size:clamp(32px,4.6vw,52px);max-width:18ch}
+.vhead p{opacity:.9;font-size:17.5px}
+.back{display:inline-block;margin-bottom:14px;font-size:15px;opacity:.85;text-decoration:none}
+.sa{font:italic 500 18px Lora,serif;color:var(--gold);margin:-4px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{border:1px solid currentColor;border-radius:999px;padding:4px 12px;font-size:14px;opacity:.9;background:none;color:inherit;font-family:inherit;cursor:pointer;min-height:36px}
+.chip.on{background:var(--gold);border-color:var(--gold);color:#1b1f14;opacity:1}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+@media(max-width:760px){.cols2{grid-template-columns:1fr}}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.box h3{margin-bottom:10px}
+.box ul{margin:0;padding-left:20px}.box li{margin:4px 0}
+.box.warn{border-color:var(--seal);border-width:1.5px}
+.box.warn h3{color:var(--seal)}
+.why{background:var(--soft);border-radius:14px;padding:22px 24px;border-left:4px solid var(--gold)}
+.why h3{font-size:18px;color:var(--gold)}
+.why p{margin:0;font-size:17px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.step{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:20px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 20px 12px 12px}
+.step .sf{background:var(--soft);border-radius:10px;padding:6px;color:var(--ink)}
+.step .n{font:600 15px Lora,serif;color:var(--seal);display:block;margin-bottom:2px}
+.step p{margin:0;font-size:17px}
+@media(max-width:600px){.step{grid-template-columns:1fr;padding:10px}.step .sf{max-width:340px}}
+.fg{width:100%;height:auto;display:block}
+.fg .bd{fill:none;stroke:currentColor;stroke-width:4.4;stroke-linecap:round;stroke-linejoin:round}
+.fg .far{opacity:.4}
+.fg .hd{fill:var(--soft)}
+.fg .mat{fill:var(--moss2);opacity:.55}
+.fg .pr{fill:none;stroke:#8a6f52;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+.fg .pk{fill:#c9a66b;stroke:#9c7c48;stroke-width:1.2}
+.fg .st{fill:none;stroke:var(--seal);stroke-width:2.4;stroke-dasharray:5 3}
+.fg .ar{fill:none;stroke:var(--seal);stroke-width:2.6;stroke-linecap:round}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.card{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 12px 16px;transition:border-color .2s}
+.card:hover{border-color:var(--gold)}
+.ph{position:relative;aspect-ratio:16/10;border-radius:10px;overflow:hidden;margin-bottom:10px;background:var(--soft)}.ph .sc{position:absolute;inset:0;width:100%;height:100%}
+.card .sf{background:var(--soft);border-radius:10px;padding:6px;margin-bottom:10px}
+.card b{font:600 18px Lora,serif;display:block;line-height:1.25}
+.card i{font:italic 14.5px Lora,serif;color:var(--gold)}
+.card small{display:block;color:var(--mut);font-size:14px;margin-top:4px}
+details.pz{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:12px}
+details.pz>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:16px;align-items:center;padding:10px 16px 10px 10px;min-height:64px}
+details.pz>summary::-webkit-details-marker{display:none}
+details.pz>summary .sf{background:var(--soft);border-radius:8px;padding:2px}
+details.pz>summary b{font:600 19px Lora,serif;display:block}
+details.pz>summary small{color:var(--mut);font-size:14.5px}
+details.pz>summary .num{font:600 26px Lora,serif;color:var(--seal);width:40px;text-align:center}
+details.pz[open]>summary{border-bottom:1px solid var(--line)}
+details.pz .inner{padding:16px}
+details.pz .note{background:var(--soft);border-left:3px solid var(--seal);padding:10px 14px;border-radius:8px;margin-bottom:14px;font-size:16px}
+.ev{font-size:15px;color:var(--mut);border-top:1px dashed var(--line);padding-top:10px;margin-top:12px}
+.tag{display:inline-block;font-size:13px;padding:2px 10px;border-radius:999px;background:var(--seal);color:#fff;font-weight:600}
+.bars .row{display:grid;grid-template-columns:110px minmax(0,1fr) 64px;gap:12px;align-items:center;margin:8px 0;font-size:15px}
+.bars .bar{height:14px;background:var(--soft);border-radius:7px;overflow:hidden}.bars .bar i{display:block;height:100%;background:var(--seal);border-radius:7px}
+.bars .row span:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.red{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.red .box b.alt{display:block;margin-top:8px;font-size:15px;color:var(--moss2)}
+.player{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px;align-items:start}
+.pl-main{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.pl-main .sf{background:var(--soft);border-radius:12px;padding:10px;max-width:520px;margin:0 auto}
+.pl-name{font:600 26px Lora,serif;margin:14px 0 2px;text-align:center}
+.pl-time{font:600 clamp(48px,8vw,72px)/1 Lora,serif;text-align:center;font-variant-numeric:tabular-nums;color:var(--seal);margin:8px 0}
+.pl-prog{height:6px;background:var(--soft);border-radius:3px;overflow:hidden;margin:8px 0 14px}.pl-prog i{display:block;height:100%;background:var(--gold);width:0}
+.pl-btns{display:flex;justify-content:center;flex-wrap:wrap;gap:10px}
+.pl-list{list-style:none;margin:0;padding:0;counter-reset:s}
+.pl-list li{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:10px;padding:10px 12px;border-radius:10px;cursor:pointer;align-items:center}
+.pl-list li::before{counter-increment:s;content:counter(s);font:600 16px Lora,serif;color:var(--mut)}
+.pl-list li.on{background:var(--soft)}.pl-list li.on::before{color:var(--seal)}
+.pl-list li span:last-child{color:var(--mut);font-variant-numeric:tabular-nums;white-space:nowrap}
+.pl-cues{font-size:15.5px;margin-top:12px}.pl-cues li{margin:3px 0}
+@media(max-width:820px){.player{grid-template-columns:1fr}}
+.eq{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.eq .box svg{width:100%;height:120px;display:block;margin-bottom:6px}
+.eq .ico{fill:var(--gold);fill-opacity:.25;stroke:var(--moss2);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.shop{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;background:var(--soft);border:1px dashed var(--gold);border-radius:14px;padding:16px 20px;margin-bottom:26px}
+.search{width:100%;max-width:380px;min-height:46px;font:16px "Be Vietnam Pro",sans-serif;padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+
+.cn-intro{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,5vw,64px);align-items:center}
+.cn-q{margin:0;padding:28px;border-radius:16px;background:var(--moss);color:#f4f0e4;text-align:center;font:italic 500 21px/1.5 Lora,serif}
+.cn-q span{display:block;font:500 26px "Noto Serif Devanagari",serif;color:#e7c873;margin-bottom:8px;font-style:normal}
+.cn-q b{display:block;font:600 15px "Be Vietnam Pro",sans-serif;letter-spacing:.02em;opacity:.8;margin-bottom:12px;font-style:normal}
+.cn-q small{display:block;font:13px "Be Vietnam Pro",sans-serif;opacity:.7;margin-top:12px;font-style:normal}
+.tl{list-style:none;margin:24px 0 0;padding:0 0 0 28px;border-left:2px solid var(--gold);display:grid;gap:22px}
+.tl li{position:relative}.tl li::before{content:"";position:absolute;left:-36px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--gold)}
+.tl-y{font:600 14px "Be Vietnam Pro",sans-serif;color:var(--seal)}.tl h3{margin:2px 0 4px}.tl p{margin:0}
+.bat{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-top:20px}
+.bat .box{position:relative}.bat-n{position:absolute;right:16px;top:12px;font:600 34px Lora,serif;color:var(--gold);opacity:.35}
+.cn-route{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);align-items:start}
+.cn-route p{opacity:.92}.route-fig{margin:0;position:sticky;top:90px}.route-fig svg{width:100%;height:auto}.route-fig figcaption{font-size:13px;opacity:.65;text-align:center}
+.tp{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-top:20px}
+.tp .box p{margin:0 0 10px;font-size:15.5px}.fit{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px}
+.fit.ok{background:#4b5e3b;color:#fff}.fit.warn{background:#c9a14a;color:#1b1f14}.fit.no{background:var(--seal);color:#fff}
+.posts{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px}
+.post{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.post .ph{margin:0;border-radius:0}.post .pt{padding:16px 20px 20px}.post small{color:var(--gold);font-weight:600}.post h3{margin:6px 0 8px}.post p{margin:0 0 10px;font-size:15.5px;color:var(--mut)}
+.post .more{color:var(--seal);font-weight:600;font-size:15px}.post:hover{border-color:var(--gold)}
+.post-empty{display:grid;place-items:center;text-align:center;padding:30px;border-style:dashed;background:transparent}.post-empty h3{margin:12px 0 6px}
+.art{max-width:720px}.art p{font-size:18px;line-height:1.8}.art h2{font-size:26px;margin-top:1.4em}
+@media(max-width:820px){.cn-intro,.cn-route{grid-template-columns:1fr}.route-fig{position:static}}
+.disc{font-size:14.5px;color:var(--mut);border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:var(--card)}
+.pnav{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:32px;border-top:1px solid var(--line);padding-top:20px}
+.pnav a{text-decoration:none;font:600 17px/1.35 Lora,serif}.pnav a:hover{color:var(--seal)}
+.pnav small{display:block;font:600 13px 'Be Vietnam Pro',sans-serif;color:var(--gold);margin-bottom:4px}
+.art blockquote{margin:1.2em 0;padding:4px 0 4px 20px;border-left:3px solid var(--seal);font:italic 500 20px/1.6 Lora,serif}
+.sp-price{font:600 20px Lora,serif;color:var(--seal);margin:6px 0 10px}
+.sp-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.btn.dis{opacity:.5;cursor:default}
+.vid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px;align-items:center;background:var(--moss);color:#f4f0e4;border-radius:16px;padding:16px}
+.vid .kicker{color:#e7c873}.vid h3{margin:0 0 8px}.vid p{margin:0 0 12px;opacity:.9;font-size:16px}
+.vposter{position:relative;display:block;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#1b2414}
+.vposter img{width:100%;height:100%;object-fit:cover;display:block}
+.vposter .vplay{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(transparent 55%,#1b2414aa)}
+.vplay i{width:84px;height:84px;border-radius:50%;background:var(--gold);display:grid;place-items:center;box-shadow:0 6px 24px #0006}
+.vplay i::after{content:'';border-left:26px solid #1b1f14;border-top:16px solid transparent;border-bottom:16px solid transparent;margin-left:6px}
+.vposter .vlen{position:absolute;right:10px;bottom:8px;font-size:13px;color:#fff;background:#0008;padding:2px 8px;border-radius:6px}
+.vid video{width:100%;border-radius:12px;display:block}
+.vbadge{display:inline-block;font-size:12.5px;font-weight:600;color:#fff;background:var(--seal);border-radius:999px;padding:1px 9px;margin-left:6px;vertical-align:middle}
+@media(max-width:760px){.vid{grid-template-columns:1fr}}
+</style>
+<footer>
+<div class="fphoto"><img class="fbg" src="img/hoanghon.jpg" alt="" loading="lazy"><div class="fsh"></div><span class="ail">Ảnh do AI tạo</span>
+<div class="fquote">
+<svg class="lotus" viewBox="0 0 120 46" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M60 40C52 30 52 16 60 4C68 16 68 30 60 40Z"/><path d="M60 40C48 36 40 26 39 14C49 18 56 28 60 40Z"/><path d="M60 40C72 36 80 26 81 14C71 18 64 28 60 40Z"/><path d="M60 40C44 41 32 36 26 26C38 25 50 31 60 40Z"/><path d="M60 40C76 41 88 36 94 26C82 25 70 31 60 40Z"/><path d="M8 42H112" stroke-opacity=".5"/></svg>
+<p>“Thân vững như núi, tâm lặng như hồ, hơi thở nhẹ như mây trôi.”</p>
+<small>Mỗi ngày một chút, đều đặn và nhẹ nhàng, để yoga đến với ta tự nhiên như hơi thở.</small>
+</div></div>
+<div class="fin">
+<div class="fcols">
+<div><div class="fbrand"><span class="seal">息</span>Yoga Như Hơi Thở</div>
+<p class="fdesc">Sổ tay tập yoga an toàn cho người trung niên: hiểu cơ thể trước, rồi tập từng bước có hình minh họa, để nâng cao và cải thiện sức khỏe mỗi ngày.</p>
+<a class="fcta" href="#bai-tap">Bắt đầu bài tập 22 phút</a></div>
+<div><h4>Khám phá</h4><ul><li><a href="#trang-chu">Trang chủ</a></li><li><a href="#coi-nguon">Cội nguồn yoga</a></li><li><a href="#goc-nhin">Góc nhìn</a></li><li><a href="#dong-tac">Thư viện động tác</a></li><li><a href="#bai-tap">Bài tập 22 phút</a></li><li><a href="#an-toan">Nguyên tắc an toàn</a></li><li><a href="#dung-cu">Dụng cụ tập</a></li><li><a href="#cua-hang">Cửa hàng</a></li></ul></div>
+<div><h4>Cải thiện sức khỏe</h4><ul id="footB"></ul></div>
+<div><h4>Năm nguyên tắc vàng</h4><ul><li>Hơi thở là thước đo</li><li>Vững trước, dẻo sau</li><li>Chỉ dùng 70% sức</li><li>Phân biệt căng và đau</li><li>Đều đặn hơn cố gắng</li></ul></div>
+</div>
+<div class="fnote"><span class="seal">息</span><p>Đây là nơi tôi ghi lại những chiêm nghiệm từ chính những năm tháng đến với yoga: những bỡ ngỡ ban đầu, những lần tập sai, những chấn thương, và những điều tôi rút ra được. Tôi viết để người mới đến với yoga, cũng bỡ ngỡ như tôi ngày ấy, tránh được những chướng ngại tôi từng gặp. Mong nơi đây là một sân chơi nhỏ, nơi chúng ta cùng nhau tập luyện, nhẹ nhàng và bền bỉ.</p></div>
+<div class="fbot"><p>Nội dung mang tính tham khảo, không thay thế lời khuyên của bác sĩ · Ảnh người mẫu do AI tạo</p><span>© 2026 Yoga Như Hơi Thở</span></div>
+</div>
+</footer>
+
+<script>
+{
+/* ============ HÌNH VẼ ============ */
+const K={
+dung:[80,20,80,32,80,66,81,50,82,66,79,50,78,66,81,88,81,110,79,88,79,110],
+dungtr:[80,20,80,32,80,66,68,49,66,66,92,49,94,66,75,88,74,110,85,88,86,110,{f:1}],
+ban:[38,56,50,60,108,60,51,84,52,108,54,84,56,108,108,108,140,108,112,108,144,108],
+bo:[36,49,50,60,108,57,51,84,52,108,54,84,56,108,108,108,140,108,112,108,144,108,{c:[79,72]}],
+meo:[42,72,50,62,108,60,51,85,52,108,54,85,56,108,108,108,140,108,112,108,144,108,{c:[79,42]}],
+cc0:[38,56,50,60,108,60,51,84,52,108,54,84,56,108,128,60,150,58,112,108,144,108],
+cc1:[38,56,50,60,108,60,32,58,14,57,54,84,56,108,128,60,150,58,112,108,144,108],
+cb0:[80,18,80,30,80,64,64,44,72,60,96,44,88,60,66,87,54,110,94,87,106,110,{f:1}],
+cb2:[80,21,80,33,80,68,64,47,72,64,96,47,88,64,60,89,42,110,106,84,108,110,{f:1}],
+cb3:[80,21,80,33,80,68,54,36,32,36,106,36,128,36,60,89,42,110,106,84,108,110,{f:1}],
+cay0:[84,18,84,30,84,64,62,40,42,42,100,48,92,62,81,87,80,110,88,87,88,110,{f:1,x:'W34'}],
+cay2:[84,18,84,30,84,64,62,40,42,42,100,48,92,62,81,87,80,110,96,90,86,104,{f:1,x:'W34'}],
+cay3:[84,18,84,30,84,64,62,40,42,42,100,48,92,62,81,87,80,110,106,82,87,94,{f:1,x:'W34'}],
+cay4:[84,18,84,30,84,64,62,40,42,42,98,46,87,42,81,87,80,110,106,82,87,94,{f:1,x:'W34'}],
+ghe0:[80,20,80,32,80,66,81,50,82,66,79,50,78,66,81,88,81,110,79,88,79,110,{x:'S46'}],
+ghe1:[96,32,90,43,72,76,96,60,97,78,94,61,95,79,100,90,84,110,103,90,88,110,{x:'S46'}],
+ghe2:[96,32,90,43,72,76,104,46,120,44,103,48,119,47,100,90,84,110,103,90,88,110,{x:'S46'}],
+ng0:[80,20,80,32,80,66,92,48,106,60,79,50,78,66,81,88,81,110,79,88,79,110,{x:'B108'}],
+ng1:[80,14,80,26,80,60,92,44,106,60,79,44,78,60,82,82,83,108,80,82,81,108,{x:'B108'}],
+gg0:[60,20,60,32,60,66,61,50,62,66,59,50,58,66,61,88,61,110,59,88,59,110,{x:'B127'}],
+gg1:[93,32,86,42,58,64,98,52,108,62,96,54,106,64,63,88,60,110,61,88,58,110,{x:'B127'}],
+gg2:[111,57,100,61,58,64,112,60,125,59,113,62,126,61,63,88,60,110,61,88,58,110,{x:'B127'}],
+tre0:[80,34,80,46,76,92,84,66,90,84,82,67,88,85,104,104,70,108,106,106,72,109],
+tre1:[110,58,102,66,76,92,112,86,120,106,110,87,118,107,104,104,70,108,106,106,72,109],
+tre2:[124,95,112,96,75,90,132,104,150,106,131,106,149,108,102,104,70,108,104,106,72,109,{x:'K116,103,16,7'}],
+cau0:[24,100,38,104,84,104,56,107,74,108,57,105,75,106,102,78,112,108,105,79,116,108],
+caumid:[24,100,38,104,80,92,56,107,74,108,57,105,75,106,106,72,112,108,109,73,116,108],
+cau1:[24,100,38,104,84,80,56,107,74,108,57,105,75,106,112,70,112,108,115,71,116,108],
+caugach:[24,100,38,104,84,86,56,107,74,108,57,105,75,106,112,72,112,108,115,73,116,108,{x:'K74,90,20,20'}],
+kb0:[24,100,38,104,84,104,56,107,74,108,57,105,75,106,102,78,112,108,105,79,116,108,{y:'O100,84,7'}],
+kb1:[24,100,38,104,84,80,56,107,74,108,57,105,75,106,112,70,112,108,115,71,116,108,{y:'O106,76,7'}],
+ns0:[26,102,38,105,90,105,58,108,76,108,59,107,77,107,118,106,148,107,118,108,148,109],
+ns1:[32,96,44,98,90,105,46,108,26,108,48,108,28,109,118,106,148,107,118,108,148,109],
+ns2:[40,70,52,80,96,100,54,106,32,108,57,106,35,108,124,104,150,107,124,106,150,108],
+og1:[30,98,44,102,92,102,60,86,76,74,62,88,80,76,78,72,100,64,82,74,104,66],
+gt0:[104,48,104,60,108,102,96,80,90,104,114,80,120,104,86,86,70,108,88,90,72,110,{x:'W128'}],
+gt1:[44,100,58,103,112,104,76,107,94,108,77,105,95,106,116,64,118,24,119,64,121,24,{x:'W126'}],
+gtn:[40,92,54,96,100,100,64,104,48,106,66,106,50,108,120,88,134,106,122,92,136,108],
+ggac:[30,100,44,103,94,104,62,107,80,108,63,105,81,106,98,72,128,72,101,74,131,74,{x:'C'}],
+sv:[22,100,36,103,86,104,56,107,76,109,57,105,77,106,114,105,142,104,114,107,142,108],
+svgoi:[22,100,36,103,86,104,56,107,76,109,57,105,77,106,114,96,142,106,114,98,142,108,{x:'L102,100,24,10'}],
+ghesd:[78,26,78,38,76,76,86,56,92,70,84,57,90,71,100,78,100,110,102,79,103,110,{x:'S64'}],
+ghetay:[78,26,78,38,76,76,90,60,83,64,90,52,83,47,100,78,100,110,102,79,103,110,{x:'S64'}],
+cgf:[88,28,80,38,76,76,86,56,92,70,84,57,90,71,100,78,100,110,102,79,103,110,{x:'S64'}],
+cg1:[76,25,78,38,76,76,86,56,92,70,84,57,90,71,100,78,100,110,102,79,103,110,{x:'S64'}],
+ngoi:[80,38,80,50,80,86,64,70,56,96,96,70,104,96,54,100,86,106,106,100,74,106,{f:1}],
+tholp:[80,38,80,50,80,86,64,70,56,96,98,62,84,42,54,100,86,106,106,100,74,106,{f:1}],
+ghetr:[80,24,80,36,80,72,67,54,66,72,93,54,94,72,70,82,70,110,90,82,90,110,{f:1,x:'F'}],
+ngP:[87,26,80,36,80,72,67,54,66,72,93,54,94,72,70,82,70,110,90,82,90,110,{f:1,x:'F'}],
+ngT:[73,26,80,36,80,72,67,54,66,72,93,54,94,72,70,82,70,110,90,82,90,110,{f:1,x:'F'}],
+van:[84,24,80,36,80,72,76,58,88,80,100,50,96,42,70,82,70,110,90,82,90,110,{f:1,x:'F'}],
+kd1:[24,100,38,104,84,104,60,92,72,84,61,94,73,86,86,78,108,74,105,79,116,108,{y:'Y72,84,108,74'}],
+kd2:[24,100,38,104,84,104,56,90,70,78,57,92,71,80,90,72,96,40,105,79,116,108,{y:'Y70,78,96,40'}],
+mv0:[80,20,80,32,80,66,64,50,54,66,96,50,106,66,75,88,74,110,85,88,86,110,{f:1,y:'Y54,66,106,66'}],
+mv1:[80,20,80,32,80,66,62,20,56,6,98,20,104,6,75,88,74,110,85,88,86,110,{f:1,y:'Y56,6,104,6'}],
+mg0:[60,48,60,60,64,102,68,82,72,104,66,83,70,105,88,86,104,108,90,88,106,109,{x:'L18,99,40,10'}],
+mg:[22,94,36,96,88,104,54,104,66,108,55,102,67,106,114,105,142,104,114,107,142,108,{x:'L36,99,44,10|K12,101,20,8'}]
+};
+const R=a=>a[0]+','+a[1];
+function props(s){if(!s)return'';return s.split('|').map(t=>{const c=t[0],v=t.slice(1).split(',').map(Number);
+if(c==='W')return`<rect class="pr" x="${v[0]}" y="6" width="6" height="104" rx="1"/>`;
+if(c==='S')return`<path class="pr" d="M${v[0]} 40V110M${v[0]} 80H${v[0]+30}V110"/>`;
+if(c==='B')return`<path class="pr" d="M${v[0]} 58V110M${v[0]} 84H${v[0]+24}V110"/>`;
+if(c==='F')return`<path class="pr" d="M64 76V42H96V76M56 78H104M60 78V110M100 78V110"/>`;
+if(c==='C')return`<path class="pr" d="M96 77H142M100 77V110M138 77V110"/>`;
+if(c==='K')return`<rect class="pk" x="${v[0]}" y="${v[1]}" width="${v[2]}" height="${v[3]}" rx="2"/>`;
+if(c==='L')return`<rect class="pk" x="${v[0]}" y="${v[1]}" width="${v[2]}" height="${v[3]}" rx="${v[3]/2}"/>`;
+if(c==='O')return`<circle class="pk" cx="${v[0]}" cy="${v[1]}" r="${v[2]}"/>`;
+if(c==='Y')return`<path class="st" d="M${v[0]} ${v[1]}L${v[2]} ${v[3]}"/>`;
+return''}).join('')}
+function arrows(s){if(!s)return'';return s.split('|').map(t=>{const v=t.trim().split(/\s+/);return v.length>4?`<path class="ar" marker-end="url(#ah)" d="M${v[0]} ${v[1]}Q${v[2]} ${v[3]} ${v[4]} ${v[5]}"/>`:`<path class="ar" marker-end="url(#ah)" d="M${v[0]} ${v[1]}L${v[2]} ${v[3]}"/>`}).join('')}
+/* người vẽ có khối: chân tay thuôn, da, áo, quần, tóc */
+const PAL=[{skin:'#e2ac86',skin2:'#c18d6a',top:'#6f8f5f',top2:'#56724a',pants:'#2f3a3f',pants2:'#20282c',hair:'#3a312c'},
+{skin:'#d9a17a',skin2:'#b8835f',top:'#b5654a',top2:'#8f4c37',pants:'#3a3330',pants2:'#28231f',hair:'#5c5650'},
+{skin:'#e6b590',skin2:'#c5946f',top:'#e5dcc6',top2:'#c4b9a0',pants:'#4b5a46',pants2:'#384534',hair:'#2f2925'},
+{skin:'#d49c76',skin2:'#b3805c',top:'#5b7d8c',top2:'#46626e',pants:'#2b3034',pants2:'#1d2124',hair:'#4d4741'}];
+let MONO=null;
+function limb(a,b,wa,wb,c){const dx=b[0]-a[0],dy=b[1]-a[1],L=Math.hypot(dx,dy)||1,nx=-dy/L,ny=dx/L,f=v=>v.toFixed(1);
+return`<path fill="${c}" d="M${f(a[0]+nx*wa)} ${f(a[1]+ny*wa)}L${f(b[0]+nx*wb)} ${f(b[1]+ny*wb)}A${wb} ${wb} 0 0 1 ${f(b[0]-nx*wb)} ${f(b[1]-ny*wb)}L${f(a[0]-nx*wa)} ${f(a[1]-ny*wa)}A${wa} ${wa} 0 0 1 ${f(a[0]+nx*wa)} ${f(a[1]+ny*wa)}Z"/>`}
+const dot=(p,r,c)=>`<circle cx="${p[0]}" cy="${p[1]}" r="${r}" fill="${c}"/>`;
+function body(d,o,pal,woman){if(MONO)pal={skin:MONO,skin2:MONO,top:MONO,top2:MONO,pants:MONO,pants2:MONO,hair:MONO};
+const Q=i=>[d[i],d[i+1]],h=Q(0),n=Q(2),p=Q(4),Ae=Q(6),Ah=Q(8),Be=Q(10),Bh=Q(12),Lk=Q(14),Lf=Q(16),Mk=Q(18),Mf=Q(20),f=o.f;
+let sA=n,sB=n,pL=p,pR=p;if(f){sA=[n[0]-9,n[1]+2];sB=[n[0]+9,n[1]+2];pL=[p[0]-5,p[1]];pR=[p[0]+5,p[1]];}
+const fp=a=>a.map(v=>v.toFixed?v.toFixed(1):v).join(' ');
+let s='';
+s+=limb(pR,Mk,5.4,3.9,pal.pants2)+limb(Mk,Mf,3.9,2.6,pal.pants2)+dot(Mf,2.7,pal.skin2);
+s+=limb(sB,Be,3.4,2.9,pal.top2)+limb(Be,Bh,2.9,2.2,pal.skin2)+dot(Bh,2.5,pal.skin2);
+if(f){s+=`<path fill="${pal.top}" stroke="${pal.top}" stroke-width="4" stroke-linejoin="round" d="M${fp([sA[0]-1,sA[1]-1])}L${fp([sB[0]+1,sB[1]-1])}L${fp([pR[0]+2,p[1]-4])}L${fp([pL[0]-2,p[1]-4])}Z"/><path fill="${pal.pants}" stroke="${pal.pants}" stroke-width="3" stroke-linejoin="round" d="M${fp([pL[0]-2.5,p[1]-6])}H${fp([pR[0]+2.5])}L${fp([pR[0]+3,p[1]+3])}H${fp([pL[0]-3])}Z"/>`}
+else{const mid=o.c?o.c:[(n[0]+p[0])/2,(n[1]+p[1])/2];const tp=o.c?`M${R(n)}Q${R(o.c)} ${R(p)}`:`M${R(n)}L${R(p)}`;
+s+=`<path d="${tp}" stroke="${pal.top}" stroke-width="15.5" stroke-linecap="round" fill="none"/>`}
+s+=limb(pL,Lk,5.6,4,pal.pants)+limb(Lk,Lf,4,2.7,pal.pants)+dot(Lf,2.8,pal.skin);
+s+=limb(sA,Ae,3.5,3,pal.top)+limb(Ae,Ah,3,2.3,pal.skin)+dot(Ah,2.6,pal.skin);
+const ux=(h[0]-n[0]),uy=(h[1]-n[1]),uL=Math.hypot(ux,uy)||1,u=[ux/uL,uy/uL];
+s+=limb(n,[n[0]+u[0]*6,n[1]+u[1]*6],2.9,2.7,pal.skin);
+s+=dot([+(h[0]+u[0]*1.5).toFixed(1),+(h[1]+u[1]*1.5).toFixed(1)],7.5,pal.hair)+dot([+(h[0]-u[0]*.7).toFixed(1),+(h[1]-u[1]*.7).toFixed(1)],6.7,pal.skin);
+if(woman)s+=dot([+(h[0]+u[0]*7.6).toFixed(1),+(h[1]+u[1]*7.6).toFixed(1)],3.3,pal.hair);
+return`<g stroke-linejoin="round">${s}</g>`}
+function fig(k,ar,lbl){const d=K[k];if(!d)return'';const o=(typeof d[22]==='object')?d[22]:{};
+return`<svg class="fg" viewBox="0 0 160 120" role="img" aria-label="${lbl||'Hình minh họa'}"><rect class="mat" x="8" y="110.5" width="144" height="4" rx="2"/>${props(o.x)}${body(d,o,PAL[0],true)}${props(o.y)}${arrows(ar)}</svg>`}
+
+/* ============ PHONG CẢNH ============ */
+function rnd(seed){let s=Math.abs(seed)%233280||7;return()=>(s=(s*9301+49297)%233280)/233280}
+function ridge(r,y,amp,step,bot){let d=`M0 ${y}`;for(let x=0;x<1000;x+=step){d+=` Q${x+step/2} ${(y-amp*r()).toFixed(1)} ${x+step} ${(y-amp*.35*r()).toFixed(1)}`}return d+` V${bot||420} H0Z`}
+let SCN=0;
+const lg=(id,st)=>`<linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1">${st.map((c,i)=>`<stop offset="${(i/(st.length-1)).toFixed(2)}" stop-color="${c}"/>`).join('')}</linearGradient>`;
+function sil(k,x,y,s,col,o){o=o||{};const d=K[k];if(!d)return'';const oo=(typeof d[22]==='object')?d[22]:{};const h=[d[0],d[1]];
+let g=`<g transform="translate(${(x-80*s).toFixed(1)} ${(y-112*s).toFixed(1)}) scale(${s})">`;
+const pc=MONO||'#6b5640';g+=props([oo.x,oo.y].filter(Boolean).join('|').split('|').filter(t=>t&&t[0]!=='W').join('|')).replace(/class="pr"/g,`fill="none" stroke="${pc}" stroke-width="4"`).replace(/class="pk"/g,`fill="${MONO||'#c9a66b'}" fill-opacity=".85"`).replace(/class="st"/g,`fill="none" stroke="${MONO||'#a3372a'}" stroke-width="2"`);
+g+=body(d,oo,PAL[(o.pi||0)%4],o.bun);
+if(o.hat)g+=`<path d="M${h[0]-18} ${h[1]-2}L${h[0]} ${h[1]-21}L${h[0]+18} ${h[1]-2}Z" fill="#cdb878" stroke="#8a7a4c" stroke-width="1.2"/>`;
+return g+'</g>'}
+const hatOn=(x,y,s)=>`<path d="M${x-22*s} ${y}L${x} ${y-20*s}L${x+22*s} ${y}Z" fill="#cdb878" stroke="#8a7a4c" stroke-width="1.5"/>`;
+function birds(r,col,n){let s='';for(let i=0;i<(n||3);i++){const x=120+r()*560,y=40+r()*80,w=7+r()*8;s+=`<path d="M${x.toFixed(0)} ${y.toFixed(0)}q${w/2} -${w*.6} ${w} 0q${w/2} -${w*.6} ${w} 0" stroke="${col}" fill="none" stroke-width="2"/>`}return s}
+const pine=(x,y,h,col)=>`<path d="M${x} ${y-h}L${x-h*.26} ${y-h*.48}H${x-h*.12}L${x-h*.36} ${y-h*.1}H${x-h*.05}V${y}H${x+h*.05}V${y-h*.1}H${x+h*.36}L${x+h*.12} ${y-h*.48}H${x+h*.26}Z" fill="${col}"/>`;
+const karst=(x,base,w,top,col)=>`<path d="M${x} ${base}C${x+w*.04} ${top+50} ${x+w*.18} ${top} ${x+w*.5} ${top}C${x+w*.82} ${top} ${x+w*.96} ${top+60} ${x+w} ${base}Z" fill="${col}"/>`;
+const SCENES=['bien','sen','thong','ruong','karst','doi','song'];
+const ST={bien:[160,338,.92,'#12161a'],sen:[800,338,.85,'#1b2316'],thong:[140,350,.95,'#121b19'],ruong:[330,388,.9,'#2a3018'],karst:[130,352,.9,'#1a2216'],doi:[650,360,.86,'#141218'],song:[300,338,.86,'#1c2618']};
+function scene(type,seed,person,pose){if(!SCENES.includes(type))type=SCENES[(seed||0)%7];MONO=(type==='bien'||type==='doi')?(type==='bien'?'#12161a':'#141218'):null;const r=rnd((seed||7)*13+5),u='s'+(++SCN);let df='',b='';const pp=person!==false;
+const sky=st=>{df+=lg(u+'k',st);b+=`<rect width="1000" height="420" fill="url(#${u}k)"/>`};
+const mist=(y,h,a)=>{df+=lg(u+'m'+y,['#ffffff00','#ffffff'+a,'#ffffff00']);b+=`<rect y="${y}" width="1000" height="${h}" fill="url(#${u}m${y})"/>`};
+const lake=(y,st)=>{df+=lg(u+'w',st);b+=`<rect y="${y}" width="1000" height="${420-y}" fill="url(#${u}w)"/>`};
+const sun=(x,y,rr,c,glow)=>{b+=`<circle cx="${x}" cy="${y}" r="${rr*3.2}" fill="${c}" opacity="${glow||.16}"/><circle cx="${x}" cy="${y}" r="${rr}" fill="${c}"/>`};
+if(type==='bien'){sky(['#33465a','#86798a','#e3a06d','#f7dba6']);const sx=560+r()*240;sun(sx,250,44,'#fff0c6',.2);
+b+=`<path d="M60 250Q130 222 210 250Z" fill="#5a5466" opacity=".75"/><path d="M820 250Q880 230 960 250Z" fill="#5a5466" opacity=".6"/>`;
+lake(250,['#e0a774','#8a786f','#2b3640']);for(let i=0;i<11;i++){const y=256+i*14,w=(80-i*5)*(1+r()*.5);b+=`<path d="M${(sx-w/2).toFixed(0)} ${y}h${w.toFixed(0)}" stroke="#ffe3a8" stroke-opacity="${(.75-i*.055).toFixed(2)}" stroke-width="3"/>`}
+for(let i=0;i<14;i++){const y=262+r()*120,x=r()*900;b+=`<path d="M${x.toFixed(0)} ${y.toFixed(0)}h${(30+r()*80).toFixed(0)}" stroke="#fde8c4" stroke-opacity=".22" stroke-width="2"/>`}
+b+=`<path d="M0 420V346Q70 326 150 334Q230 330 290 352Q330 370 350 420Z" fill="#1d2228"/><path d="M820 420Q860 380 930 376Q980 374 1000 386V420Z" fill="#232a30"/>`+birds(r,'#3b3b48',3);
+if(pp&&!pose)b+=sil('cb3',150,338,.92,'#12161a')+sil('mv1',248,348,.72,'#12161a',{bun:1})}
+else if(type==='sen'){sky(['#e6ecdb','#cdd8c3','#aebfa8']);sun(700+r()*150,95,34,'#f6eed6',.25);
+b+=`<path d="${ridge(r,215,80,150)}" fill="#a2b49d" opacity=".85"/>`;mist(170,80,'99');b+=`<path d="${ridge(r,250,46,100)}" fill="#7f977a"/>`;
+lake(255,['#bccbb4','#829b7c','#4b6548']);for(let i=0;i<10;i++){const y=262+r()*60,x=r()*900;b+=`<path d="M${x.toFixed(0)} ${y.toFixed(0)}h${(40+r()*90).toFixed(0)}" stroke="#fff" stroke-opacity=".3" stroke-width="2"/>`}
+for(let i=0;i<30;i++){const y=272+r()*145,x=r()*1000,rx=10+(y-255)*.2;b+=`<ellipse cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" rx="${rx.toFixed(0)}" ry="${(rx*.32).toFixed(1)}" fill="${i%3?'#3f6b3a':'#557f47'}"/>`}
+for(let i=0;i<10;i++){const y=270+r()*130,x=40+r()*600,s=.6+(y-260)*.008;b+=`<g transform="translate(${x.toFixed(0)} ${y.toFixed(0)}) scale(${s.toFixed(2)})" fill="#eaa6b5" stroke="#c77b90" stroke-width="1"><path d="M0 0C-7 -5 -8 -16 0 -22C8 -16 7 -5 0 0Z"/><path d="M0 0C-12 -2 -17 -10 -15 -16C-7 -14 -2 -7 0 0Z"/><path d="M0 0C12 -2 17 -10 15 -16C7 -14 2 -7 0 0Z"/></g>`}
+b+=`<path d="M600 420L690 334H1000V420Z" fill="#5d4733"/><g stroke="#3e2f22" stroke-width="2" opacity=".6"><path d="M630 392H1000M660 364H1000M680 345H1000"/></g>`;
+if(pp&&!pose)b+=sil('ngoi',790,338,.82,'#1b2316',{bun:1})+hatOn(866,336,1);b+=birds(r,'#6f7f6a',2)}
+else if(type==='thong'){sky(['#aebfbd','#dde4de','#a3b7b1']);sun(720,90,30,'#f4f2e4',.3);
+b+=`<path d="${ridge(r,190,90,120)}" fill="#8ea6a2" opacity=".8"/>`;mist(160,70,'aa');b+=`<path d="${ridge(r,255,80,110)}" fill="#607c77"/>`;
+for(let x=10;x<1000;x+=22+r()*18)b+=pine(x.toFixed(0),(262+r()*10).toFixed(0),24+r()*22,'#4a6763');mist(240,70,'88');
+b+=`<path d="${ridge(r,330,60,90)}" fill="#2f4844"/>`;for(let x=300;x<1000;x+=26+r()*30)b+=pine(x.toFixed(0),(340+r()*12).toFixed(0),46+r()*36,'#203532');
+b+=`<path d="M0 420V356Q80 338 170 348Q240 356 270 420Z" fill="#192624"/>`+birds(r,'#4d5f5c',3);
+if(pp&&!pose)b+=sil('cay4',130,350,.95,'#121b19',{bun:1})}
+else if(type==='ruong'){sky(['#f2e4b6','#ece2bb','#cbd19e']);sun(760+r()*120,110,40,'#fff6d6',.3);
+b+=`<path d="${ridge(r,175,60,160)}" fill="#a8b483" opacity=".75"/>`;mist(160,60,'aa');
+const cols=['#a6ba5e','#8ba84b','#bfcd71','#7f9a40'];for(let i=0;i<9;i++){const y=205+i*25;b+=`<path d="M0 ${y}Q250 ${(y-14-r()*16).toFixed(0)} 500 ${y-2}T1000 ${y-8}V420H0Z" fill="${cols[i%4]}" stroke="#efe8b2" stroke-opacity=".75" stroke-width="2"/>`}
+if(pp&&!pose)b+=sil('dung',300,384,.8,'#2a3018',{hat:1})+sil('dung',352,388,.86,'#2a3018');b+=birds(r,'#7a7a52',3)}
+else if(type==='karst'){sky(['#cdd5c4','#e4e6d7','#b4c0ab']);sun(640+r()*200,80,30,'#f6f1dc',.3);
+let far='';for(let i=0;i<7;i++)far+=karst(-40+i*160+r()*60,300,110+r()*70,150+r()*60,'#9cab95');b+=`<g opacity=".85">${far}</g>`;mist(220,80,'aa');
+let near='';[[ -30,180,110],[150,130,170],[620,200,120],[800,160,150]].forEach(a=>near+=karst(a[0],300,a[1],a[2]+r()*20,'#4c6146'));b+=near;
+lake(300,['#c2ccb8','#8d9c85','#55684f']);b+=`<g transform="translate(0 600) scale(1 -1)" opacity=".22">${near}</g>`;
+for(let i=0;i<12;i++){const y=310+r()*100,x=r()*900;b+=`<path d="M${x.toFixed(0)} ${y.toFixed(0)}h${(30+r()*70).toFixed(0)}" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>`}
+b+=`<path d="M0 420V354Q120 340 230 356Q285 372 305 420Z" fill="#3a4c35"/>`;const bx=440+r()*80,by=356;b+=`<path d="M${bx-80} ${by}Q${bx} ${by+18} ${bx+80} ${by}L${bx+62} ${by+10}Q${bx} ${by+22} ${bx-62} ${by+10}Z" fill="#2a2418"/><path d="M${bx+40} ${by-30}L${bx+92} ${by+26}" stroke="#2a2418" stroke-width="2.5"/>`;
+if(pp&&!pose)b+=sil('ngoi',bx+6,by+4,.5,'#1e1a12',{hat:1});b+=birds(r,'#5e6a58',4)}
+else if(type==='doi'){sky(['#2b2844','#6a4a5e','#c9704f','#f2b66c']);const sx=420+r()*300;sun(sx,262,54,'#ffd99c',.22);
+b+=`<path d="${ridge(r,255,50,180)}" fill="#6a4c58" opacity=".85"/><path d="${ridge(r,300,60,150)}" fill="#463a4a"/><path d="M0 362Q300 334 600 354Q780 364 1000 342V420H0Z" fill="#221f26"/>`;
+for(let i=0;i<40;i++){const x=r()*1000,y=360+r()*55;b+=`<path d="M${x.toFixed(0)} ${y.toFixed(0)}l${(r()*6-3).toFixed(1)} -${(6+r()*8).toFixed(0)}" stroke="#3a3440" stroke-width="2"/>`}
+if(pp&&!pose)b+=sil('ngoi',640,360,.78,'#141218',{bun:1})+sil('dung',712,360,.86,'#141218');b+=birds(r,'#2e2636',3)}
+else{sky(['#bfc8b9','#e0e3d5','#a9b49f']);sun(260+r()*200,90,30,'#f5f1dc',.3);
+b+=`<path d="${ridge(r,200,80,130)}" fill="#94a38c" opacity=".75"/>`;mist(170,90,'aa');b+=`<path d="${ridge(r,262,60,100)}" fill="#687b62"/>`;
+b+=`<path d="M300 420Q420 330 560 322Q650 318 720 296Q790 276 1000 282V304Q800 300 740 320Q670 348 600 354Q500 364 460 420Z" fill="#d8ddcc" opacity=".8"/>`;
+b+=`<path d="M0 420V332Q200 312 380 340Q450 354 500 420Z" fill="#33442c"/>`;
+for(let i=0;i<7;i++){const x=40+i*24+r()*10,h=90+r()*60;b+=`<path d="M${x.toFixed(0)} 340Q${(x+6).toFixed(0)} ${(340-h/2).toFixed(0)} ${(x+r()*14).toFixed(0)} ${(340-h).toFixed(0)}" stroke="#2a3a24" stroke-width="3" fill="none"/>`;for(let j=0;j<4;j++){const ly=340-h*(.4+j*.15);b+=`<path d="M${(x+4).toFixed(0)} ${ly.toFixed(0)}l${j%2?16:-16} -6" stroke="#3f5434" stroke-width="3" stroke-linecap="round"/>`}}
+if(pp&&!pose)b+=sil('dung',300,338,.8,'#1c2618',{hat:1});b+=birds(r,'#6d7766',3)}
+if(pose){const t=ST[type];b+=`<path d="M250 420Q330 372 500 366Q670 372 750 420Z" fill="${t[3]}" opacity=".92"/>`+sil(pose,500,372,1.75,t[3],{bun:(seed||0)%2,pi:seed||0})}
+MONO=null;return`<svg class="sc" viewBox="0 0 1000 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs>${df}</defs>${b}</svg>`}
+
+/* ============ ĐỘNG TÁC ============ */
+const G={tho:'Hơi thở',dung:'Đứng',ngoi:'Ngồi ghế',quy:'Quỳ – bò',nam:'Nằm'};
+const P={
+ngoitho:{vi:'Ngồi thở bụng',sa:'Thở cơ hoành',g:'tho',t:120,hold:'5–10 vòng thở',dc:['ghe','goi'],f:'ghetay',
+why:'Cơ hoành là một vòm cơ nằm ngang dưới phổi, làm việc như pít-tông của chiếc bơm. Hít vào, vòm hạ xuống, phổi được kéo giãn, bụng phồng nhẹ; thở ra, vòm trồi lên đẩy khí ra. Khi căng thẳng ta hay thở nông bằng ngực, bắt cơ cổ vai làm thay: vai gáy mỏi, tim đập nhanh. Thở bụng chậm, thở ra dài hơn hít vào, gửi tín hiệu “an toàn” tới hệ thần kinh: nhịp tim chậm lại, cơ thể chuyển sang chế độ nghỉ ngơi – phục hồi.',
+ben:['Giảm căng thẳng, lo âu; hỗ trợ hạ huyết áp','Giảm gồng cứng vai gáy','Là nền tảng cho mọi động tác khác'],
+st:[['Ngồi vững trên ghế, hai bàn chân chạm sàn, lưng thẳng, không tựa. (Quen ngồi sàn thì ngồi xếp bằng trên gối kê cao để hông cao hơn đầu gối.)','ghesd'],['Đặt một tay lên bụng, ngay dưới rốn; tay kia đặt giữa ngực.','ghetay'],['Hít vào chậm bằng mũi, đếm 1–2–3–4: tay ở bụng nhô ra, tay ở ngực gần như đứng yên.','ghetay','94 66 106 66'],['Thở ra chậm bằng mũi hoặc chúm môi, đếm 1–2–3–4–5–6: bụng xẹp vào nhẹ nhàng.','ghetay','106 66 94 66'],['Lặp lại 5–10 vòng. Đừng cố hít thật đầy — thở êm, đều, nhẹ như không. Mới tập thấy hụt hơi thì rút xuống hít 3 – thở 4.','ghesd']],
+err:['Cố ưỡn bụng quá mức','Nhấc vai lên khi hít vào','Hít quá sâu, quá nhanh đến chóng mặt'],easy:'Tập khi nằm ngửa co gối, đặt một cuốn sách nhẹ lên bụng để thấy rõ bụng lên xuống.',care:'Thấy choáng, tê đầu ngón tay: bạn đang thở quá nhiều — trở về thở tự nhiên.'},
+nui:{vi:'Tư thế Núi',sa:'Tadasana',g:'dung',t:60,hold:'5–8 hơi thở',dc:[],f:'dung',
+why:'Đứng tưởng ai cũng biết, nhưng sau tuổi 40 phần lớn chúng ta đứng lệch: dồn sức về gót hoặc một bên chân, vai đổ về trước vì ngồi bàn giấy nhiều. Tư thế Núi dạy cơ thể xếp các “khối” chồng thẳng lên nhau — mắt cá, gối, hông, vai, tai trên một đường — để xương gánh trọng lượng thay vì cơ phải gồng liên tục. Đây là nền móng của mọi tư thế đứng.',
+ben:['Cải thiện dáng đứng, giảm mỏi lưng – vai gáy','Đánh thức cảm nhận bàn chân, nền tảng của thăng bằng','Tập thở đều trong tư thế thẳng'],
+st:[['Đứng hai bàn chân rộng bằng hông, mũi chân hướng thẳng về trước.','dungtr'],['Dàn đều trọng lượng lên bốn góc mỗi bàn chân: gốc ngón cái, gốc ngón út, hai bên gót. Đung đưa nhẹ trước – sau rồi dừng ở giữa.','dungtr','74 94 74 106|86 94 86 106'],['Gối thẳng nhưng không khóa cứng — giữ “mềm” một chút.','dung','94 88 86 88'],['Hạ nhẹ xương cụt; bụng dưới hơi thu vào như cài khuy quần.','dung','94 60 86 60'],['Thả vai xuống xa tai, xương quai xanh mở rộng, hai tay buông thả.','dung','92 28 92 40'],['Cằm song song mặt sàn, tưởng tượng đỉnh đầu được kéo nhẹ lên trần. Thở chậm 5–8 hơi.','dung','80 10 80 2']],
+err:['Khóa cứng gối, ưỡn ngược khớp gối','Ưỡn bụng, võng lưng dưới','Gồng vai, nín thở'],easy:'Đứng tựa lưng vào tường: gót, mông, bả vai chạm tường để cảm nhận đường thẳng.',care:'Huyết áp thấp, hay choáng khi đứng lâu: nhún nhẹ ngón chân để máu lưu thông.'},
+meobo:{vi:'Mèo – Bò',sa:'Marjaryasana – Bitilasana',g:'quy',t:90,hold:'6–8 lượt theo nhịp thở',dc:['tham','chan'],f:'bo',
+why:'Giữa các đốt sống là đĩa đệm. Đĩa đệm hầu như không có mạch máu riêng; nó nhận dinh dưỡng nhờ khuếch tán, và quá trình này được hỗ trợ khi cột sống chuyển động nhịp nhàng — nén nhẹ rồi giãn ra. Mèo – Bò đưa cột sống qua lại giữa cong và võng trong biên độ thoải mái, ở tư thế bốn điểm nên cột sống không phải gánh trọng lượng cơ thể.',
+ben:['Làm ấm, linh hoạt cột sống buổi sáng','Giảm cứng lưng do ngồi lâu','Tập phối hợp chuyển động với hơi thở'],
+st:[['Quỳ bốn điểm: cổ tay ngay dưới vai, đầu gối ngay dưới hông. Lưng phẳng như mặt bàn, mắt nhìn sàn.','ban'],['Hít vào – tư thế Bò: ngực đẩy về trước, bụng hạ nhẹ, xương cụt hướng lên, mắt nhìn hơi về trước. Không ngửa gập cổ ra sau.','bo','79 76 79 86'],['Thở ra – tư thế Mèo: rút rốn về phía cột sống, cong lưng tròn lên trần, cằm hướng về ngực, ấn lòng bàn tay xuống sàn.','meo','79 40 79 28'],['Chuyển động chậm, đúng bằng độ dài hơi thở: hơi thở dẫn, cơ thể theo. Làm 6–8 lượt.','ban','70 50 70 40|88 70 88 80'],['Trở về lưng phẳng, thở vài hơi rồi ngồi về gót nghỉ.','ban']],
+err:['Võng lưng quá sâu, ngửa gập cổ ra sau','Chuyển động nhanh hơn hơi thở','Dồn hết lực vào cổ tay'],easy:'Đau gối: kê chăn gấp đôi dưới gối. Đau cổ tay: chống trên nắm tay hoặc gạch. Không quỳ được: làm trên ghế, hai tay đặt trên đùi, cong – võng lưng theo hơi thở.',care:'Loãng xương, thoát vị đĩa đệm: chỉ cong lưng rất nhẹ ở pha Mèo, ưu tiên pha Bò nhẹ và lưng phẳng.'},
+chimcho:{vi:'Chim – Chó',sa:'Dandayamana Bharmanasana',g:'quy',t:120,hold:'3–5 hơi thở mỗi bên',dc:['tham','chan'],f:'cc1',
+why:'Cơ lõi — cơ bụng sâu, các cơ nhỏ dọc cột sống, cơ mông — làm nhiệm vụ như hệ giằng của một cột cao: giữ cột sống ổn định khi tay chân cử động. Chim – Chó luyện đúng khả năng đó: tay chân chuyển động mà lưng vẫn phẳng và yên. Đây là bài các chuyên gia vật lý trị liệu rất hay dùng cho người đau lưng, vì cột sống gần như không phải chịu nén hay gập.',
+ben:['Tăng sức cơ lõi, ổn định cột sống','Cải thiện phối hợp và thăng bằng','An toàn cho người đau lưng, thoái hóa, thoát vị'],
+st:[['Vào tư thế bốn điểm như Mèo – Bò, lưng phẳng, cổ dài, mắt nhìn sàn.','ban'],['Hóp nhẹ bụng dưới như chuẩn bị có ai chọc vào bụng — chỉ khoảng 30% sức, vẫn thở bình thường.','ban','80 80 80 68'],['Thở ra, trượt một chân ra sau rồi nâng lên ngang hông. Hông không xoay, không nghiêng.','cc0','130 70 146 70'],['Khi vững, đưa tiếp tay bên kia về trước ngang vai. Tưởng tượng có cốc nước đặt trên lưng, không được để đổ.','cc1','30 48 14 48'],['Giữ 3–5 hơi thở, kéo dài từ đầu ngón tay đến gót chân.','cc1'],['Thở ra hạ tay chân về, đổi bên. Làm 3–5 lượt mỗi bên.','ban']],
+err:['Nâng chân quá cao làm võng lưng','Xoay hông mở ra ngoài','Nín thở'],easy:'Chỉ duỗi chân ra sau, mũi chân vẫn chạm sàn; hoặc chỉ đưa tay. Quen rồi mới phối hợp tay – chân.',care:'Đau cổ tay: chống trên nắm tay hoặc gạch. Đau gối: kê chăn gấp đôi.'},
+chienbinh2:{vi:'Chiến binh II',sa:'Virabhadrasana II',g:'dung',t:90,hold:'3–5 hơi thở mỗi bên',dc:['ghe'],f:'cb3',
+why:'Nếu ít vận động, khối cơ giảm dần theo năm tháng (hiện tượng thiểu cơ), rõ nhất ở đùi và mông — chính những cơ giúp ta đứng lên ngồi xuống, leo cầu thang, giữ thăng bằng. Chiến binh II là tư thế chịu lực: cơ đùi trước của chân co làm việc như lò xo giữ khớp gối, chân sau duỗi thẳng tạo chân đế rộng. Nó xây dựng sức mạnh — thứ người trung niên cần hơn độ dẻo. Cơ bắp làm việc cũng tiêu thụ đường trong máu.',
+ben:['Tăng sức mạnh đùi, mông, hông','Mở khớp háng nhẹ nhàng','Tăng sức bền, hỗ trợ kiểm soát đường huyết'],
+st:[['Đứng dang chân rộng khoảng 1 – 1,2 m, hai tay chống hông.','cb0'],['Xoay bàn chân phải ra ngoài 90°, bàn chân trái xoay vào trong nhẹ. Gót trước thẳng hàng với vòm bàn chân sau.','cb0','100 102 114 102'],['Thở ra, co gối phải từ từ. Gối luôn ở ngay trên mắt cá chân, hướng về ngón chân thứ hai — không vượt mũi chân, không đổ vào trong.','cb2','118 82 118 96'],['Hít vào, dang hai tay ngang vai, lòng bàn tay úp. Vai thả lỏng.','cb3'],['Thân trên thẳng đứng giữa hai chân, không nghiêng về chân trước. Mắt nhìn qua đầu ngón tay phải. Giữ 3–5 hơi thở.','cb3','90 14 118 14'],['Hít vào duỗi gối, hạ tay về hông, xoay bàn chân về, đổi bên.','cb0']],
+err:['Gối trước đổ vào trong hoặc vượt mũi chân — dây chằng gối chịu áp lực lớn','Thân nghiêng về trước','Gồng vai nhô lên tai'],easy:'Co gối ít thôi. Đứng cạnh ghế, một tay đặt lên lưng ghế. Giữ ít hơi thở hơn rồi tăng dần.',care:'Thoái hóa khớp gối: giảm độ co gối, dừng ngay nếu đau trong khớp. Cao huyết áp: để tay chống hông, không giơ tay lâu.'},
+cay:{vi:'Cây (cạnh tường)',sa:'Vrksasana',g:'dung',t:90,hold:'3–6 hơi thở mỗi bên',dc:['ghe'],f:'cay4',
+why:'Thăng bằng là kỹ năng tổng hợp: mắt, tai trong (tiền đình) và hàng nghìn “cảm biến” ở bàn chân, mắt cá liên tục báo về não để não điều chỉnh. Khả năng này suy giảm dần theo tuổi, và té ngã là một nguyên nhân chấn thương lớn ở người lớn tuổi. Như mọi kỹ năng, thăng bằng cải thiện được nếu luyện đều — nhưng luyện có điểm tựa, vì mục tiêu là rèn luyện chứ không phải thử thách.',
+ben:['Cải thiện thăng bằng, giảm nguy cơ té ngã','Tăng sức mạnh mắt cá, bàn chân','Rèn sự tập trung, tĩnh tâm'],
+st:[['Đứng nghiêng cạnh tường, cách khoảng một gang tay, tay gần tường chạm nhẹ vào tường.','cay0'],['Dồn trọng lượng sang chân gần tường, bàn chân bám đều xuống sàn, gối hơi mềm.','cay0','70 86 70 100'],['Nhấc gót chân kia đặt vào mắt cá chân trụ, mũi chân vẫn chạm sàn (mức 1).','cay2'],['Khi vững, đặt bàn chân vào bắp chân (mức 2). Tuyệt đối không đặt bàn chân vào khớp gối.','cay3'],['Tay còn lại chắp trước ngực hoặc để ở hông. Mắt nhìn một điểm cố định trước mặt. Giữ 3–6 hơi thở.','cay4','100 12 130 12'],['Hạ chân xuống chậm rãi, đổi bên.','cay0']],
+err:['Ép bàn chân vào khớp gối','Hông chân trụ đẩy lệch ra ngoài','Nín thở, đảo mắt'],easy:'Chỉ cần mức 1 (gót chạm mắt cá, mũi chân chạm sàn) là đã luyện được thăng bằng.',care:'Hay chóng mặt, có tiền sử té ngã: luôn tập cạnh tường hoặc lưng ghế chắc chắn, không nhắm mắt.'},
+ghe:{vi:'Cái ghế',sa:'Utkatasana',g:'dung',t:60,hold:'3–5 hơi thở, 2 lần',dc:['ghe'],f:'ghe2',
+why:'Ngồi xuống – đứng lên là động tác ta làm hàng chục lần mỗi ngày; về già, mất khả năng này là mất sự tự lập. Tư thế Ghế là “ngồi xuống chiếc ghế tưởng tượng” rồi dừng giữa chừng: cơ đùi trước, mông và cơ lưng cùng giữ, như một khung chịu lực. Đẩy hông ra sau (chứ không đẩy gối ra trước) giúp tải trọng chia cho khớp háng thay vì dồn hết lên khớp gối.',
+ben:['Tăng sức mạnh đùi, mông — nền tảng của đi lại độc lập','Tăng sức bền lưng','Cơ lớn làm việc giúp tiêu thụ đường, mỡ trong máu'],
+st:[['Đứng hai chân rộng bằng hông, đặt một chiếc ghế phía sau cho yên tâm.','ghe0'],['Thở ra, đẩy mông ra sau và xuống như sắp ngồi vào ghế. Gối co, hướng về ngón chân thứ hai. Hai tay đặt trên đùi.','ghe1','70 70 58 78'],['Nhìn xuống: vẫn thấy ngón chân phía trước đầu gối — nghĩa là gối không vượt quá mũi chân.','ghe1','100 82 100 108'],['Thân trên hơi nghiêng về trước, lưng thẳng. Hít vào, đưa hai tay về trước ngang vai (hoặc giữ tay trên đùi).','ghe2'],['Trọng lượng dồn về gót nhiều hơn mũi chân. Giữ 3–5 hơi thở, thở đều.','ghe2','84 96 84 108'],['Hít vào, ấn gót đứng thẳng dậy.','ghe0','92 30 92 18']],
+err:['Gối vượt xa mũi chân','Cong lưng, cúi đầu','Giơ tay quá đầu khi vai cứng, gây võng lưng'],easy:'Chạm mông nhẹ vào ghế phía sau rồi đứng lên — bài “ngồi – đứng” rất tốt cho người mới.',care:'Đau gối: chỉ hạ một chút. Cao huyết áp: không giữ lâu, không nín thở.'},
+nanggot:{vi:'Nâng gót cạnh ghế',sa:'Biến thể của tư thế Núi',g:'dung',t:90,hold:'10–15 lần',dc:['ghe'],f:'ng1',
+why:'Bắp chân được gọi là “trái tim thứ hai”: mỗi lần cơ bắp chân co lại, nó ép các tĩnh mạch sâu, đẩy máu từ chân trở về tim. Ngồi nhiều, máu dễ ứ ở chân — chân nặng, phù, và khi đứng dậy dễ hoa mắt. Nâng – hạ gót chậm vừa bơm máu, vừa tăng sức mắt cá và cảm nhận bàn chân, hai yếu tố quan trọng của thăng bằng.',
+ben:['Tăng tuần hoàn chân, giảm nặng – phù chân','Tăng sức bắp chân, mắt cá — giảm nguy cơ ngã','Phù hợp người tiểu đường, tiền đình, huyết áp'],
+st:[['Đứng sau lưng ghế chắc chắn (hoặc cạnh bàn bếp), tay đặt nhẹ lên lưng ghế, hai chân rộng bằng hông.','ng0'],['Đứng thẳng như tư thế Núi, trọng lượng đều hai chân.','ng0'],['Hít vào, nâng gót từ từ lên, dồn trọng lượng lên gốc ngón cái và ngón trỏ, đếm 1–2.','ng1','66 40 66 26'],['Giữ một nhịp trên cao, không để mắt cá lật ra ngoài.','ng1'],['Thở ra hạ gót xuống thật chậm, đếm 1–2–3–4. Lặp lại 10–15 lần.','ng0','66 26 66 40']],
+err:['Hạ gót “bịch” xuống','Bám ghế quá chặt, dồn sức lên tay','Mắt cá lật ra ngoài'],easy:'Ngồi trên ghế nâng – hạ gót nếu đứng chưa vững.',care:'Tiểu đường có tê bì bàn chân: đi tất chống trượt, kiểm tra bàn chân sau tập.'},
+gapghe:{vi:'Gập người lưng phẳng với ghế',sa:'Ardha Uttanasana',g:'dung',t:60,hold:'4–6 hơi thở',dc:['ghe'],f:'gg2',
+why:'Gập người chạm tay xuống sàn là hình ảnh quen thuộc của yoga, nhưng với người đùi sau cứng, cơ thể sẽ tự “bù” bằng cách cong tròn lưng — đúng tư thế làm tăng áp lực lên đĩa đệm và thân đốt sống. Gập ở khớp háng với lưng phẳng, tay tựa ghế, cho đùi sau được kéo giãn mà cột sống vẫn ở vị trí trung tính, như một thanh dầm thẳng xoay quanh bản lề hông.',
+ben:['Kéo giãn đùi sau, bắp chân an toàn','Kéo dài cột sống, giảm cảm giác nén lưng','Tập “bản lề hông” — cách cúi nhặt đồ đúng trong đời sống'],
+st:[['Đứng đối diện lưng ghế (hoặc mặt bàn), cách khoảng một sải tay.','gg0'],['Hai bàn chân rộng bằng hông, gối hơi mềm.','gg0','72 88 64 88'],['Thở ra, gập người ở khớp háng: đẩy mông ra sau, thân trên hạ về trước, tay vươn tới lưng ghế.','gg1','50 58 40 62'],['Đặt hai tay lên lưng ghế. Chỉnh chân để lưng phẳng song song mặt sàn, tai nằm giữa hai cánh tay.','gg2','62 50 102 48'],['Hít vào kéo dài từ xương cụt đến đỉnh đầu; thở ra thả lỏng vai. Giữ 4–6 hơi thở.','gg2'],['Ra: bước lại gần ghế, co gối, đứng dậy từ từ với lưng thẳng.','gg1']],
+err:['Cong lưng, võng vai','Khóa cứng gối','Đứng bật dậy bằng lưng'],easy:'Đặt tay lên mặt bàn cao hơn hoặc lên tường. Co gối nhiều hơn.',care:'Đây là lựa chọn thay thế an toàn cho các tư thế gập người sâu, đặc biệt khi loãng xương hoặc đau lưng. Người hay chóng mặt: đầu vẫn ngang hông, đứng dậy thật chậm.'},
+tre:{vi:'Đứa trẻ',sa:'Balasana',g:'quy',t:60,hold:'5–10 hơi thở',dc:['gach','goi','tham'],f:'tre2',
+why:'Khi trán được đặt xuống và lưng buông lỏng, hệ thần kinh nhận tín hiệu an toàn: nhịp tim chậm lại, hơi thở sâu hơn. Đây là tư thế nghỉ — bạn có thể quay về bất cứ lúc nào trong buổi tập. Người trung niên cần kê đỡ đầy đủ vì khớp gối và mắt cá thường không còn gập sâu được như trước.',
+ben:['Nghỉ ngơi, làm dịu hệ thần kinh','Giãn nhẹ lưng dưới, hông','Cảm nhận hơi thở vào vùng lưng'],
+st:[['Quỳ trên thảm, hai ngón chân cái chạm nhau, hai đầu gối mở rộng bằng thảm.','tre0'],['Thở ra, hạ mông về phía gót chân (không cần chạm gót).','tre0','68 82 68 94'],['Gập người về trước, hai tay trượt trên sàn.','tre1','120 60 132 72'],['Đặt trán lên viên gạch hoặc gối kê. Duỗi hai tay về trước, hoặc để xuôi theo thân nếu vai mỏi.','tre2'],['Thở chậm, cảm nhận lưng phồng lên khi hít vào. Giữ 5–10 hơi thở.','tre2']],
+err:['Cố ép mông chạm gót khi gối đau','Để trán treo lơ lửng làm căng cổ'],easy:'Đặt gối dày giữa đùi và bắp chân, một gối ôm dọc dưới ngực. Không quỳ được: ngồi ghế, gập người tựa trán lên gối đặt trên bàn.',care:'Tiền đình, cao huyết áp: kê trán cao để đầu không thấp hơn tim nhiều. Loãng xương, thoát vị: dùng phiên bản ngồi ghế.'},
+caycau:{vi:'Cây cầu',sa:'Setu Bandha Sarvangasana',g:'nam',t:90,hold:'3–5 hơi thở, 2–3 lần',dc:['tham'],f:'cau1',
+why:'Ngồi nhiều làm cơ mông “ngủ quên” và cơ gập hông phía trước co rút, khiến lưng dưới phải gánh thay. Cây cầu đánh thức cơ mông và đùi sau — những cơ trực tiếp đỡ khung chậu và lưng dưới — trong tư thế nằm, nên cột sống không phải chịu trọng lượng. Cổ nằm tự nhiên trên sàn, khác hẳn tư thế Đứng bằng vai.',
+ben:['Tăng sức mạnh mông, đùi sau, lưng dưới','Mở phần trước hông và ngực','Giảm đau lưng do ngồi lâu'],
+st:[['Nằm ngửa, co hai gối, bàn chân đặt trên sàn rộng bằng hông, gót gần mông (ngón tay chạm được gót).','cau0'],['Hai tay xuôi theo thân, lòng bàn tay úp, ấn nhẹ xuống sàn.','cau0','66 98 66 108'],['Thở ra, ấn bàn chân xuống sàn, cuộn từ từ nâng mông lên — xương cụt trước, rồi từng đốt lưng.','caumid','80 100 80 84'],['Nâng đến độ cao thoải mái (chưa cần thành đường thẳng). Hai gối song song, không mở ra hai bên.','cau1'],['Giữ 3–5 hơi thở. Không quay đầu sang bên khi đang nâng.','cau1','14 88 34 88'],['Thở ra, hạ lưng xuống từng đốt, từ lưng trên đến mông. Nghỉ, lặp lại 2–3 lần.','cau0','84 86 84 98']],
+err:['Quay đầu nhìn sang bên — nguy hiểm cho cổ','Đẩy mông quá cao làm võng lưng dưới','Hai gối mở toang ra ngoài'],easy:'Chỉ nâng mông lên vài phân rồi hạ xuống theo nhịp thở, hoặc dùng gạch đỡ (xem Cây cầu có gạch).',care:'Bệnh lý cổ: kê khăn mỏng dưới vai, nâng thấp. Cao huyết áp: nâng thấp, giữ ngắn.'},
+nhansu:{vi:'Nhân sư',sa:'Salamba Bhujangasana',g:'nam',t:60,hold:'4–6 hơi thở',dc:['tham','chan'],f:'ns2',
+why:'Cả ngày ta cúi về trước: nhìn điện thoại, làm việc bàn giấy, nấu ăn. Theo thời gian lưng trên gù dần, ngực khép lại, hơi thở nông. Nhân sư là tư thế ngửa lưng nhẹ: cẳng tay đỡ phần lớn trọng lượng nên cơ lưng chỉ làm việc vừa phải, lưng dưới không bị ép gập sâu như ở tư thế Rắn hổ mang đầy đủ hay Bánh xe.',
+ben:['Chống gù lưng, mở ngực','Tăng sức mạnh cơ dọc sống lưng','Bù trừ cho những giờ cúi người'],
+st:[['Nằm sấp, hai chân duỗi thẳng rộng bằng hông, mu bàn chân áp sàn, trán đặt trên sàn.','ns0'],['Đặt khuỷu tay ngay dưới vai, cẳng tay song song, lòng bàn tay úp.','ns1'],['Hít vào, ấn cẳng tay xuống, nhẹ nhàng nâng đầu và ngực lên.','ns2','60 98 60 84'],['Kéo vai xa tai, kéo ngực về phía trước như muốn trượt qua giữa hai cánh tay.','ns2','70 72 56 66'],['Cổ dài, nhìn thẳng hoặc hơi chúc — không ngửa cổ ra sau. Giữ 4–6 hơi thở.','ns2'],['Thở ra hạ xuống, quay đầu sang một bên nằm nghỉ.','ns0']],
+err:['Ngửa cổ ra sau','So vai, rụt cổ','Đẩy khuỷu tay ra xa phía trước để ngửa sâu hơn'],easy:'Đặt khuỷu tay xa vai hơn về phía trước — độ ngửa sẽ nhẹ hơn. Kê chăn dưới hông nếu bị cấn.',care:'Đau lưng dưới hoặc tê lan xuống chân khi ngửa: hạ thấp ngực, hoặc bỏ qua và hỏi bác sĩ, kỹ thuật viên vật lý trị liệu.'},
+omgoi:{vi:'Nằm ôm gối',sa:'Apanasana',g:'nam',t:60,hold:'6–8 hơi thở',dc:['tham'],f:'og1',
+why:'Sau các tư thế ngửa lưng và chịu lực, lưng dưới cần một chuyển động ngược lại để thư giãn. Ôm gối nhẹ khi nằm giúp cơ lưng dưới giãn ra, trong khi sàn nhà đỡ toàn bộ cột sống. Kết hợp với hơi thở, bụng được xoa bóp nhẹ.',
+ben:['Thư giãn lưng dưới','Xoa bóp nhẹ vùng bụng, hỗ trợ tiêu hóa','Cân bằng lại sau các tư thế ngửa lưng'],
+st:[['Nằm ngửa, co hai gối, bàn chân trên sàn.','cau0'],['Đưa hai gối lên phía ngực, hai tay ôm nhẹ quanh ống chân hoặc sau đùi (sau đùi nhẹ cho gối hơn).','og1'],['Lưng, vai và đầu vẫn nằm trên sàn. Vai thả lỏng.','og1'],['Thở ra, kéo nhẹ gối về gần ngực; hít vào, nới tay cho gối ra xa một chút.','og1','96 56 86 64'],['Có thể lắc nhẹ sang hai bên để xoa bóp lưng. Giữ 6–8 hơi thở.','og1']],
+err:['Nhấc đầu khỏi sàn để chạm gối','Kéo mạnh tay ép gối'],easy:'Ôm từng chân một, chân kia co trên sàn.',care:'Loãng xương, thoát vị đĩa đệm: ôm từng chân một và kéo rất nhẹ, lưng dưới vẫn phẳng trên sàn.'},
+gactuong:{vi:'Gác chân lên tường',sa:'Viparita Karani',g:'nam',t:180,hold:'1–5 phút',dc:['goi','chan'],f:'gt1',
+why:'Đây là cách “đảo ngược” hiền lành thay cho Trồng chuối hay Đứng bằng vai. Chân ở cao hơn tim, trọng lực giúp máu và dịch ở chân trở về dễ hơn — chân nhẹ hẳn sau một ngày đứng hay ngồi lâu. Nhưng đầu và cổ vẫn nằm yên trên sàn, không gánh chút trọng lượng nào.',
+ben:['Giảm mỏi, nặng chân','Thư giãn sâu, dễ ngủ','Một tư thế đảo ngược không đè lên cổ'],
+st:[['Ngồi nghiêng, một bên hông sát chân tường.','gt0'],['Từ từ ngả lưng xuống sàn đồng thời xoay người, đưa hai chân lên tường.','gt1','70 80 100 50 116 40'],['Nhích mông lại gần tường đến mức thoải mái — mặt sau đùi căng thì lùi ra xa.','gt1','94 98 106 98'],['Hai tay để hai bên, lòng bàn tay ngửa. Nhắm mắt, thở chậm 1–5 phút.','gt1'],['Ra: co gối, nghiêng sang một bên, nằm nghỉ vài hơi rồi chống tay ngồi dậy từ từ.','gtn']],
+err:['Ngồi bật dậy đột ngột — dễ choáng','Cố ép mông sát tường khi đùi sau căng'],easy:'Gác bắp chân lên mặt ghế thay vì tường: hông và gối đều gập vuông góc.',care:'Tăng nhãn áp, cao huyết áp chưa kiểm soát, bệnh tim, bệnh võng mạc do tiểu đường: dùng phiên bản gác chân lên ghế và hỏi bác sĩ.'},
+thugian:{vi:'Thư giãn',sa:'Savasana',g:'nam',t:300,hold:'5–10 phút',dc:['goi','chan','tham'],f:'svgoi',
+why:'Nhiều người bỏ qua tư thế cuối vì nghĩ “nằm thì có gì mà tập”. Thực ra đây là lúc cơ thể chuyển từ trạng thái hoạt động sang nghỉ ngơi – phục hồi, tích hợp những gì vừa luyện. Nằm yên mà tỉnh thức là kỹ năng khó nhất, và quý nhất, của yoga.',
+ben:['Giảm căng thẳng, hạ nhịp tim','Phục hồi sau buổi tập','Rèn khả năng buông bỏ, tĩnh tâm'],
+st:[['Nằm ngửa, hai chân duỗi thoải mái, bàn chân đổ tự nhiên ra hai bên. Đau lưng thì kê gối ôm dưới khoeo.','svgoi'],['Hai tay cách thân khoảng một gang, lòng bàn tay ngửa. Đắp chăn mỏng cho ấm.','sv'],['Nhắm mắt. Thả lỏng lần lượt: bàn chân, bắp chân, đùi, hông, bụng, ngực, vai, cánh tay, mặt — đặc biệt là hàm, lưỡi và vùng giữa hai lông mày.','sv'],['Để hơi thở tự nhiên. Khi tâm trí lang thang, nhẹ nhàng quay về cảm nhận hơi thở. Nằm 5–10 phút.','sv'],['Ra: cử động ngón tay, ngón chân, co gối, nghiêng sang phải, nằm vài hơi rồi chống tay ngồi dậy.','gtn']],
+err:['Bỏ qua tư thế này','Ngồi bật dậy ngay','Nằm trong phòng lạnh không đắp gì'],easy:'Kê khăn mỏng dưới đầu nếu cổ khó chịu.',care:'Khó thở khi nằm ngửa: nằm nghiêng trái, kê gối giữa hai gối.'},
+tholp:{vi:'Thở luân phiên hai lỗ mũi',sa:'Nadi Shodhana',g:'tho',t:180,hold:'5–9 vòng',dc:['goi'],f:'tholp',
+why:'Trong ngày, hai lỗ mũi luân phiên thông thoáng nhiều ít khác nhau theo chu kỳ tự nhiên. Bài thở luân phiên dùng ngón tay khép từng bên, buộc hơi thở chậm lại và đều hơn; sự chú tâm vào ngón tay và hơi thở cũng kéo tâm trí ra khỏi dòng lo nghĩ. Các phân tích tổng hợp ghi nhận yoga hạ huyết áp rõ nhất khi có phần thở và thư giãn.',
+ben:['Làm dịu thần kinh, giảm lo âu','Hỗ trợ hạ huyết áp','Dễ ngủ hơn khi tập buổi tối'],
+st:[['Ngồi thẳng lưng trên ghế hoặc xếp bằng trên gối kê, vai thả lỏng.','ngoi'],['Tay phải: gập ngón trỏ và ngón giữa vào lòng bàn tay; ngón cái để khép lỗ mũi phải, ngón áp út để khép lỗ mũi trái. Tay trái đặt trên đùi.','tholp'],['Khép lỗ mũi phải, hít vào chậm qua lỗ mũi trái (đếm 4).','tholp','66 30 74 38'],['Khép lỗ mũi trái, mở bên phải, thở ra chậm qua lỗ mũi phải (đếm 6). Rồi hít vào bên phải (đếm 4).','tholp','94 38 102 30'],['Khép phải, thở ra bên trái (đếm 6) — đó là một vòng. Làm 5–9 vòng, không nín thở giữa các lần.','tholp'],['Hạ tay, thở tự nhiên vài hơi, cảm nhận cơ thể.','ngoi']],
+err:['Nín thở giữa hít và thở','Ấn mạnh làm lệch sống mũi','Gồng vai tay phải'],easy:'Tay mỏi: tì khuỷu tay lên bàn. Nghẹt mũi: chỉ thở chậm bằng cả hai bên mũi.',care:'Cao huyết áp, tim mạch: tuyệt đối không nín thở, không thở nhanh mạnh kiểu “ống bễ”.'},
+gapcam:{vi:'Thu cằm – đưa đầu về trục',sa:'Bài bổ trợ cho cổ',g:'ngoi',t:60,hold:'8–10 lần',dc:['ghe'],f:'cg1',
+why:'Đầu người nặng khoảng 4,5–5,5 kg. Khi đầu đưa ra trước (nhìn điện thoại, máy tính, đọc sách), các cơ sau gáy phải kéo giữ như một cánh tay đòn dài ra — đầu càng chồm ra trước, tải lên cổ càng tăng. Thu cằm luyện lớp cơ gập sâu phía trước cổ, đưa đầu về đúng trục trên vai, giảm tải cho đĩa đệm và khớp cổ.',
+ben:['Giảm đau mỏi cổ gáy','Chỉnh dáng đầu chồm ra trước','Làm được ở bàn làm việc, trên xe'],
+st:[['Ngồi thẳng trên ghế, hai bàn chân chạm sàn, lưng không tựa.','ghesd'],['Nhận ra tư thế sai: đầu chồm về trước, cằm nhô ra — tư thế quen thuộc khi dùng điện thoại.','cgf','80 18 94 18'],['Nhẹ nhàng đẩy cằm ra sau theo đường ngang (như tạo “cằm đôi”), mắt vẫn nhìn thẳng — không cúi đầu.','cg1','94 26 84 26'],['Giữ 3–5 giây, cảm nhận gáy dài ra. Thở bình thường.','cg1','76 14 76 4'],['Thả về tự nhiên. Lặp 8–10 lần, làm vài lần trong ngày.','ghesd']],
+err:['Cúi gập đầu xuống thay vì đẩy ngang','Ngửa cằm lên','Làm mạnh, giật cục'],easy:'Nằm ngửa, gáy kê khăn mỏng, ấn nhẹ gáy xuống khăn.',care:'Tê lan xuống tay tăng lên khi tập: dừng lại và đi khám.'},
+thalongvai:{vi:'Thả lỏng cổ vai',sa:'Bài bổ trợ – ngồi ghế',g:'ngoi',t:90,hold:'3 hơi thở mỗi bên',dc:['ghe'],f:'ngP',
+why:'Cơ thang và cơ nâng vai nối từ gáy xuống vai. Khi lo lắng hay ngồi làm việc lâu, chúng co lên — “vai đeo lên tai” — kéo căng cổ, gây mỏi gáy, nhức đầu. Chủ động nhún vai rồi thả rơi giúp cơ cảm nhận sự khác biệt giữa gồng và buông; nghiêng cổ chậm kéo giãn nhẹ phía bên cổ.',
+ben:['Giảm căng cơ vai gáy','Giảm nhức đầu do căng cơ','Thư giãn giữa giờ làm việc'],
+st:[['Ngồi thẳng trên ghế, hai tay buông thả hai bên.','ghetr'],['Hít vào, nhún hai vai lên phía tai.','ghetr','58 46 58 32|102 46 102 32'],['Thở ra, thả vai rơi xuống nhẹ nhàng. Lặp 5 lần.','ghetr','58 32 58 46|102 32 102 46'],['Nghiêng đầu sang phải, tai hướng về vai — vai trái vẫn ở dưới. Giữ 3 hơi thở, không ấn tay lên đầu.','ngP'],['Đưa đầu về giữa, nghiêng sang trái, giữ 3 hơi thở.','ngT'],['Về giữa, xoay vai ra sau thật chậm 5 vòng.','ghetr','60 30 54 40 62 48|100 30 106 40 98 48']],
+err:['Xoay cổ vòng tròn nhanh','Dùng tay kéo đầu','Nhún vai mà nín thở'],easy:'Chỉ làm phần nhún – thả vai.',care:'Chóng mặt khi nghiêng cổ: giảm biên độ, làm chậm hơn hoặc bỏ phần nghiêng cổ.'},
+van:{vi:'Vặn người nhẹ trên ghế',sa:'Bharadvajasana trên ghế',g:'ngoi',t:60,hold:'3–5 hơi thở mỗi bên',dc:['ghe'],f:'van',
+why:'Cột sống không chỉ cúi, ngửa mà còn xoay. Xoay nhẹ khi ngồi thẳng giúp các khớp nhỏ ở lưng giữa linh hoạt — đoạn này xoay tốt nhất, còn lưng dưới chỉ xoay rất ít. Bí quyết an toàn: lưng luôn thẳng dài, xoay bằng cơ thân mình, tay chỉ đặt nhẹ, không dùng làm đòn bẩy.',
+ben:['Linh hoạt lưng giữa','Giảm cứng lưng do ngồi lâu','Mở ngực, thở dễ hơn'],
+st:[['Ngồi giữa ghế, hai bàn chân chạm sàn, đầu gối thẳng hàng với hông.','ghetr'],['Hít vào, kéo dài cột sống lên cao như mọc thêm một đốt.','ghetr','80 12 80 2'],['Thở ra, xoay nhẹ thân trên sang phải: tay trái đặt lên gối phải, tay phải đặt lên lưng ghế.','van','62 60 70 50 84 48'],['Xoay từ bụng, rồi ngực, cuối cùng là đầu. Chỉ xoay đến khi còn thở dễ dàng. Giữ 3–5 hơi thở.','van'],['Hít vào trở về giữa, đổi bên.','ghetr']],
+err:['Kéo tay để xoay sâu thêm','Gù lưng khi xoay','Xoay cổ quá mức'],easy:'Chỉ xoay nửa biên độ, hai tay đặt trên đùi.',care:'Thoát vị đĩa đệm, loãng xương: hỏi bác sĩ trước; nếu tập, chỉ xoay rất nhẹ.'},
+keodui:{vi:'Nằm kéo giãn đùi sau với dây',sa:'Supta Padangusthasana',g:'nam',t:120,hold:'5–8 hơi thở mỗi bên',dc:['day','tham'],f:'kd2',
+why:'Cơ đùi sau bám vào xương chậu. Khi cơ này cứng, nó kéo chậu xoay ra sau, làm mất độ cong tự nhiên của lưng dưới — một nguyên nhân hay gặp của đau lưng. Kéo giãn khi nằm ngửa cho phép lưng được sàn đỡ hoàn toàn; sợi dây là “cánh tay nối dài” để không phải cúi gập người với tới bàn chân.',
+ben:['Giãn đùi sau an toàn cho lưng','Giảm căng lưng dưới','Không cần dẻo vẫn tập được'],
+st:[['Nằm ngửa, co hai gối, bàn chân đặt trên sàn. Để dây tập bên cạnh.','cau0'],['Co gối phải về phía ngực, vòng dây qua lòng bàn chân, hai tay cầm hai đầu dây.','kd1'],['Thở ra, duỗi chân lên phía trần nhà. Gót đẩy lên, gối có thể hơi co.','kd2','104 56 100 42'],['Vai, đầu, lưng nằm yên trên sàn; nới dây đến khi chỉ thấy căng vừa ở mặt sau đùi. Giữ 5–8 hơi thở.','kd2'],['Co gối, tháo dây, đặt chân xuống. Đổi bên.','cau0']],
+err:['Kéo dây mạnh làm mông nhấc khỏi sàn','Nhấc đầu, gồng vai','Ép gối thẳng tưng khi đùi sau cứng'],easy:'Giữ chân kia co, bàn chân trên sàn — lưng dưới dễ chịu hơn.',care:'Thoát vị đĩa đệm, đau thần kinh tọa: thấy tê hoặc đau lan xuống chân thì hạ chân thấp hơn hoặc dừng.'},
+movai:{vi:'Mở vai với dây',sa:'Bài mở vai – đứng',g:'dung',t:60,hold:'6–8 lần',dc:['day'],f:'mv1',
+why:'Khớp vai là khớp linh hoạt nhất cơ thể, nhưng nếu ít dùng hết tầm, bao khớp dần co rút — sau 50 tuổi nhiều người không còn giơ tay thẳng lên được. Cầm dây với hai tay thật rộng giúp nâng tay lên cao mà vai không phải gồng ép; cử động lặp lại nhẹ nhàng như “bôi trơn” khớp.',
+ben:['Giữ tầm vận động khớp vai','Giảm căng vai gáy, mở ngực','Hỗ trợ dáng đứng thẳng'],
+st:[['Đứng như tư thế Núi, hai tay cầm dây trước đùi, hai tay cách nhau rộng hơn vai nhiều.','mv0'],['Hít vào, nâng hai tay thẳng về trước rồi lên cao quá đầu — chỉ đến mức vai còn thoải mái.','mv1','46 50 46 20|114 50 114 20'],['Giữ một hơi thở. Xương sườn không bung ra trước, lưng không võng.','mv1'],['Thở ra hạ tay về trước đùi. Lặp 6–8 lần.','mv0','46 20 46 50|114 20 114 50']],
+err:['Hai tay cầm quá hẹp','Võng lưng để tay lên cao hơn','Đưa tay ra sau lưng quá mức'],easy:'Chỉ nâng tay ngang vai.',care:'Đau nhói trong khớp vai hoặc vừa chấn thương vai: hỏi bác sĩ trước. Cao huyết áp: không giữ tay trên cao lâu.'},
+caugach:{vi:'Cây cầu có gạch đỡ',sa:'Setu Bandha có đỡ',g:'nam',t:120,hold:'1–3 phút',dc:['gach','tham'],f:'caugach',
+why:'Phiên bản nghỉ ngơi của Cây cầu: viên gạch đỡ xương cùng nên cơ không phải làm việc, phần trước hông và ngực mở ra nhẹ nhàng trong khi lưng dưới được nâng đỡ. Tốt cho những ngày mệt, hoặc khi chưa đủ sức giữ Cây cầu lâu.',
+ben:['Mở phần trước hông','Thư giãn lưng dưới','Nghỉ ngơi chủ động'],
+st:[['Nằm ngửa, co gối như Cây cầu, đặt viên gạch bên hông.','cau0'],['Ấn chân nâng mông lên, luồn viên gạch vào dưới xương cùng — phần xương phẳng giữa hai mông, không phải lưng dưới.','cau1'],['Hạ mông xuống ngồi trên gạch, dùng mặt thấp nhất của gạch. Hai tay thả lỏng hai bên.','caugach','84 74 84 84'],['Thở chậm 1–3 phút, cảm nhận phía trước hông mở ra.','caugach'],['Nâng mông, rút gạch ra, hạ lưng xuống từ từ, ôm gối nghỉ.','cau0']],
+err:['Đặt gạch dưới lưng dưới thay vì xương cùng','Dùng mặt gạch cao ngay từ đầu'],easy:'Dùng chăn gấp dày thay cho gạch.',care:'Đau lưng dưới khi nằm trên gạch: hạ gạch thấp hơn hoặc bỏ ra.'},
+kepbong:{vi:'Cây cầu kẹp bóng',sa:'Setu Bandha với bóng',g:'nam',t:90,hold:'8–10 lần',dc:['bong','tham'],f:'kb1',
+why:'Kẹp bóng giữa hai gối đánh thức nhóm cơ khép mặt trong đùi, vốn phối hợp với cơ sàn chậu và cơ bụng sâu. Hai đầu gối không bị đổ ra ngoài, cầu nâng lên thẳng hàng hơn — vừa an toàn cho lưng, vừa luyện sức mạnh toàn diện vùng chậu hông.',
+ben:['Tăng sức cơ mặt trong đùi, sàn chậu','Ổn định khung chậu, lưng dưới','Giữ gối thẳng hàng'],
+st:[['Nằm ngửa co gối như Cây cầu, đặt quả bóng mềm giữa hai đầu gối.','kb0'],['Ép nhẹ bóng — khoảng 30% sức — và giữ lực ép suốt bài.','kb0','92 76 100 80'],['Thở ra, nâng mông lên vừa phải, vẫn ép bóng.','kb1','80 100 80 86'],['Giữ 2–3 hơi thở; đầu, cổ nằm yên.','kb1'],['Thở ra hạ xuống từng đốt sống. Lặp 8–10 lần.','kb0']],
+err:['Ép bóng quá mạnh rồi nín thở','Nâng mông quá cao'],easy:'Chỉ ép – thả bóng khi nằm, không nâng mông.',care:'Đau khớp háng: ép nhẹ hơn.'},
+moguc:{vi:'Nằm mở ngực trên gối ôm',sa:'Matsyasana có đỡ',g:'nam',t:180,hold:'2–5 phút',dc:['goi','chan'],f:'mg',
+why:'Ngược hẳn với tư thế cúi người hằng ngày: gối ôm đặt dọc dưới lưng giúp ngực mở ra, vai rơi xuống, hơi thở tự nhiên sâu hơn. Vì được đỡ hoàn toàn, cơ không phải gắng sức và cổ không bị ngửa — khác với tư thế Con cá truyền thống.',
+ben:['Mở ngực, chống gù','Thở sâu và êm hơn','Thư giãn sau ngày làm việc'],
+st:[['Đặt gối ôm dọc trên thảm. Ngồi trước đầu gối ôm, lưng quay về phía gối.','mg0'],['Chống tay ra sau, từ từ ngả lưng nằm dọc lên gối ôm. Đầu kê thêm chăn gấp để cằm hơi hướng về ngực.','mg'],['Hai tay mở sang hai bên, lòng bàn tay ngửa. Chân duỗi hoặc co gối tùy thích.','mg'],['Nằm thở chậm 2–5 phút.','mg'],['Ra: co gối, nghiêng sang bên, trượt khỏi gối ôm, chống tay ngồi dậy từ từ.','gtn']],
+err:['Để đầu ngửa rơi khỏi gối — căng cổ','Dùng gối ôm quá cao khi mới tập'],easy:'Dùng chăn cuộn tròn thay cho gối ôm.',care:'Thoát vị đĩa đệm, đau lưng khi ngửa: dùng chăn mỏng, thấp.'}
+};
+
+/* ============ MỤC BỆNH ============ */
+const B=[
+{id:'dau-lung',vi:'Đau lưng',sc:'thong',one:'Mỏi, cứng, đau vùng thắt lưng do ngồi lâu, cơ yếu.',
+hieu:'Phần lớn đau lưng ở tuổi trung niên là đau “cơ học”: cơ bụng và cơ mông yếu đi, cơ gập hông phía trước co rút vì ngồi lâu, nên các cơ nhỏ quanh cột sống thắt lưng phải gồng thay, mỏi và co cứng. Cột sống giống một cột mảnh cần dây néo đều các phía; khi “dây néo” là cơ lõi yếu, cột chịu tải lệch.',
+loi:'Đánh thức cơ lõi và cơ mông, cho cột sống chuyển động nhẹ trong biên độ không đau, và thư giãn những cơ đang co cứng. Đều đặn mỗi ngày quan trọng hơn tập mạnh.',
+tranh:['Gập người sâu, cong tròn lưng, nhất là khi đang cầm vật nặng','Vặn xoắn mạnh, dùng tay bẩy','Uốn lưng sâu (Bánh xe, Lạc đà)','Nằm ngửa nâng thẳng hai chân lên'],
+bs:['Đau kèm tê bì, yếu chân','Tê vùng mông – bẹn, rối loạn tiểu tiện, đại tiện: đi cấp cứu ngay','Đau sau ngã hoặc chấn thương','Kèm sốt, sụt cân không rõ lý do, đau dữ dội về đêm'],
+ds:[['ngoitho',120],['meobo',90],['chimcho',120,'Bài quan trọng nhất cho người đau lưng — tập chậm, chất lượng hơn số lượng.'],['caycau',90],['keodui',120],['omgoi',60],['gapghe',60],['thugian',300,'Kê gối ôm dưới khoeo chân để lưng dưới được nghỉ.']],
+them:'Cứ mỗi 30–45 phút ngồi, đứng dậy đi lại 1–2 phút. Khi nhặt đồ dưới đất, co gối và gập ở hông như bài “Gập người lưng phẳng”, không cúi cong lưng.'},
+{id:'tien-dinh',vi:'Tiền đình, chóng mặt, hoa mắt',sc:'sen',one:'Choáng váng khi đổi tư thế, mất thăng bằng, sợ ngã.',
+hieu:'Tai trong có bộ phận giữ thăng bằng gọi là tiền đình, làm việc cùng mắt và các cảm biến ở bàn chân. Khi một nguồn tín hiệu bị nhiễu — tinh thể nhỏ trong tai trong lệch chỗ, máu lên não không đủ trong chốc lát, huyết áp tụt khi đứng dậy nhanh — não nhận thông tin mâu thuẫn, và ta thấy chóng mặt, hoa mắt.',
+loi:'Yoga không chữa được nguyên nhân, nhưng luyện thăng bằng có điểm tựa, đổi tư thế thật chậm và thở chậm giúp cơ thể vững vàng, tự tin hơn và giảm nguy cơ ngã. Nguyên tắc vàng: đầu luôn cao hơn tim, mọi chuyển tư thế đều chậm.',
+tranh:['Mọi tư thế cúi đầu thấp hơn tim: gập người sâu, Chó úp mặt, trồng chuối','Xoay, ngửa hoặc gập cổ nhanh','Ngồi bật dậy từ tư thế nằm','Tập khi đang trong cơn chóng mặt','Nhắm mắt khi đứng thăng bằng'],
+bs:['Chóng mặt kèm nói khó, méo miệng, yếu hoặc tê nửa người, nhìn đôi, đau đầu dữ dội: gọi cấp cứu 115 ngay','Chóng mặt lần đầu, hoặc tái diễn mà chưa rõ nguyên nhân','Kèm ù tai, nghe kém','Ngất, ngã'],
+ds:[['ngoitho',120,'Ngồi trên ghế, mắt mở nhìn một điểm cố định.'],['nui',60,'Đứng cạnh tường.'],['nanggot',90,'Luôn bám lưng ghế.'],['cay',90,'Chỉ tập mức 1, tay chạm tường suốt bài.'],['thalongvai',90,'Chỉ nhún – thả vai; nghiêng cổ thật chậm hoặc bỏ qua.'],['caycau',60,'Nâng thấp. Khi xong, nghiêng người sang bên trước khi ngồi dậy.'],['thugian',300,'Kê gối dưới đầu. Ra khỏi tư thế: nghiêng sang bên, nằm 3 hơi, ngồi 3 hơi, rồi mới đứng.']],
+them:'Uống đủ nước, không tập lúc quá đói. Trong nhà, dọn lối đi thoáng, bật đèn ngủ ban đêm. Buổi sáng, ngồi bên mép giường vài hơi thở rồi hãy đứng dậy.'},
+{id:'thoai-hoa-lung',vi:'Thoái hóa cột sống thắt lưng',sc:'doi',one:'Cứng lưng buổi sáng, đau âm ỉ, đỡ khi vận động nhẹ.',
+hieu:'Theo tuổi, đĩa đệm mất nước và mỏng đi; các khớp nhỏ phía sau đốt sống phải chịu tải nhiều hơn và mọc gai xương. Giống một kết cấu cũ: vật liệu không thay mới được, nhưng ta có thể giảm tải và tăng cường “hệ giằng” xung quanh. Cứng lưng buổi sáng, đỡ dần khi vận động nhẹ là dấu hiệu điển hình.',
+loi:'Chuyển động nhẹ nhàng, đều đặn để nuôi khớp; tăng sức cơ lõi và cơ mông để san sẻ tải trọng; tránh ép khớp ở biên độ cuối.',
+tranh:['Uốn lưng sâu — ép vào các khớp nhỏ phía sau','Gập người sâu, nhất là khi mang vác','Vặn xoắn mạnh','Nhảy, động tác giật cục'],
+bs:['Đi một đoạn phải dừng lại vì đau, tê chân (có thể hẹp ống sống)','Tê, yếu chân','Rối loạn tiểu tiện, đại tiện'],
+ds:[['ngoitho',120],['meobo',90,'Biên độ vừa phải, không võng lưng sâu.'],['chimcho',120],['caycau',90],['ghe',60,'Có ghế phía sau, có thể chạm mông vào ghế rồi đứng lên.'],['van',60,'Xoay rất nhẹ.'],['omgoi',60],['thugian',300]],
+them:'Đi bộ đều đặn trên đường bằng phẳng là người bạn tốt của cột sống thoái hóa. Giữ cân nặng hợp lý để giảm tải cho lưng.'},
+{id:'thoai-hoa-co',vi:'Thoái hóa đốt sống cổ',sc:'karst',one:'Mỏi gáy, cứng cổ, đau vai, có khi tê lan xuống tay.',
+hieu:'Cổ phải đỡ cái đầu nặng khoảng 4,5–5,5 kg. Khi đầu đưa ra trước — nhìn điện thoại, máy tính, cúi viết — tải trọng lên cổ tăng lên như một cánh tay đòn dài ra. Lâu ngày đĩa đệm cổ mòn, gai xương hình thành, cơ vai gáy co cứng gây đau, có khi tê lan xuống tay.',
+loi:'Đưa đầu về đúng trục, tăng sức lớp cơ sâu ở cổ và cơ lưng trên, thả lỏng vai gáy, mở ngực để bớt gù.',
+tranh:['Trồng chuối bằng đầu, Đứng bằng vai, Cái cày','Ngửa cổ ra sau mạnh','Xoay cổ vòng tròn nhanh','Nằm sấp quay đầu sang một bên quá lâu','Tự bẻ, kéo cổ'],
+bs:['Tê, yếu tay, cầm nắm vụng về','Đi đứng loạng choạng','Chóng mặt khi xoay cổ','Đau cổ sau chấn thương, tai nạn'],
+ds:[['ngoitho',120],['gapcam',60],['thalongvai',90],['movai',60,'Chỉ nâng tay đến mức vai thoải mái.'],['meobo',90,'Giữ cổ thẳng theo lưng, không ngửa, không gập cổ.'],['nhansu',60,'Nhìn xuống sàn, cổ dài; nếu tê tay tăng thì bỏ qua.'],['moguc',180,'Kê chăn dưới đầu để cổ không bị ngửa.'],['thugian',300,'Kê khăn mỏng dưới đầu.']],
+them:'Nâng màn hình máy tính ngang tầm mắt, đưa điện thoại lên cao thay vì cúi xuống. Gối ngủ vừa đủ để cổ thẳng hàng với lưng.'},
+{id:'thoat-vi',vi:'Thoát vị đĩa đệm',sc:'song',one:'Đau lưng lan xuống mông, chân (hoặc lan xuống tay ở cổ).',
+hieu:'Đĩa đệm có lớp vỏ sợi bên ngoài và nhân nhầy bên trong. Khi vỏ rách, nhân nhầy lồi ra phía sau, chèn vào rễ thần kinh gây đau lan xuống mông, chân (đau thần kinh tọa), hoặc xuống tay nếu ở cổ. Gập lưng cong tròn, nhất là khi mang vác, có xu hướng đẩy nhân nhầy ra phía sau mạnh hơn.',
+loi:'Giữ cột sống ở vị trí trung tính, tăng sức cơ lõi như một “đai lưng tự nhiên”, tránh mọi động tác làm đau lan. Mỗi người mỗi khác: có người dễ chịu với ngửa nhẹ (Nhân sư), có người không — nghe theo cơ thể và theo bác sĩ, kỹ thuật viên vật lý trị liệu.',
+tranh:['Gập người cong lưng với tay chạm ngón chân','Ngồi gập người về trước','Vặn xoắn, nhất là khi vừa gập vừa xoay','Gập bụng (sit-up)','Nâng vật nặng'],
+bs:['Tê vùng mông – bẹn, rối loạn tiểu tiện, đại tiện: đi cấp cứu ngay','Yếu chân tăng dần, bàn chân bị rủ','Đau tăng nhanh, không đỡ khi nằm nghỉ','Đang giai đoạn đau cấp: chỉ tập khi bác sĩ cho phép'],
+ds:[['ngoitho',120,'Có thể tập khi nằm ngửa, kê gối dưới khoeo.'],['nui',60],['chimcho',120,'Bắt đầu bằng phiên bản chỉ duỗi chân.'],['caycau',90,'Nâng thấp.'],['kepbong',90],['nhansu',60,'Chỉ tập nếu thấy dễ chịu; đau lan xuống chân thì dừng.'],['gactuong',180],['thugian',300,'Kê gối ôm dưới khoeo.']],
+them:'Khi đau tăng, nằm nghỉ ở tư thế dễ chịu nhất, chứ không cố tập. Ngồi ghế có tựa lưng, đứng dậy đi lại thường xuyên.'},
+{id:'tieu-duong',vi:'Tiểu đường',sc:'ruong',one:'Đường huyết cao (type 2), mệt mỏi, lo biến chứng.',
+hieu:'Insulin như chiếc chìa khóa mở cửa tế bào cho đường đi vào. Ở tiểu đường type 2, “ổ khóa” trở nên lì (kháng insulin) nên đường ứ lại trong máu. Cơ bắp là nơi tiêu thụ đường lớn nhất: khi cơ co, nó lấy đường từ máu vào, kể cả bằng con đường không cần đến insulin. Vì vậy vận động — nhất là những tư thế chịu lực như Ghế, Chiến binh — là một liều thuốc tự nhiên.',
+loi:'Tăng khối cơ và độ nhạy insulin, giảm căng thẳng (vốn làm tăng đường huyết), cải thiện tuần hoàn chân. Các phân tích tổng hợp ghi nhận người tiểu đường type 2 tập yoga đều đặn giảm HbA1c khoảng 0,4–0,5%.',
+tranh:['Tập lúc đói, hoặc ngay sau tiêm insulin, uống thuốc mà chưa ăn','Đi chân trần khi bàn chân đã tê bì (dùng tất chống trượt)','Tư thế đầu thấp, rặn sức, nín thở nếu có bệnh võng mạc tiến triển','Bỏ thuốc vì nghĩ tập yoga là đủ'],
+bs:['Dùng insulin hoặc thuốc hạ đường huyết: hỏi bác sĩ ngưỡng đường huyết an toàn để tập; mang theo kẹo, nước đường','Run tay, vã mồ hôi, hồi hộp, đói cồn cào khi tập (dấu hiệu hạ đường huyết): dừng ngay, ăn đường','Vết loét, phồng rộp ở bàn chân','Đau ngực, khó thở khi gắng sức'],
+ds:[['ngoitho',120],['nui',60],['ghe',60,'Lặp 2–3 lần — cơ đùi lớn tiêu thụ nhiều đường.'],['chienbinh2',90],['nanggot',90,'Đi tất chống trượt nếu bàn chân tê.'],['caycau',90],['chimcho',120],['thugian',300]],
+them:'Đi bộ 10–15 phút sau mỗi bữa ăn giúp hạ đường huyết sau ăn. Mục tiêu chung là khoảng 150 phút vận động vừa sức mỗi tuần, cộng thêm bài tập sức mạnh 2–3 buổi.'},
+{id:'huyet-ap',vi:'Cao huyết áp',sc:'bien',one:'Huyết áp cao, hay đau đầu, căng thẳng, lo âu.',
+hieu:'Huyết áp là áp lực của dòng máu lên thành mạch, như áp lực nước trong đường ống. Căng thẳng kéo dài khiến hệ thần kinh “chiến đấu” hoạt động liên tục: tim đập nhanh, mạch co lại, áp lực tăng. Thở chậm với thở ra dài kích hoạt hệ thần kinh “nghỉ ngơi”, giúp mạch giãn ra.',
+loi:'Các phân tích tổng hợp cho thấy yoga có thể giảm huyết áp tâm thu vài mmHg (khoảng 4–8 mmHg tùy nghiên cứu), rõ nhất khi bài tập có đủ ba phần: tư thế, hơi thở và thư giãn. Yoga là liệu pháp hỗ trợ, không thay thế thuốc.',
+tranh:['Tư thế đầu thấp hơn tim kéo dài (trồng chuối, Đứng bằng vai, Chó úp mặt lâu)','Nín thở, rặn sức khi giữ tư thế','Giữ tư thế gắng sức quá lâu, giơ tay quá đầu lâu','Kiểu thở nhanh mạnh (thở ống bễ, thở lửa)','Tự ý bỏ thuốc'],
+bs:['Huyết áp từ 180/110 mmHg trở lên: không tập, liên hệ bác sĩ','Đau ngực, khó thở, đau đầu dữ dội, nhìn mờ, nói khó: dừng ngay, gọi 115','Choáng váng nhiều khi đổi tư thế (có thể do thuốc hạ áp)'],
+ds:[['ngoitho',120,'Hít 4 – thở ra 6. Đây là phần quan trọng nhất.'],['tholp',180,'Không nín thở giữa các lần.'],['nui',60],['chienbinh2',90,'Tay chống hông, giữ ngắn, thở đều.'],['cay',90],['caycau',60,'Nâng thấp, giữ ngắn.'],['gactuong',180,'Dùng phiên bản gác chân lên ghế.'],['thugian',600,'Nằm 10 phút — phần thư giãn có tác dụng rõ với huyết áp.']],
+them:'Giảm muối, giữ cân nặng hợp lý, ngủ đủ giấc, đi bộ đều đặn. Đo huyết áp tại nhà vào cùng một giờ để theo dõi.'},
+{id:'mo-mau',vi:'Mỡ máu cao',sc:'song',one:'Cholesterol, triglycerid cao, lo bệnh tim mạch.',
+hieu:'Mỡ máu gồm cholesterol “xấu” (LDL), cholesterol “tốt” (HDL) và triglycerid. Ngồi nhiều, ăn nhiều đường bột tinh chế và mỡ động vật, cùng căng thẳng kéo dài làm triglycerid và LDL tăng, HDL giảm. Cơ bắp vận động đều đặn sử dụng mỡ làm năng lượng và giúp cải thiện các chỉ số này theo thời gian.',
+loi:'Yoga hỗ trợ ở mức vừa phải — các nghiên cứu ở người tiểu đường ghi nhận cải thiện mỡ máu khi tập đều. Hiệu quả rõ nhất khi kết hợp đi bộ nhanh và điều chỉnh ăn uống; yoga giúp giảm căng thẳng và duy trì thói quen vận động.',
+tranh:['Nghĩ rằng tập yoga có thể thay thế thuốc','Mỡ máu cao thường đi kèm cao huyết áp, tim mạch: áp dụng các lưu ý ở mục Cao huyết áp'],
+bs:['Đau tức ngực, khó thở khi gắng sức: dừng lại và khám tim mạch','Tê, yếu nửa người, nói khó: gọi 115'],
+ds:[['ngoitho',120],['meobo',90],['ghe',60],['chienbinh2',90],['cay',90],['chimcho',120],['caycau',90],['thugian',300]],
+them:'Đi bộ nhanh khoảng 30 phút, 5 ngày mỗi tuần. Ăn nhiều rau, cá, đậu; hạn chế đồ chiên rán, đồ ngọt, rượu bia.'},
+{id:'gan-nhiem-mo',vi:'Gan nhiễm mỡ',sc:'bien',one:'Mỡ tích trong gan, vòng bụng to, men gan cao.',
+hieu:'Khi năng lượng nạp vào nhiều hơn tiêu hao và cơ thể kháng insulin, mỡ dư được cất vào gan. Gan nhiễm mỡ hay đi cùng vòng bụng to, tiểu đường, mỡ máu. Tin tốt: gan có khả năng hồi phục; vận động đều làm giảm mỡ gan, kể cả khi cân nặng chưa giảm nhiều.',
+loi:'Một phân tích tổng hợp năm 2023 cho thấy khoảng 150 phút vận động vừa sức mỗi tuần (như đi bộ nhanh) giúp giảm mỡ gan có ý nghĩa, không phụ thuộc vào giảm cân; nếu thừa cân, giảm 7–10% cân nặng mang lại lợi ích lớn nhất. Yoga nhẹ nhàng giúp xây sức mạnh, giảm căng thẳng — nhưng cần cộng thêm đi bộ để đủ “liều”.',
+tranh:['Rượu bia','Tin vào “động tác vặn xoắn thải độc gan” — chưa có bằng chứng','Chỉ tập yoga nhẹ mà bỏ qua vận động aerobic như đi bộ'],
+bs:['Vàng da, vàng mắt','Bụng to dần, phù chân','Đi ngoài phân đen, nôn ra máu: đi cấp cứu'],
+ds:[['ngoitho',120],['ghe',60,'Lặp 2–3 lần.'],['chienbinh2',90],['nanggot',90],['chimcho',120],['caycau',90],['meobo',90],['thugian',300]],
+them:'Đi bộ nhanh 150 phút mỗi tuần (ví dụ 30 phút × 5 ngày). Giảm đồ ngọt, nước ngọt, tinh bột trắng; không rượu bia. Khám và xét nghiệm định kỳ theo hẹn của bác sĩ.'}
+];
+
+/* ============ DỤNG CỤ ============ */
+const DC={
+tham:{vi:'Thảm tập',ico:'<path class="ico" d="M14 86H110V56"/><path class="ico" d="M14 86L14 80H104"/><circle class="ico" cx="122" cy="66" r="20"/><circle class="ico" cx="122" cy="66" r="9"/>',dung:'Đệm đỡ khớp gối, cổ tay, cột sống khi quỳ và nằm; mặt bám giúp không trượt chân — nhiều chấn thương bắt đầu từ một cú trượt.',chon:['Dày 6–8 mm cho người trung niên (thảm 4 mm dễ đau gối).','Chất liệu TPE hoặc cao su tự nhiên, bám tốt cả khi ra mồ hôi.','Dài tối thiểu 183 cm; người cao trên 1m75 nên chọn thảm 200 cm.','Không mùi hắc, dễ lau chùi.']},
+gach:{vi:'Gạch tập (khối tập)',ico:'<path class="ico" d="M40 46L90 32L124 46L74 60Z"/><path class="ico" d="M40 46V78L74 92V60Z"/><path class="ico" d="M74 92L124 78V46L74 60Z"/>',dung:'“Kéo mặt sàn lại gần bạn”: đỡ tay, đỡ trán, đỡ hông, để giữ tư thế đúng mà không phải ép người.',chon:['Xốp EVA mật độ cao (nhẹ, êm) hoặc gỗ bần cork (chắc, nặng hơn).','Kích thước phổ biến khoảng 23 × 15 × 7,5 cm; nên có 2 viên.','Cạnh bo tròn, không lún khi ấn mạnh.']},
+day:{vi:'Dây tập',ico:'<path class="ico" style="fill:none" d="M28 70C28 34 132 34 132 62C132 86 44 90 60 60"/><rect class="ico" x="54" y="52" width="16" height="14" rx="3"/>',dung:'Như cánh tay nối dài: giúp với tới bàn chân hay mở vai mà không phải cúi gập, gồng ép.',chon:['Cotton dày, dài 1,8–2,5 m.','Có khóa cài kim loại chắc để tạo vòng.','Bản rộng khoảng 3,8 cm, cầm êm tay.']},
+bong:{vi:'Bóng mềm',ico:'<circle class="ico" cx="80" cy="60" r="34"/><path class="ico" style="fill:none" d="M62 44Q70 34 84 34"/>',dung:'Bóng nhỏ bơm hơi vừa phải, kẹp giữa hai gối hoặc đùi để đánh thức cơ mặt trong đùi, cơ sàn chậu và cơ bụng sâu.',chon:['Đường kính 20–25 cm (loại bóng pilates nhỏ).','Bơm vừa phải, ấn thấy lún nhẹ.','Bề mặt nhám chống trượt.']},
+goi:{vi:'Gối ôm (bolster)',ico:'<rect class="ico" x="24" y="42" width="112" height="36" rx="18"/><ellipse class="ico" cx="42" cy="60" rx="9" ry="18"/>',dung:'Đỡ cơ thể trong các tư thế nghỉ, thư giãn: kê dưới gối, dưới ngực, dọc sống lưng.',chon:['Dài khoảng 60–70 cm, tròn hoặc dẹt.','Ruột chắc, không xẹp; vỏ cotton tháo giặt được.']},
+chan:{vi:'Chăn gấp, khăn',ico:'<rect class="ico" x="30" y="64" width="100" height="12" rx="4"/><rect class="ico" x="34" y="52" width="92" height="12" rx="4"/><rect class="ico" x="38" y="40" width="84" height="12" rx="4"/>',dung:'Kê gối khi quỳ, kê đầu khi nằm, đắp ấm khi thư giãn. Món dụng cụ rẻ nhất mà nhà nào cũng có.',chon:['Chăn len hoặc cotton dày, gấp được nhiều lớp.','Khăn tắm dày để cuộn kê cổ.']},
+ghe:{vi:'Ghế tựa',ico:'<path class="ico" style="fill:none" d="M56 14V96M56 58H108V96M60 58V96"/>',dung:'Điểm tựa vững chắc cho thăng bằng, cho người không quỳ, ngồi sàn được, và để tập ngay tại văn phòng.',chon:['Ghế chắc chắn, bốn chân, không bánh xe, không xoay.','Mặt ngồi cao khoảng 45 cm: khi ngồi, đùi song song mặt sàn.','Có lưng tựa thẳng để bám tay.']}
+};
+
+/* ============ TIỆN ÍCH ============ */
+const BP={'dau-lung':'cau1','tien-dinh':'cay4','thoai-hoa-lung':'bo','thoai-hoa-co':'ngoi','thoat-vi':'cc1','tieu-duong':'cb3','huyet-ap':'tholp','mo-mau':'ghe2','gan-nhiem-mo':'mv1'};
+const PH=Object.fromEntries(Object.keys(P).map(k=>[k,'img/'+k+'.jpg']));
+const pimg=(src,pos)=>`<img class="sc" src="${src}" alt="" loading="lazy" style="object-fit:cover;object-position:${pos||'center'}"><span class="ail">Ảnh do AI tạo</span>`;
+const BPH={'dau-lung':'img/chimcho.jpg','tien-dinh':'img/cay.jpg','thoai-hoa-lung':'img/meobo.jpg','thoai-hoa-co':'img/thalongvai.jpg','thoat-vi':'img/caycau.jpg','tieu-duong':'img/ghe.jpg','huyet-ap':'img/tholp.jpg','mo-mau':'img/chienbinh2.jpg','gan-nhiem-mo':'img/movai.jpg'};
+const condImg=(b,seed)=>BPH[b.id]?pimg(BPH[b.id]):scene(b.sc,seed,true,BP[b.id]);
+const photo=id=>{if(PH[id])return pimg(PH[id]);const i=Object.keys(P).indexOf(id);return scene(SCENES[(i*3)%7],i*5+2,true,P[id].f)};
+const $=s=>document.querySelector(s);
+const mmss=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+const mins=s=>Math.round(s/60);
+const stepsHTML=(id)=>{const p=P[id];return`<ol class="steps">${p.st.map((s,i)=>`<li class="step"><div class="sf">${fig(s[1],s[2],p.vi+' – bước '+(i+1))}</div><div><span class="n">Bước ${i+1}</span><p>${s[0]}</p></div></li>`).join('')}</ol>`};
+const metaHTML=(p)=>`<div class="chips"><span class="chip">${G[p.g]}</span><span class="chip">Giữ: ${p.hold}</span>${p.dc.map(d=>`<a class="chip" href="#dung-cu">${DC[d].vi}</a>`).join('')}</div>`;
+const routineDefault=[['ngoitho',120],['meobo',90],['nui',60],['gapghe',60],['ghe',60],['chienbinh2',90],['cay',90],['tre',60],['nhansu',60],['caycau',90],['omgoi',60],['gactuong',180],['thugian',300]];
+
+/* ============ CÁC TRANG ============ */
+function vBenhList(){return`<section class="vhead">${pimg('img/hero.jpg','70% center')}<div class="shade"></div><div class="wrap"><p class="kicker">Cải thiện sức khỏe</p><h1>Mỗi cơ thể một con đường riêng</h1><p>Những bài tập giúp nâng cao, cải thiện sức khỏe và đồng hành cùng việc điều trị — không thay thế bác sĩ. Chọn đúng mục của bạn. Đọc phần “chuyện gì đang xảy ra” trước — hiểu rồi, tập sẽ an tâm và đúng hơn.</p></div></section><section class="band"><div class="wrap"><div class="cards" style="grid-template-columns:repeat(auto-fill,minmax(280px,1fr))">${B.map((b,i)=>`<a class="card" href="#benh-${b.id}" style="padding:0;overflow:hidden"><div style="position:relative;aspect-ratio:16/7">${condImg(b,30+i)}</div><div style="padding:14px 16px 16px"><b>${b.vi}</b><small>${b.one}</small></div></a>`).join('')}</div><p class="disc" style="margin-top:24px">Trang này là kiến thức tham khảo, không thay thế chẩn đoán và điều trị của bác sĩ. Nếu đang có bệnh, hãy hỏi bác sĩ trước khi bắt đầu tập.</p></div></section>`}
+
+function vBenh(b,i){const tot=b.ds.reduce((a,x)=>a+x[1],0);
+return`<section class="vhead">${condImg(b,50+i)}<div class="shade"></div><div class="wrap"><a class="back" href="#benh">← Tất cả các mục sức khỏe</a><h1>${b.vi}</h1><p>${b.one}</p><div class="acts" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px"><a class="btn fill" href="#tap-${b.id}">Tập theo đồng hồ (${mins(tot)} phút)</a><a class="btn" href="#bai-rieng">Xem bài tập từng bước</a></div></div></section>
+<section class="band"><div class="wrap" style="display:grid;gap:22px">
+<div class="why"><h3>Chuyện gì đang xảy ra trong cơ thể</h3><p>${b.hieu}</p></div>
+<div class="box"><h3>Yoga giúp được gì</h3><p style="margin:0">${b.loi}</p></div>
+<div class="cols2"><div class="box"><h3>Nên tránh</h3><ul>${b.tranh.map(x=>`<li>${x}</li>`).join('')}</ul></div><div class="box warn"><h3>Đi khám ngay nếu</h3><ul>${b.bs.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>
+</div></section>
+<section class="band" id="bai-rieng" style="background:var(--soft)"><div class="wrap"><p class="kicker">Bài tập riêng · khoảng ${mins(tot)} phút</p><h2>Tập theo từng bước</h2><p>Bấm vào từng động tác để mở hướng dẫn. Mỗi bước có hình minh họa; mũi tên đỏ chỉ hướng chuyển động.</p>
+${b.ds.map((x,j)=>{const p=P[x[0]];return`<details class="pz"${j===0?' open':''}><summary><span class="num">${j+1}</span><div><b>${p.vi}</b><small>${p.sa} · ${mmss(x[1])} phút</small></div><div class="sf" style="width:96px">${fig(p.f,'',p.vi)}</div></summary><div class="inner">${x[2]?`<div class="note"><b>Lưu ý riêng cho ${b.vi.toLowerCase()}:</b> ${x[2]}</div>`:''}${stepsHTML(x[0])}<p style="margin-top:12px"><b>Tập nhẹ hơn:</b> ${p.easy} <a href="#dt-${x[0]}">Đọc đầy đủ về động tác →</a>${VID[x[0]]?` · <a href="#dt-${x[0]}"><b>▶ Xem video hướng dẫn</b></a>`:''}</p></div></details>`}).join('')}
+<div class="box" style="margin-top:20px"><h3>Ngoài thảm tập</h3><p style="margin:0">${b.them}</p></div>
+<p class="disc" style="margin-top:18px">Kiến thức tham khảo, không thay thế lời khuyên của bác sĩ. Dừng ngay khi đau nhói, tê bì, chóng mặt, tức ngực.</p>
+</div></section>`}
+
+function vLib(filter,q){const ids=Object.keys(P).filter(id=>(!filter||P[id].g===filter)&&(!q||(P[id].vi+' '+P[id].sa).toLowerCase().includes(q.toLowerCase())));
+return`<div class="cards">${ids.map(id=>{const p=P[id];return`<a class="card" href="#dt-${id}"><div class="ph">${photo(id)}</div><b>${p.vi}</b><i>${p.sa}</i><small>${G[p.g]} · ${p.hold}${VID[id]?'<span class="vbadge">▶ Video</span>':''}</small></a>`}).join('')||'<p>Không tìm thấy động tác phù hợp.</p>'}</div>`}
+function vDongTac(){return`<section class="vhead">${pimg('img/chienbinh2.jpg','60% center')}<div class="shade"></div><div class="wrap"><p class="kicker">Thư viện</p><h1>Những động tác hiền lành</h1><p>${Object.keys(P).length} động tác được chọn vì an toàn và hữu ích cho người trung niên. Không có tư thế nào cần dẻo để làm được.</p></div></section><section class="band"><div class="wrap"><div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:18px"><input class="search" id="q" type="search" placeholder="Tìm động tác…" aria-label="Tìm động tác"><div class="chips" id="flt" style="margin:0"><button class="chip on" data-g="">Tất cả</button>${Object.entries(G).map(([k,v])=>`<button class="chip" data-g="${k}">${v}</button>`).join('')}</div></div><div id="lib">${vLib('','')}</div></div></section>`}
+
+/* Video hướng dẫn: điền file (ví dụ 'video/meo-bo.mp4') khi có bản MP4 để phát ngay trên trang; chưa có thì mở bản xem trực tuyến. */
+const VID={meobo:{url:'https://claude.ai/artifact/JkKerFkDL7mNSXkEv9dWU9',file:'',poster:'img/meobo.jpg',len:'1:30',lenText:'1 phút 30 giây'},
+ngoitho:{url:'https://claude.ai/artifact/SEMxTDViBhy3Y1nCavvYUg',file:'',poster:'img/ngoitho.jpg',len:'0:45',lenText:'45 giây',desc:'Cách ngồi, cách đặt tay trên ngực và bụng, rồi thở theo nhịp hít 4 – thở ra 6.'},
+nui:{url:'https://claude.ai/artifact/C7bpj8TWEg9MYWtJmvtaQb',file:'',poster:'img/nui.jpg',len:'0:45',lenText:'45 giây',desc:'Dựng dáng đứng từ bàn chân lên đỉnh đầu, có mũi tên chỉ từng chỗ cần chú ý.'},
+chimcho:{url:'https://claude.ai/artifact/VYrnTgtqM5qSaejrABvSAU',file:'',poster:'img/chimcho.jpg',len:'0:45',lenText:'45 giây',desc:'Từ quỳ bốn điểm, duỗi chân rồi vươn tay đối diện, giữ lưng phẳng và hông không xoay.'},
+chienbinh2:{url:'https://claude.ai/artifact/WxbNKHVE9oy9EiPJMmASMx',file:'',poster:'img/chienbinh2.jpg',len:'0:45',lenText:'45 giây',desc:'Từ dáng đứng dạng chân, co gối trước và dang tay ngang vai, gối luôn nằm trên mắt cá chân.'},
+thugian:{url:'https://claude.ai/artifact/8Rfw5c4pAwzqTt3vPx4tQN',file:'',poster:'img/thugian.jpg',len:'0:45',lenText:'45 giây',desc:'Cách nằm, kê gối, đặt tay, rồi thả lỏng lần lượt từ bàn chân lên khuôn mặt.'},
+cay:{url:'https://claude.ai/artifact/Rvfiv5C9bewFX9QnsX2CZp',file:'',poster:'img/cay.jpg',len:'0:45',lenText:'45 giây',desc:'Cách tựa điểm tựa, đặt bàn chân đúng chỗ (không vào khớp gối), chắp tay và giữ thăng bằng theo hơi thở.'},
+ghe:{url:'https://claude.ai/artifact/ULaSft45uQMFJJD3JLyw7S',file:'',poster:'img/ghe.jpg',len:'0:45',lenText:'45 giây',desc:'Đứng trước ghế, đẩy hông ra sau như sắp ngồi, lưng dài và gối không vượt mũi chân.'},
+caycau:{url:'https://claude.ai/artifact/ENzxRMpbKXJWLq2rNLjmRf',file:'',poster:'img/caycau.jpg',len:'0:45',lenText:'45 giây',desc:'Nằm co gối, thở ra nâng hông, giữ gối – hông – vai thành một đường rồi hạ xuống từ từ.'},
+gactuong:{url:'https://claude.ai/artifact/FWpxQNejaTAigumVanVK3c',file:'',poster:'img/gactuong.jpg',len:'0:45',lenText:'45 giây',desc:'Cách vào tư thế sát tường, duỗi chân lên tường, thả lỏng và cách dậy an toàn.'}};
+function vidHTML(id){const v=VID[id];if(!v)return'';
+const media=v.file?`<video controls preload="metadata" poster="${v.poster}" src="${v.file}"></video>`:`<a class="vposter" href="${v.url}" target="_blank" rel="noopener" aria-label="Xem video hướng dẫn ${P[id].vi}"><img src="${v.poster}" alt="" loading="lazy"><span class="vplay"><i></i></span><span class="vlen">${v.len}</span></a>`;
+return`<div class="vid" id="video-${id}">${media}<div><p class="kicker">Video hướng dẫn</p><h3>${P[id].vi} trong ${v.lenText}</h3><p>${v.desc?v.desc+' Sau đó':'Xem trước một lượt: vì sao nên tập, cách quỳ bốn điểm, tư thế Bò khi hít vào, tư thế Mèo khi thở ra, và những điều cần lưu ý. Sau đó'} tập theo từng bước có hình bên dưới.</p>${v.file?'':`<a class="btn fill" href="${v.url}" target="_blank" rel="noopener">Xem video</a>`}<p style="font-size:13px;opacity:.7;margin:10px 0 0">Người mẫu trong video là ảnh do AI tạo.</p></div></div>`}
+function vPose(id){const p=P[id];const inB=B.filter(b=>b.ds.some(x=>x[0]===id));
+return`<section class="vhead">${photo(id)}<div class="shade"></div><div class="wrap"><a class="back" href="#dong-tac">← Thư viện động tác</a><h1>${p.vi}</h1><p class="sa">${p.sa}</p>${metaHTML(p)}</div></section>
+<section class="band"><div class="wrap" style="display:grid;gap:22px">
+${vidHTML(id)}
+<div class="why"><h3>Cơ thể đang làm gì</h3><p>${p.why}</p></div>
+<div class="box"><h3>Tác dụng</h3><ul>${p.ben.map(x=>`<li>${x}</li>`).join('')}</ul></div>
+<div><h2 style="margin-top:10px">Hướng dẫn từng bước</h2>${stepsHTML(id)}</div>
+<div class="cols2"><div class="box"><h3>Lỗi thường gặp</h3><ul>${p.err.map(x=>`<li>${x}</li>`).join('')}</ul></div><div class="box"><h3>Tập nhẹ hơn</h3><p style="margin:0">${p.easy}</p></div></div>
+<div class="box warn"><h3>Thận trọng</h3><p style="margin:0">${p.care}</p></div>
+${inB.length?`<p>Động tác này có trong bài tập cho: ${inB.map(b=>`<a href="#benh-${b.id}">${b.vi}</a>`).join(' · ')}</p>`:''}
+</div></section>`}
+
+function vBaiTap(list,title,sub){return`<section class="vhead">${pimg('img/thugian.jpg','70% center')}<div class="shade"></div><div class="wrap"><p class="kicker">Tập theo đồng hồ</p><h1>${title}</h1><p>${sub}</p></div></section><section class="band"><div class="wrap player">
+<div class="pl-main"><div class="sf" id="plFig"></div><div class="pl-name" id="plName"></div><div class="pl-time" id="plTime"></div><div class="pl-prog"><i id="plProg"></i></div>
+<div class="pl-btns"><button class="btn" id="plPrev">← Trước</button><button class="btn fill" id="plPlay">Bắt đầu</button><button class="btn" id="plNext">Tiếp →</button></div>
+<ol class="pl-cues" id="plCues"></ol></div>
+<div><h3>Trình tự (${mins(list.reduce((a,x)=>a+x[1],0))} phút)</h3><ul class="pl-list" id="plList">${list.map((x,i)=>`<li data-i="${i}"><span>${P[x[0]].vi}</span><span>${mmss(x[1])}</span></li>`).join('')}</ul>
+<p class="disc">Chuông nhẹ báo khi chuyển động tác. Không cần chạy theo đồng hồ — mệt thì bấm tạm dừng, nằm nghỉ ở tư thế Đứa trẻ hoặc Thư giãn.</p></div>
+</div></section>`}
+
+function vAnToan(){const red=[
+['Trồng chuối bằng đầu','Sirsasana','Cổ — vốn chỉ quen đỡ cái đầu vài ký — phải gánh phần lớn trọng lượng cơ thể; thêm nguy cơ ngã khi lên xuống. Các bác sĩ ghi nhận phần lớn chấn thương cổ trong yoga đến từ tư thế này và tư thế Đứng bằng vai.','Gác chân lên tường'],
+['Đứng bằng vai, Cái cày','Sarvangasana, Halasana','Cổ bị gập tối đa trong khi chịu lực. Với người xương thưa, gập cột sống mạnh làm tăng nguy cơ gãy lún đốt sống.','Gác chân lên tường, Cây cầu'],
+['Gập người sâu, cong lưng kéo tay chạm chân','Uttanasana, Paschimottanasana ép sâu','Cong tròn lưng làm tăng áp lực lên đĩa đệm thắt lưng. Nghiên cứu của Mayo Clinic ghi nhận gãy lún đốt sống ở người loãng xương liên quan đến những tư thế gập cột sống quá mức.','Gập người lưng phẳng với ghế, Nằm kéo giãn đùi sau với dây'],
+['Uốn lưng sâu','Bánh xe, Lạc đà sâu','Ép mạnh các khớp nhỏ phía sau cột sống thắt lưng, kèm ngửa cổ.','Nhân sư, Cây cầu thấp, Nằm mở ngực trên gối ôm'],
+['Ngồi hoa sen cưỡng ép','Padmasana','Khi khớp háng chưa mở, lực xoắn dồn xuống đầu gối — có thể rách sụn chêm.','Ngồi xếp bằng trên gối kê cao, hoặc ngồi ghế'],
+['Vặn xoắn sâu dùng tay bẩy, khóa tay','Các tư thế vặn có khóa','Dùng cánh tay làm đòn bẩy xoắn quá giới hạn, nhất là khi vừa gập vừa xoay — rủi ro cho đĩa đệm.','Vặn người nhẹ trên ghế'],
+['Thăng bằng trên tay','Con quạ, trồng chuối bằng tay','Cổ tay chịu tải lớn, nguy cơ ngã chúi đầu.','Cái ghế, Chiến binh II để xây sức mạnh trước']];
+return`<section class="vhead">${pimg('img/tholp.jpg','60% center')}<div class="shade"></div><div class="wrap"><p class="kicker">An toàn</p><h1>Tập đúng quan trọng hơn tập khó</h1><p>Yoga nhìn chung khá an toàn, nhưng nguy cơ chấn thương tăng dần theo tuổi. Biết điều nên tránh là bước đầu tiên của tập luyện lâu dài.</p></div></section>
+<section class="band"><div class="wrap"><h2>Năm nguyên tắc vàng</h2><div class="cards" style="grid-template-columns:repeat(auto-fill,minmax(260px,1fr))">
+${[['Hơi thở là thước đo','Không thở đều được bằng mũi là đang quá sức. Không bao giờ nín thở khi giữ tư thế.'],['Vững trước, dẻo sau','Sau tuổi 40, gân và dây chằng kém đàn hồi, mật độ xương giảm — nhất là phụ nữ sau mãn kinh. Ưu tiên sức mạnh và thăng bằng.'],['Chỉ dùng 70% sức','Dừng ở điểm căng dễ chịu, không phải điểm “cố thêm chút nữa”. Cố quá sức là nguyên nhân chấn thương hàng đầu.'],['Phân biệt căng và đau','Căng ấm, lan tỏa ở bắp cơ là bình thường. Đau nhói, buốt, tê bì, đau trong khớp: dừng ngay.'],['Đều đặn hơn cố gắng','20 phút mỗi ngày tốt hơn hai tiếng một tuần rồi đau ba ngày. Hãy dùng ghế, tường, gạch, dây để tập đúng và an toàn hơn.']].map(x=>`<div class="box"><h3>${x[0]}</h3><p style="margin:0">${x[1]}</p></div>`).join('')}
+</div></div></section>
+<section class="band" style="background:var(--soft)"><div class="wrap"><h2>Nguy cơ chấn thương tăng theo tuổi</h2><p>Số ca phải vào phòng cấp cứu vì chấn thương khi tập yoga tại Mỹ năm 2014, tính trên 100.000 người tập:</p>
+<div class="bars" style="max-width:640px">${[['18–44 tuổi',11.9],['45–64 tuổi',17.7],['Từ 65 tuổi',57.9]].map(x=>`<div class="row"><span>${x[0]}</span><span class="bar"><i style="width:${x[1]/57.9*100}%"></i></span><span>${String(x[1]).replace('.',',')}</span></div>`).join('')}</div>
+<p class="ev">Nguồn: Swain &amp; McGwin, Orthopaedic Journal of Sports Medicine, 2016. Một khảo sát hơn 1.300 giáo viên yoga cho thấy chấn thương hay gặp nhất ở cổ, lưng dưới, gối, vai, cổ tay; nguyên nhân chính là kỹ thuật sai, hướng dẫn kém, chấn thương cũ và cố quá sức.</p></div></section>
+<section class="band"><div class="wrap"><h2>Những tư thế người mới ở tuổi trung niên nên tránh</h2><p>Không phải “cấm suốt đời”, nhưng không nên tự tập theo video. Chỉ nên học khi cơ thể đã có nền tảng vững và có giáo viên kèm trực tiếp.</p>
+<div class="red">${red.map(r=>`<div class="box"><span class="tag">Tránh</span><h3 style="margin-top:10px">${r[0]}</h3><p class="sa" style="font-size:15.5px">${r[1]}</p><p style="margin:0">${r[2]}</p><b class="alt">Tập thay bằng: ${r[3]}</b></div>`).join('')}</div></div></section>
+<section class="band" style="background:var(--soft)"><div class="wrap cols2"><div class="box warn"><h3>Hỏi bác sĩ trước khi tập nếu bạn</h3><ul><li>Cao huyết áp chưa kiểm soát, bệnh tim mạch</li><li>Loãng xương, hoặc đã từng gãy xương do loãng xương</li><li>Thoát vị đĩa đệm, đau thần kinh tọa</li><li>Tăng nhãn áp, bệnh võng mạc do tiểu đường</li><li>Mới phẫu thuật, thay khớp</li><li>Hay chóng mặt, ngất</li></ul></div><div class="box"><h3>Chuẩn bị cho buổi tập</h3><ul><li>Tập lúc bụng không quá no (sau ăn khoảng 2 tiếng) nhưng cũng không quá đói</li><li>Thảm chống trơn, chân trần hoặc tất chống trượt</li><li>Quần áo thoải mái; phòng thoáng, không quá lạnh</li><li>Để sẵn ghế, tường trống, gối kê, khăn, nước uống</li></ul></div></div></section>
+<section class="band"><div class="wrap"><h2>Nguồn tham khảo</h2><ul style="padding-left:20px">
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/27896293/">Swain &amp; McGwin (2016). Yoga-Related Injuries in the United States From 2001 to 2014</a></li>
+<li><a href="https://newsnetwork.mayoclinic.org/discussion/people-with-osteoporosis-should-avoid-certain-spinal-poses-in-yoga-mayo-clinic-study-says">Mayo Clinic (2019). Người loãng xương nên tránh một số tư thế cột sống trong yoga</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/24016820/">Smith &amp; Boser (2013). Yoga, vertebral fractures, and osteoporosis</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/23781266/">Hagins và cs. (2013). Effectiveness of yoga for hypertension</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/30792067/">Wu và cs. (2019). Yoga as Antihypertensive Lifestyle Therapy, Mayo Clinic Proceedings</a></li>
+<li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9259958/">Chen và cs. (2022). Effects of Yoga on Blood Glucose and Lipid Profile of Type 2 Diabetes Patients</a></li>
+<li><a href="https://www.psu.edu/news/research/story/150-minutes-aerobic-exercise-week-reduces-liver-fat-study-finds">Stine và cs. (2023). 150 phút vận động mỗi tuần giảm mỡ gan</a></li>
+<li><a href="https://www.health.harvard.edu/heart-health/yoga-and-high-blood-pressure">Harvard Health. Yoga and high blood pressure</a></li>
+</ul></div></section>`}
+
+function vDungCu(){return`<section class="vhead">${pimg('img/caugach.jpg','60% center')}<div class="shade"></div><div class="wrap"><p class="kicker">Dụng cụ</p><h1>Dụng cụ giúp bạn tập đúng, nhẹ nhàng và an toàn hơn</h1><p>Mỗi món giúp cơ thể trung niên vào tư thế đúng mà không phải ép mình. Dưới đây là cách chọn và các bài tập dùng từng món.</p><a class="btn fill" href="#cua-hang" style="margin-top:8px">Xem cửa hàng</a></div></section>
+<section class="band"><div class="wrap"><div class="eq">${Object.entries(DC).map(([k,d])=>{const ex=Object.keys(P).filter(id=>P[id].dc.includes(k));return`<div class="box" id="dc-${k}"><svg viewBox="0 0 160 110" aria-hidden="true">${d.ico}</svg><h3 style="margin:0">${d.vi}</h3><p style="margin:10px 0">${d.dung}</p><b>Cách chọn</b><ul>${d.chon.map(x=>`<li>${x}</li>`).join('')}</ul>${ex.length?`<b style="display:block;margin-top:10px">Bài tập với ${d.vi.toLowerCase()}</b><div class="chips">${ex.map(id=>`<a class="chip" href="#dt-${id}">${P[id].vi}</a>`).join('')}</div>`:''}</div>`}).join('')}</div></div></section>`}
+
+/* ============ CỘI NGUỒN & GÓC NHÌN ============ */
+const TL=[
+['Khoảng 2500 TCN','Giả thuyết văn minh sông Ấn','Một số con dấu cổ khắc hình người ngồi xếp chân được cho là dấu vết sớm nhất của yoga. Tuy nhiên giới nghiên cứu cho rằng bằng chứng cho giả thuyết này còn rất hạn chế.'],
+['Thời Vệ Đà','Chữ “yoga” xuất hiện','Trong kinh Rigveda, từ “yoga” mang nghĩa “cái ách”, sự chế ngự. Từ gốc tiếng Phạn “yuj” vừa có nghĩa là nối, buộc lại, vừa có nghĩa là tập trung.'],
+['Khoảng 800 TCN – đầu Công nguyên','Các Upanishad','Những bộ kinh triết học này đưa ra các mô tả chi tiết đầu tiên về yoga như một phương pháp: lắng giác quan, điều hơi thở, thiền định để hiểu về bản ngã.'],
+['Mahabharata','Bhagavad Gita','Bản trường ca nói về nhiều con đường yoga: hành động không vụ lợi (Karma), lòng sùng kính (Bhakti), trí tuệ (Jnana).'],
+['Những thế kỷ đầu Công nguyên','Kinh Yoga của Patanjali','196 câu kinh ngắn hệ thống hóa yoga thành Bát chi (tám nhánh). Câu thứ hai định nghĩa: “Yoga là làm lắng những dao động của tâm.” Tư thế (asana) chỉ là một trong tám nhánh.'],
+['Thế kỷ IX – XV','Hatha yoga','Từ truyền thống Tantra, Hatha yoga chú trọng thân thể và hơi thở. Bộ Hatha Yoga Pradipika (thế kỷ XV) là một trong những văn bản có ảnh hưởng nhất.'],
+['1893','Yoga đến phương Tây','Swami Vivekananda giới thiệu triết lý yoga tại Hội nghị Tôn giáo Thế giới ở Chicago, mở đầu làn sóng quan tâm đến yoga ngoài Ấn Độ.'],
+['Thế kỷ XX','Yoga hiện đại ra đời','T. Krishnamacharya (1888–1989), được gọi là “cha đẻ của yoga hiện đại”, phát triển lối tập tư thế nối tiếp nhau. Học trò của ông lập nên các trường phái lớn: Iyengar, Ashtanga, Viniyoga…'],
+['2014 – 2015','Ngày Quốc tế Yoga','Ngày 11/12/2014, Đại hội đồng Liên Hợp Quốc ra nghị quyết 69/131 chọn ngày 21/6 hằng năm là Ngày Quốc tế Yoga. Lễ kỷ niệm đầu tiên diễn ra năm 2015.'],
+['2016','Di sản của nhân loại','UNESCO đưa yoga vào Danh sách Di sản văn hóa phi vật thể đại diện của nhân loại.'],
+['2026','“Yoga vì tuổi già khỏe mạnh”','Chủ đề Ngày Quốc tế Yoga lần thứ 12 là Yoga for Healthy Ageing: yoga như người bạn đồng hành suốt đời để già đi khỏe mạnh, chủ động và an vui. Đây cũng chính là tinh thần của trang này.']];
+const BAT=[['Yama','Giới','Những điều nên tránh trong cách sống: không gây hại (ahimsa), chân thật, không lấy của người, tiết độ, không tham giữ.'],['Niyama','Luật','Những điều nên vun đắp: trong sạch, biết đủ, kỷ luật, tự học hỏi, buông xả.'],['Asana','Tư thế','Kinh Yoga chỉ đòi hỏi tư thế “vững vàng và an lạc” (sthira sukham asanam), không nói gì đến độ khó hay độ dẻo.'],['Pranayama','Điều tức','Điều hòa hơi thở để điều hòa năng lượng và tâm trí.'],['Pratyahara','Thu nhiếp','Thu các giác quan về bên trong, bớt bị cuốn theo bên ngoài.'],['Dharana','Tập trung','Giữ tâm trên một đối tượng duy nhất.'],['Dhyana','Thiền định','Sự tập trung trở nên liền mạch, không gián đoạn. Chính chữ này theo chân Phật giáo sang Trung Hoa thành “Thiền”.'],['Samadhi','Nhập định','Trạng thái tâm hoàn toàn lắng trong, hợp nhất.']];
+const TP=[['Hatha','Nền tảng của hầu hết các lối tập hiện nay: tư thế giữ tĩnh, nhịp chậm, kết hợp hơi thở.','Rất phù hợp','ok'],['Iyengar','Chú trọng tư thế chính xác, dùng nhiều dụng cụ như ghế, gạch, dây, tường.','Rất phù hợp','ok'],['Yoga phục hồi (Restorative)','Nằm, ngồi trên gối đỡ trong thời gian dài để thư giãn sâu.','Rất phù hợp','ok'],['Yoga ghế (Chair yoga)','Tập ngồi hoặc vịn ghế; dành cho người khó xuống sàn, người cao tuổi, dân văn phòng.','Rất phù hợp','ok'],['Yin','Giữ tư thế thụ động vài phút để kéo giãn mô liên kết.','Thận trọng: đừng giữ quá lâu ở biên độ cuối','warn'],['Vinyasa','Chuỗi tư thế nối liền theo hơi thở, nhịp nhanh.','Thận trọng: chỉ khi đã có nền tảng','warn'],['Ashtanga','Chuỗi tư thế cố định, cường độ cao, nhiều động tác khó.','Không khuyến khích cho người mới','no'],['Hot yoga (Bikram)','Tập trong phòng nóng 35–40°C, dễ kéo giãn quá mức và mất nước.','Không khuyến khích, nhất là khi có bệnh tim mạch hoặc huyết áp','no']];
+
+function vCoiNguon(){return`<section class="vhead">${pimg('img/tranganh.jpg','60% center')}<div class="shade"></div><div class="wrap"><p class="kicker">Cội nguồn yoga</p><h1>Một dòng chảy ba nghìn năm</h1><p>Từ những khu rừng của các nhà hiền triết Ấn Độ, qua những ngôi chùa Thiền ở Trung Hoa và Việt Nam, đến những tấm thảm tập hôm nay. Hiểu cội nguồn để biết yoga vốn không phải là cuộc thi xem ai dẻo hơn.</p></div></section>
+<section class="band"><div class="wrap cn-intro"><div><p class="kicker">Yoga là gì?</p><h2>Không phải uốn dẻo, mà là làm lắng tâm</h2><p>Chữ “yoga” bắt nguồn từ gốc tiếng Phạn <i>yuj</i>, vừa có nghĩa là <b>nối, buộc lại</b> (như cái ách nối con bò với chiếc cày), vừa có nghĩa là <b>tập trung</b>. Người ta thường dịch yoga là “hợp nhất”: thân với tâm, hơi thở với chuyển động, con người với thiên nhiên.</p><p>Trong truyền thống, mục đích của yoga là làm lắng tâm trí và hiểu rõ chính mình. Phần tập tư thế mà ta thấy nhiều ngày nay chỉ là một nhánh nhỏ, và phần lớn mới hình thành trong khoảng một thế kỷ trở lại đây.</p></div>
+<blockquote class="cn-q"><span lang="sa">योगश्चित्तवृत्तिनिरोधः</span><b>Yogaś citta-vṛtti-nirodhaḥ</b>“Yoga là làm lắng những dao động của tâm.”<small>Kinh Yoga của Patanjali, câu I.2</small></blockquote></div></section>
+<section class="band" style="background:var(--soft)"><div class="wrap"><p class="kicker">Dòng thời gian</p><h2>Yoga đã đi qua những chặng đường nào</h2>
+<ol class="tl">${TL.map(t=>`<li><span class="tl-y">${t[0]}</span><h3>${t[1]}</h3><p>${t[2]}</p></li>`).join('')}</ol>
+<p class="ev">Niên đại của các văn bản cổ Ấn Độ vẫn còn được tranh luận; các mốc trên lấy theo những ước đoán phổ biến của giới nghiên cứu.</p></div></section>
+<section class="band"><div class="wrap"><p class="kicker">Triết lý</p><h2>Bát chi yoga: tám nhánh trên một cái cây</h2><p>Patanjali ví con đường yoga như tám nhánh cùng mọc từ một gốc. Tư thế chỉ là nhánh thứ ba. Nhánh đầu tiên, <b>ahimsa (không gây hại)</b>, cũng chính là nguyên tắc đầu tiên của trang này: không gây hại cho chính cơ thể mình khi tập.</p>
+<div class="bat">${BAT.map((b,i)=>`<div class="box"><span class="bat-n">${i+1}</span><h3>${b[0]}</h3><p class="sa" style="font-size:16px;margin:0 0 6px">${b[1]}</p><p style="margin:0">${b[2]}</p></div>`).join('')}</div></div></section>
+<section class="band ill"><div class="wrap cn-route"><div><p class="kicker">Con đường lan tỏa</p><h2>Từ Ấn Độ sang Trung Hoa, rồi đến Việt Nam</h2>
+<p>Thứ theo các nhà sư vượt núi, vượt biển sang phương Đông thời xưa chủ yếu là <b>thiền định và triết lý</b> gắn với Phật giáo. Chữ <i>dhyāna</i> (thiền định), nhánh thứ bảy của yoga, sang Trung Hoa được phiên âm thành <b>“Thiền”</b> (禪), rồi đến Việt Nam, Triều Tiên và Nhật Bản.</p>
+<p><b>Đường bộ:</b> Phật giáo theo Con đường tơ lụa vào Trung Hoa từ khoảng thế kỷ I. Thiền tông hình thành ở đó, gắn với hình ảnh Bồ-đề Đạt-ma.</p>
+<p><b>Đường biển:</b> Các nhà sư và thương nhân Ấn Độ đến thẳng Giao Chỉ. Trung tâm Phật giáo <b>Luy Lâu</b> (Thuận Thành, Bắc Ninh ngày nay) hình thành từ những thế kỷ đầu Công nguyên; nhiều nhà nghiên cứu cho rằng nó có trước cả các trung tâm Bành Thành và Lạc Dương ở Trung Hoa.</p>
+<p><b>Thiền ở Việt Nam:</b> Năm 580, thiền sư Tỳ Ni Đa Lưu Chi đến chùa Pháp Vân (chùa Dâu), mở dòng thiền đầu tiên. Đến thời Trần, vua Trần Nhân Tông khai sáng Thiền phái Trúc Lâm Yên Tử, dòng thiền mang đậm bản sắc Việt.</p>
+<p><b>Song hành ở phương Đông:</b> Trung Hoa còn có những truyền thống riêng cùng tinh thần “thân – tâm – hơi thở”: đạo dẫn, khí công, thái cực quyền. Chúng phát triển từ Đạo gia, không phải từ yoga, nhưng nói cùng một ngôn ngữ: chuyển động chậm, thở sâu, tâm an.</p>
+<p><b>Yoga hiện đại:</b> Lối tập tư thế như ngày nay đến Trung Hoa từ đầu thế kỷ XX, và chỉ thật sự bùng nổ ở Việt Nam trong khoảng mười năm gần đây. Từ năm 2015, Ấn Độ và Việt Nam cùng tổ chức Ngày Quốc tế Yoga hằng năm.</p></div>
+<figure class="route-fig"><svg viewBox="0 0 420 380" role="img" aria-label="Sơ đồ con đường lan tỏa từ Ấn Độ sang Trung Hoa và Việt Nam">
+<defs><marker id="rh" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e7c873"/></marker></defs>
+<path d="M92 250 C120 120 210 70 300 92" stroke="#e7c873" stroke-width="2.5" fill="none" marker-end="url(#rh)"/>
+<path d="M330 128 C350 180 345 220 318 262" stroke="#e7c873" stroke-width="2.5" fill="none" marker-end="url(#rh)"/>
+<path d="M104 292 C160 350 230 340 278 300" stroke="#e7c873" stroke-width="2.5" stroke-dasharray="7 6" fill="none" marker-end="url(#rh)"/>
+<circle cx="72" cy="270" r="34" fill="#a3372a"/><text x="72" y="276" text-anchor="middle" fill="#fff" font-family="Lora,serif" font-size="16" font-weight="600">Ấn Độ</text>
+<circle cx="330" cy="100" r="34" fill="#4b5e3b" stroke="#e7c873"/><text x="330" y="106" text-anchor="middle" fill="#fff" font-family="Lora,serif" font-size="15" font-weight="600">Trung Hoa</text>
+<circle cx="306" cy="292" r="34" fill="#4b5e3b" stroke="#e7c873"/><text x="306" y="298" text-anchor="middle" fill="#fff" font-family="Lora,serif" font-size="15" font-weight="600">Việt Nam</text>
+<text x="118" y="112" fill="#f4f0e4" font-size="13" transform="rotate(-34 118 112)">Con đường tơ lụa · thế kỷ I</text>
+<text x="364" y="196" fill="#f4f0e4" font-size="13">Thiền tông</text>
+<text x="128" y="362" fill="#f4f0e4" font-size="13">Đường biển · Luy Lâu</text>
+<text x="20" y="34" fill="#e7c873" font-size="13" font-family="Lora,serif" font-style="italic">dhyāna → 禪 Chan → Thiền</text>
+</svg><figcaption>Sơ đồ đơn giản hóa, không theo tỉ lệ địa lý.</figcaption></figure></div></section>
+<section class="band"><div class="wrap"><p class="kicker">Các trường phái</p><h2>Nhiều cánh cửa, một ngôi nhà</h2><p>Mỗi trường phái là một cách bước vào yoga. Với người trung niên mới bắt đầu, nên chọn những lối tập chậm, có dụng cụ hỗ trợ, nhiều thời gian cho hơi thở.</p>
+<div class="tp">${TP.map(t=>`<div class="box"><h3>${t[0]}</h3><p>${t[1]}</p><span class="fit ${t[3]}">${t[2]}</span></div>`).join('')}</div></div></section>
+<section class="band" style="background:var(--soft)"><div class="wrap cols2"><div><p class="kicker">Vì sao yoga còn mãi</p><h2>Ba nghìn năm vẫn xanh như cây cổ thụ</h2></div><div>
+<p><b>Biết thích nghi.</b> Mỗi thời đại, mỗi vùng đất lại làm mới yoga theo cách của mình: nhà hiền triết dùng để tìm chân lý, nhà sư dùng để thiền, người hiện đại dùng để khỏe thân, an tâm. Các học giả cho rằng chính sự linh hoạt này là lý do yoga được ưa chuộng đến hôm nay.</p>
+<p><b>Không cần gì nhiều.</b> Chỉ cần một khoảng sàn, một tấm thảm và hơi thở của chính mình. Không phụ thuộc tuổi tác, giàu nghèo hay thời tiết.</p>
+<p><b>Chăm cả thân lẫn tâm.</b> Giữa nhịp sống vội, yoga là lúc hiếm hoi ta chậm lại và lắng nghe cơ thể. Khoa học hiện đại ngày càng ghi nhận lợi ích của nó với huyết áp, đường huyết, giấc ngủ và sự an vui.</p></div></div></section>
+<section class="band"><div class="wrap"><h3>Nguồn tham khảo</h3><ul style="padding-left:20px;font-size:15px"><li><a href="https://www.sahapedia.org/yoga-historical-overview">Sahapedia: Yoga – A Historical Overview</a></li><li><a href="https://www.saet.ac.uk/Hinduism/Yoga">Zoë Slatoff, St Andrews Encyclopaedia of Theology: Yoga</a></li><li><a href="https://www.un.org/en/observances/yoga-day">Liên Hợp Quốc: International Day of Yoga</a></li><li><a href="https://en.wikipedia.org/wiki/Chan_Buddhism">Chan Buddhism (Thiền tông Trung Hoa)</a></li><li><a href="https://tapchinghiencuuphathoc.vn/2pdf/khai-quat-lich-su-hinh-thanh-va-phat-trien-thien-tong-tai-viet-nam">Tạp chí Nghiên cứu Phật học: Lịch sử hình thành và phát triển Thiền tông tại Việt Nam</a></li><li><a href="https://www.indembassyhanoi.gov.in/docs/1592549482Article%20on%20IDY%202020.pdf">Đại sứ quán Ấn Độ tại Hà Nội: Ngày Quốc tế Yoga</a></li></ul></div></section>`}
+
+const GT={dau:'Những ngày đầu',than:'Lắng nghe thân thể',sai:'Những lần tập sai',tho:'Hơi thở và tâm',doi:'Yoga trong đời sống',hoc:'Đọc và chiêm nghiệm'};
+const POSTS=[
+{id:'vung-va-an',img:'img/hero.jpg',t:'hoc',note:'Câu kinh trích từ Kinh Yoga của Patanjali (câu II.46), bản dịch tiếng Việt của trang.',title:'Vững và an: một câu kinh, một cách tập',lede:'Cả bộ Kinh Yoga chỉ dành đúng ba chữ cho tư thế. Ba chữ ấy đủ để thay đổi cách ta bước lên tấm thảm.',body:[
+['p','Trong 196 câu của Kinh Yoga, Patanjali nói về tư thế ngắn đến bất ngờ: <i>sthira sukham asanam</i>, nghĩa là “tư thế phải vững vàng và an lạc”. Không có câu nào bảo phải chạm tay xuống sàn, phải trồng chuối, phải gập người sát đầu gối.'],
+['h','Vững: như cái cây có rễ'],
+['p','<i>Sthira</i> là vững chãi, ổn định. Một tư thế vững là khi ta đứng được trên đôi chân của mình, các khớp được che chở bởi cơ bắp, không lảo đảo, không gồng run. Muốn vững thì phải có điểm tựa: một chiếc ghế, một bức tường, một viên gạch. Dùng điểm tựa không làm ta kém đi; nó giúp ta tập đúng.'],
+['h','An: như mặt hồ không gợn sóng'],
+['p','<i>Sukha</i> là dễ chịu, an lạc. Nếu khi giữ tư thế mà ta nín thở, nhăn mặt, nghiến răng, thì tư thế ấy chưa an. Thước đo đơn giản nhất là hơi thở: còn thở chậm, đều bằng mũi là còn an; hơi thở rối là lúc nên lùi lại.'],
+['h','Khi ta trở lại với ba chữ ấy'],
+['p','Yoga ngày nay hay được nhìn qua những tấm ảnh uốn cong đẹp mắt. Nhưng từ gần hai nghìn năm trước, người xưa đã chọn hai tiêu chí khác hẳn: vững và an. Với những cơ thể đã đi qua nửa đời người, đó không chỉ là triết lý, mà là cách tập an toàn nhất.']]},
+{id:'buoi-dau',img:'img/ngoitho.jpg',t:'dau',title:'Buổi tập đầu tiên ở tuổi ngoài bốn mươi',lede:'Tôi bước vào yoga không phải vì muốn dẻo, mà vì cơ thể đã bắt đầu lên tiếng. Buổi tập đầu tiên ấy dạy tôi nhiều hơn tôi tưởng.',body:[
+['p','Tôi bắt đầu tập yoga vào một tháng Ba, khi đã ngoài bốn mươi. Lưng mỏi sau mỗi ngày ngồi lâu, vai cứng như có ai đặt lên một bao gạo, buổi sáng thức dậy thấy mình chậm chạp hơn hẳn so với vài năm trước. Không có biến cố nào lớn; chỉ là những tín hiệu nhỏ, lặng lẽ, cứ ngày một rõ hơn.'],
+['h','Một tấm thảm, một khoảng sàn'],
+['p','Buổi đầu tiên tôi trải tấm thảm ra giữa phòng và đứng nhìn nó một lúc lâu. Tôi không biết bắt đầu từ đâu. Tôi đã xem vài đoạn video, nhớ mang máng vài tư thế, nhưng khi thật sự đứng trên thảm, tôi nhận ra mình không hiểu gì về cơ thể của chính mình: chân nào đang gánh nhiều hơn, vai có đang gồng không, hơi thở đang nông hay sâu.'],
+['h','Điều bất ngờ nhất'],
+['p','Tôi tưởng buổi tập đầu sẽ khó vì những tư thế. Hóa ra khó nhất lại là ngồi yên. Mười phút ngồi thở, tâm trí tôi chạy đi khắp nơi: việc chưa làm, tin nhắn chưa trả lời, bữa cơm tối. Lúc ấy tôi mới hiểu vì sao người xưa nói yoga trước hết là làm lắng tâm.'],
+['p','Khi nằm xuống ở cuối buổi, tôi thấy hai bả vai lần đầu tiên chạm hẳn xuống sàn. Một cảm giác rất nhỏ, nhưng tôi nhớ mãi.'],
+['h','Nếu bạn cũng đang ở buổi đầu tiên'],
+['p','Đừng vội. Đừng đặt mục tiêu chạm tay xuống sàn hay đứng thăng bằng trên một chân. Hãy bắt đầu bằng việc nhận ra: hôm nay cơ thể mình thế nào. Chỉ riêng việc ấy đã là yoga.']]},
+{id:'nguoi-ben-canh',img:'img/chienbinh2.jpg',t:'dau',title:'Tấm gương và người bên cạnh',lede:'Ở lớp học, tôi từng nhìn người bên cạnh nhiều hơn nhìn vào chính mình. Mất khá lâu tôi mới thôi so sánh.',body:[
+['p','Có một thời gian tôi tập ở lớp đông người. Bên cạnh tôi là những bạn trẻ, có người mới đôi mươi, gập người một cái là áp được ngực xuống đùi. Còn tôi, tay mới chạm đầu gối đã thấy mặt sau đùi căng như dây đàn.'],
+['h','Cái bẫy của tấm gương'],
+['p','Phòng tập có một bức tường gương lớn. Ban đầu tôi nghĩ gương giúp mình chỉnh tư thế. Nhưng dần dần tôi nhận ra mình dùng gương để so: so với người bên trái, người bên phải, với cô giáo. Và mỗi lần so, tôi lại cố thêm một chút, lại đẩy cơ thể đi xa hơn mức nó sẵn sàng.'],
+['h','Hai cơ thể, hai câu chuyện'],
+['p','Rồi một hôm tôi tự hỏi: người bạn trẻ kia và tôi giống nhau ở điểm nào? Tuổi khác, xương khớp khác, những năm tháng đã đi qua cũng khác. Mỗi cơ thể mang một câu chuyện riêng. Đem hai câu chuyện khác nhau ra so xem ai giỏi hơn thì thật vô nghĩa.'],
+['p','Từ đó, tôi tập cách nhắm mắt trong những tư thế dễ, để cảm thay vì nhìn. Tôi để ý đến hơi thở của mình thay vì độ sâu của người bên cạnh.'],
+['h','Thước đo duy nhất'],
+['p','Bây giờ, nếu phải so sánh, tôi chỉ so mình hôm nay với mình của tháng trước, năm trước. Lưng có đỡ mỏi hơn không? Ngủ có ngon hơn không? Thở có chậm hơn không? Đó mới là những tiến bộ thật, và không tấm gương nào phản chiếu được.']]},
+{id:'video-tren-mang',img:'img/kepbong.jpg',t:'dau',title:'Những video trên mạng và sự hăm hở của người mới',lede:'Mạng xã hội đầy những tư thế đẹp như tranh. Tôi đã từng muốn làm theo tất cả, cho đến khi cơ thể bảo tôi dừng lại.',body:[
+['p','Những ngày đầu, tôi xem rất nhiều video yoga. Người trong video uốn cong như cánh cung, đứng trên một tay, gập người như gấp một tờ giấy. Mọi thứ trông nhẹ nhàng đến mức tôi nghĩ: chỉ cần tập đủ, mình cũng làm được.'],
+['h','Điều video không cho ta thấy'],
+['p','Video không cho thấy người tập đã mất bao nhiêu năm. Không cho thấy họ bao nhiêu tuổi, cơ thể họ vốn ra sao, có từng học múa, học võ hay không. Không cho thấy những buổi họ đau. Và quan trọng nhất, video không nhìn thấy bạn: không biết đầu gối bạn đang lệch, lưng bạn đang cong, hơi thở bạn đang nghẹn.'],
+['h','Hăm hở là con dao hai lưỡi'],
+['p','Sự hăm hở giúp ta bắt đầu. Nhưng nếu không có ai bên cạnh để nhắc, nó cũng dễ đẩy ta đi quá xa. Tôi từng tập theo một chuỗi tư thế khá nhanh trên mạng, đến hôm sau thì cổ tay và lưng dưới ê ẩm mấy ngày liền. Đó là lúc tôi hiểu: nhanh không phải là tốt.'],
+['h','Cách tôi xem video bây giờ'],
+['p','Tôi vẫn xem, nhưng xem khác. Tôi chọn những người hướng dẫn nói nhiều về hơi thở và sự an toàn, chọn những bài chậm, có dụng cụ hỗ trợ. Tôi xem trọn một lần trước khi tập, tự hỏi động tác nào hợp với mình, động tác nào nên bỏ qua. Và tôi cho phép mình dừng lại bất cứ lúc nào.']]},
+{id:'tam-tham-dau-tien',img:'img/tre.jpg',t:'dau',title:'Tấm thảm đầu tiên và đôi đầu gối',lede:'Món dụng cụ đầu tiên tôi mua là một tấm thảm mỏng, rẻ tiền. Đôi đầu gối nhắc tôi rằng đó là một lựa chọn vội vàng.',body:[
+['p','Khi mới tập, tôi nghĩ thảm nào cũng như nhau. Tôi mua một tấm thảm mỏng, nhẹ, cuộn lại gọn gàng. Mấy tuần đầu chủ yếu là đứng và ngồi nên chưa thấy gì. Đến khi tập những động tác quỳ bốn điểm như Mèo – Bò, đầu gối tôi bắt đầu ê ẩm.'],
+['h','Khi xương gặp sàn'],
+['p','Ở tuổi trung niên, lớp đệm tự nhiên quanh khớp gối mỏng đi, sụn cũng không còn như trước. Quỳ lên một tấm thảm chỉ dày vài li trên nền gạch cứng, toàn bộ sức nặng dồn vào một điểm nhỏ ở xương bánh chè. Lúc đầu chỉ hơi khó chịu, lâu dần thành nỗi ngại mỗi khi phải quỳ.'],
+['h','Một chiếc chăn gấp đôi'],
+['p','Cách giải quyết đầu tiên của tôi rất đơn giản: gấp đôi một chiếc chăn mỏng, kê dưới gối. Đầu gối dễ chịu ngay. Sau này tôi đổi sang tấm thảm dày hơn, bám hơn, nhưng thói quen kê chăn khi quỳ thì vẫn giữ.'],
+['h','Điều tôi rút ra'],
+['p','Dụng cụ không phải để làm đẹp buổi tập. Chúng là cách ta chăm sóc những phần cơ thể đã bắt đầu yếu đi. Một tấm thảm tốt, một chiếc chăn, một viên gạch đều rẻ hơn rất nhiều so với một lần đau khớp kéo dài. Nếu được bắt đầu lại, tôi sẽ đầu tư cho tấm thảm trước tiên.']]},
+{id:'hai-muoi-phut',img:'img/nui.jpg',t:'dau',title:'Hai mươi phút mỗi sáng',lede:'Tôi đã bỏ tập nhiều lần. Điều giữ tôi ở lại không phải là ý chí, mà là một thói quen đủ nhỏ để không thể từ chối.',body:[
+['p','Tháng đầu tiên tôi tập rất hăng: một tiếng mỗi tối, có hôm hơn. Rồi công việc dồn lên, có những tối mệt rã rời, tôi tự nhủ “mai tập bù”. Mai thành ngày kia, ngày kia thành tuần sau. Mấy lần như thế, tôi gần như bỏ hẳn.'],
+['h','Thu nhỏ lại để đi xa hơn'],
+['p','Lần quay lại sau cùng, tôi làm khác. Tôi không đặt mục tiêu một tiếng nữa. Tôi chỉ hứa với mình: mỗi sáng, ngay khi thức dậy, trải thảm và tập hai mươi phút. Có hôm mệt, chỉ cần ngồi thở năm phút cũng được, miễn là trải thảm ra.'],
+['p','Điều kỳ lạ là khi đã ngồi xuống thảm, hiếm khi tôi chỉ dừng ở năm phút.'],
+['h','Buổi sáng có một chất riêng'],
+['p','Tập buổi sáng, cơ thể còn cứng sau một đêm nằm yên, nên tôi bắt đầu thật chậm: thở, rồi cong – võng cột sống, rồi mới đứng dậy. Bù lại, tâm trí còn trong, chưa bị việc đời kéo đi. Hai mươi phút ấy như một khoảng lặng nhỏ trước khi ngày bắt đầu ồn ã.'],
+['h','Đều đặn hơn cố gắng'],
+['p','Bây giờ nhìn lại, tôi tin rằng hai mươi phút mỗi ngày quý hơn rất nhiều so với hai tiếng mỗi tuần. Cơ thể trung niên không cần những cú hích mạnh; nó cần sự chăm sóc đều đặn, như tưới cây mỗi sáng.']]},
+{id:'cang-va-dau',img:'img/keodui.jpg',t:'than',title:'Căng và đau: hai cảm giác tôi từng nhầm lẫn',lede:'Có một thời tôi nghĩ phải đau mới là tiến bộ. Phải qua một lần đau kéo dài nhiều tuần, tôi mới học được cách phân biệt.',body:[
+['p','Khi mới tập, tôi mang theo một niềm tin cũ: không đau thì không tiến bộ. Mỗi lần kéo giãn, tôi đẩy đến khi thấy nhói mới chịu dừng, nghĩ rằng như thế là đang “mở” cơ thể.'],
+['h','Cơ thể có hai ngôn ngữ'],
+['p','Dần dần tôi nhận ra cơ thể nói bằng hai thứ ngôn ngữ rất khác nhau. Căng là cảm giác ấm, lan tỏa dọc theo bắp cơ, dịu đi sau vài hơi thở. Đau là cảm giác nhói, buốt, tập trung ở một điểm hoặc nằm sâu trong khớp; nó không dịu đi mà càng giữ càng rõ, có khi còn kèm tê như kiến bò.'],
+['h','Bài học đắt giá'],
+['p','Có lần tôi cố kéo giãn mặt sau đùi thật sâu, ngồi duỗi chân và kéo người về trước. Hôm sau, chỗ bám của cơ ngay dưới mông đau âm ỉ, ngồi lâu cũng đau, nhiều tuần mới hết. Lần ấy tôi hiểu: gân và chỗ bám của cơ ở tuổi này lành rất chậm, và một khoảnh khắc cố quá có thể phải trả giá bằng cả tháng trời.'],
+['h','Dừng ở bảy phần mười'],
+['p','Bây giờ tôi dừng ở điểm căng dễ chịu, khoảng bảy phần mười sức. Ở đó tôi thở, và chờ. Thường thì sau vài hơi thở, cơ tự nới ra một chút, không cần ép. Nếu nó không nới, cũng không sao. Hôm nay là vậy, ngày mai có thể khác.']]},
+{id:'dau-goi-biet-noi',img:'img/ghe.jpg',t:'than',title:'Đầu gối biết nói',lede:'Đầu gối là khớp tôi học cách lắng nghe nhiều nhất. Nó không ồn ào, nhưng luôn nói thật.',body:[
+['p','Đầu gối là một khớp bản lề: nó gập và duỗi rất tốt, nhưng không thích bị xoắn. Tôi biết điều đó trên sách vở từ lâu, nhưng chỉ thật sự hiểu khi bắt đầu nghe những tiếng lục cục mỗi lần ngồi xổm, và thấy ê nhẹ khi xuống cầu thang.'],
+['h','Những lúc đầu gối không vui'],
+['p','Tôi để ý: đầu gối khó chịu nhất khi tôi để nó đổ vào trong ở tư thế Chiến binh, khi tôi ngồi xếp chân mà hông còn cứng khiến lực xoắn dồn xuống gối, khi tôi khóa thẳng gối lúc đứng lâu. Còn khi gối thẳng hàng với ngón chân thứ hai và hông làm việc nhiều hơn, thì đầu gối im lặng.'],
+['h','Sức mạnh ở xung quanh'],
+['p','Một điều tôi học được: muốn đầu gối khỏe, không chỉ chăm đầu gối. Cơ đùi trước, cơ mông, cơ hông như những sợi dây néo giữ khớp. Khi tôi tập đều tư thế Ghế, Chiến binh II, Cây cầu, đầu gối dễ chịu hơn rõ rệt dù tôi không làm gì trực tiếp với nó.'],
+['h','Lời khuyên của đầu gối'],
+['p','Nếu đầu gối bạn đau trong khớp khi tập, hãy tin nó. Giảm độ co gối, kê chăn khi quỳ, dùng ghế khi ngồi. Nếu đau kéo dài, sưng hay nóng, hãy đi khám. Đầu gối chỉ có một đôi, và nó phải đi cùng ta đến hết đời.']]},
+{id:'doi-vai',img:'img/movai.jpg',t:'than',title:'Đôi vai và những gánh nặng vô hình',lede:'Tôi từng nghĩ vai mỏi chỉ vì ngồi nhiều. Yoga cho tôi thấy đôi vai còn gánh cả những điều không nhìn thấy.',body:[
+['p','Một hôm, đang đứng tư thế Núi, tôi nghe lời nhắc quen thuộc: “Thả vai xuống”. Tôi thả, và ngạc nhiên thấy vai mình hạ xuống được thêm cả mấy phân. Hóa ra suốt ngày, kể cả lúc tưởng là đang thư giãn, tôi vẫn nhún vai lên mà không biết.'],
+['h','Vai đeo lên tai'],
+['p','Khi lo lắng, khi vội vã, khi chăm chú vào màn hình, các cơ nối từ gáy xuống vai co lên một cách vô thức. Lâu ngày, chúng quên mất cách buông. Đầu nặng, gáy cứng, có hôm nhức cả đầu. Tôi đã quen với cảm giác ấy đến mức tưởng đó là bình thường.'],
+['h','Học cách buông'],
+['p','Bài tập giúp tôi nhiều nhất lại đơn giản đến buồn cười: hít vào nhún vai lên thật cao, thở ra thả rơi xuống. Gồng thật rõ rồi buông thật rõ, để cơ thể nhớ lại sự khác biệt. Tôi làm nó cả lúc ngồi làm việc, lúc chờ nồi cơm chín.'],
+['h','Gánh nặng không tên'],
+['p','Có những ngày, khi thả vai xuống trong tư thế nằm thư giãn, tôi thấy lòng mình cũng nhẹ đi, như thể đôi vai đã gánh hộ tôi những lo toan không tên. Từ đó, mỗi khi thấy vai nhô lên, tôi tự hỏi: mình đang lo điều gì? Và thường, chỉ cần nhận ra, vai đã tự hạ xuống một chút.']]},
+{id:'khong-con-hai-muoi',img:'img/hoanghon.jpg',t:'than',title:'Cơ thể không còn đôi mươi, và điều đó không sao',lede:'Có một nỗi buồn lặng lẽ khi nhận ra cơ thể mình đã khác. Yoga không xóa nỗi buồn ấy, nhưng dạy tôi cách sống cùng nó.',body:[
+['p','Tuổi trung niên đến không ồn ào. Một sáng thức dậy thấy lưng cứng hơn. Một lần đứng dậy nhanh thấy tối sầm mắt. Một lần cúi nhặt đồ phải vịn vào bàn. Mỗi điều nhỏ thôi, nhưng gộp lại, chúng thì thầm rằng ta không còn trẻ nữa.'],
+['h','Thôi đuổi theo cơ thể cũ'],
+['p','Những năm đầu tập, tôi vẫn ngầm mong yoga đưa mình trở lại cơ thể của tuổi đôi mươi. Tôi so mình với hình ảnh cũ, và luôn thấy thiếu. Rồi tôi hiểu đó là cuộc đuổi bắt không có hồi kết. Gân không thể đàn hồi như xưa, xương không thể chắc như xưa. Nhưng cơ thể này vẫn có thể khỏe hơn, vững hơn so với chính nó của năm ngoái.'],
+['h','Mục tiêu khác đi'],
+['p','Tôi đổi mục tiêu. Không phải dẻo hơn, mà là đứng dậy khỏi ghế không cần vịn. Không phải tư thế đẹp hơn, mà là leo cầu thang không thở dốc, đi bộ dài không mỏi lưng, ngủ ngon giấc. Những mục tiêu ấy nhỏ, nhưng đó chính là sự tự do của những năm tháng sắp tới.'],
+['h','Biết ơn cơ thể đang có'],
+['p','Có một bài tập tôi hay làm trong tư thế thư giãn: lần lượt cảm ơn từng phần cơ thể. Đôi chân đã đi bao nhiêu con đường. Đôi tay đã làm bao nhiêu việc. Tấm lưng đã gánh bao nhiêu năm. Cơ thể ấy không còn đôi mươi, nhưng nó đã ở bên tôi suốt chừng ấy năm. Nó xứng đáng được chăm sóc dịu dàng.']]},
+{id:'ngay-chi-muon-nam',img:'img/moguc.jpg',t:'than',title:'Những ngày cơ thể chỉ muốn nằm',lede:'Có những ngày tôi trải thảm ra rồi không làm nổi một tư thế nào. Tôi đã học cách coi đó cũng là một buổi tập.',body:[
+['p','Có những ngày mệt từ trong xương: ngủ không ngon, việc nhiều, lòng nặng trĩu. Trải thảm ra, nhìn nó, tôi chỉ muốn nằm xuống. Ngày trước tôi sẽ cố đứng dậy tập cho đủ bài, rồi kết thúc buổi tập còn mệt hơn lúc bắt đầu.'],
+['h','Yoga phục hồi'],
+['p','Rồi tôi biết đến lối tập phục hồi: nằm trên gối ôm, gác chân lên tường, kê chăn dưới đầu, và chỉ thở. Không gắng sức, không giữ tư thế khó. Cơ thể được đỡ hoàn toàn để hệ thần kinh có thể chậm lại. Lần đầu nằm mở ngực trên gối ôm mười phút, tôi gần như thiếp đi, và dậy thấy nhẹ người hẳn.'],
+['h','Nghỉ cũng là tập'],
+['p','Tôi từng nghĩ những ngày như thế là ngày bỏ tập. Giờ tôi nghĩ khác. Biết lắng nghe khi cơ thể cần nghỉ cũng là một kỹ năng của yoga, có khi còn khó hơn giữ một tư thế đứng. Ép mình khi đang kiệt sức không làm ta mạnh hơn; nó chỉ khiến ta dễ chấn thương và chán nản.'],
+['h','Một bài nhỏ cho ngày mệt'],
+['p','Tôi có sẵn một bài cho những ngày như vậy: vài phút thở bụng, nằm ôm gối, gác chân lên tường, rồi thư giãn thật lâu. Mười lăm phút thôi. Có hôm xong bài, tôi thấy đủ sức tập thêm. Có hôm không. Cả hai đều ổn.']]},
+{id:'hoa-sen',img:'img/tholp.jpg',t:'sai',title:'Tư thế hoa sen tôi đã cố ép',lede:'Hình ảnh người ngồi kiết già tĩnh lặng đã cuốn hút tôi từ rất lâu. Tôi cố ngồi như thế trước khi cơ thể sẵn sàng, và đầu gối đã nhắc tôi.',body:[
+['p','Với tôi, tư thế hoa sen là biểu tượng của sự tĩnh lặng: hai bàn chân đặt ngửa trên hai đùi, lưng thẳng, mắt khép hờ. Tôi muốn ngồi được như thế để thiền. Và tôi đã tập, bằng cách dùng tay kéo bàn chân lên đùi.'],
+['h','Lực xoắn đi đâu'],
+['p','Điều tôi không hiểu khi ấy: để ngồi hoa sen, khớp háng phải xoay ra ngoài rất nhiều. Khi háng chưa mở đủ, lực xoay ấy không biến mất mà dồn xuống đầu gối, một khớp vốn chỉ thích gập và duỗi. Một buổi, tôi thấy nhói ở mặt trong đầu gối. Không nghiêm trọng, nhưng mấy tuần sau mỗi lần ngồi xếp chân vẫn còn ê.'],
+['h','Thiền không cần hoa sen'],
+['p','Sau lần đó tôi tìm hiểu kỹ hơn và nhận ra: thiền không đòi hỏi tư thế hoa sen. Kinh Yoga chỉ nói tư thế phải vững và an. Tôi chuyển sang ngồi xếp bằng trên một chiếc gối kê cao, hông cao hơn đầu gối. Có hôm tôi ngồi trên ghế. Tâm vẫn lắng được như thường, thậm chí dễ hơn, vì không còn phải chống chọi với cái đau.'],
+['h','Đừng để biểu tượng dẫn đường'],
+['p','Bài học của tôi: đừng để một hình ảnh đẹp quyết định cơ thể mình phải làm gì. Hình ảnh ấy chỉ là hình thức. Cốt lõi là sự tĩnh lặng bên trong, và ta có thể tìm thấy nó trong rất nhiều tư thế giản dị.']]},
+{id:'trong-chuoi',img:'img/gactuong.jpg',t:'sai',title:'Lần tôi muốn trồng chuối',lede:'Trồng chuối bằng đầu được gọi là “vua của các tư thế”. Tôi đã rất muốn thử, và cuối cùng chọn một con đường khác.',body:[
+['p','Khi đã tập được một thời gian và tự tin hơn, tôi bắt đầu nghĩ đến trồng chuối bằng đầu. Người ta ca ngợi nó: máu lên não, tinh thần minh mẫn, vua của các tư thế. Tôi đã thử lên được vài lần, dựa lưng vào tường.'],
+['h','Cái cổ mảnh mai'],
+['p','Rồi tôi đọc về cấu trúc của cổ. Cổ quen đỡ một cái đầu nặng chừng năm ký; khi trồng chuối, nó phải gánh phần lớn trọng lượng cơ thể. Ở tuổi trung niên, đĩa đệm cổ đã mỏng đi, nhiều người thoái hóa mà không biết. Các bác sĩ ghi nhận phần lớn chấn thương cổ trong yoga đến từ tư thế này và tư thế đứng bằng vai. Sau mấy lần lên xuống, gáy tôi cũng cứng lại cả ngày.'],
+['h','Một cách đảo ngược hiền hơn'],
+['p','Tôi tự hỏi: điều mình thật sự muốn là gì? Là cảm giác thư thái khi chân ở trên cao, máu ở chân trở về, đầu óc nhẹ đi. Và tôi tìm thấy điều đó ở một tư thế khiêm tốn hơn nhiều: nằm gác chân lên tường. Cổ nằm yên trên sàn, không gánh gì cả, mà cảm giác dễ chịu thì gần như trọn vẹn.'],
+['h','Từ bỏ cũng là trưởng thành'],
+['p','Không phải tư thế khó nào cũng xấu, và có những người tập được an toàn với thầy giỏi bên cạnh. Nhưng tôi học được rằng từ bỏ một mục tiêu không hợp với mình không phải là thất bại. Đó là lúc ta bắt đầu tập yoga cho chính mình, chứ không phải cho hình ảnh của yoga.']]},
+{id:'nin-tho',img:'img/chimcho.jpg',t:'sai',title:'Nín thở mà không biết',lede:'Tôi phát hiện mình nín thở trong hầu hết các tư thế khó. Không ai nhắc thì tôi không bao giờ nhận ra.',body:[
+['p','Một hôm tập Chim – Chó, tôi giữ tay chân duỗi dài, cố cho lưng phẳng, người hơi run. Đến khi hạ xuống, tôi thở hắt ra một hơi dài như vừa ngoi lên khỏi mặt nước. Lúc ấy tôi mới biết: suốt mấy giây vừa rồi, mình đã không thở.'],
+['h','Vì sao ta nín thở'],
+['p','Nín thở là phản xạ tự nhiên khi gắng sức: cơ thể khóa lồng ngực lại để tạo một khối cứng chắc, như khi ta nhấc vật nặng. Nhưng khi nín thở và rặn, áp lực trong lồng ngực và trong mạch máu tăng vọt. Với người huyết áp cao hay bệnh tim, đó là điều cần tránh. Với mọi người, đó là dấu hiệu ta đang gắng sức hơn mức cần.'],
+['h','Hơi thở là chiếc đồng hồ đo'],
+['p','Từ hôm ấy, tôi dùng hơi thở làm thước đo. Còn thở chậm, đều qua mũi được là tư thế đang vừa sức. Khi thấy hơi thở nghẹn lại, ngắn đi, hay phải há miệng thở, tôi lùi lại một chút: co gối ít hơn, hạ tay xuống, nghỉ một nhịp.'],
+['h','Một mẹo nhỏ'],
+['p','Trong những tư thế giữ lâu, tôi đếm hơi thở thay vì đếm giây. “Giữ năm hơi thở” buộc tôi phải thở; còn “giữ ba mươi giây” thì dễ khiến tôi nín lại mà chịu đựng. Một thay đổi nhỏ, nhưng nó biến mỗi tư thế thành một bài tập thở.']]},
+{id:'lung-cong',img:'img/gapghe.jpg',t:'sai',title:'Cúi chạm ngón chân và cái lưng cong',lede:'Chạm được tay xuống ngón chân từng là mục tiêu của tôi. Tôi đã đạt được nó, bằng một cái lưng cong tròn và sai cách.',body:[
+['p','Ai mới tập yoga cũng muốn một lần đứng thẳng chân, gập người chạm tay xuống sàn. Tôi cũng vậy. Mỗi ngày tôi cố thêm một chút, và một hôm đầu ngón tay đã chạm được mu bàn chân. Tôi vui lắm.'],
+['h','Gập ở đâu'],
+['p','Mãi về sau, khi được chỉnh tư thế, tôi mới biết mình đã gập sai chỗ. Đùi sau quá cứng nên hông không gập được bao nhiêu; phần còn lại là lưng tôi cong tròn xuống để bù. Mà cong tròn lưng, nhất là lưng dưới, lại chính là tư thế làm tăng áp lực lên đĩa đệm. Với người xương thưa, nó còn có nguy cơ làm lún đốt sống.'],
+['h','Bản lề hông'],
+['p','Tôi học lại từ đầu: đứng trước ghế, đẩy mông ra sau, gập ở khớp háng với lưng phẳng, tay đặt lên lưng ghế. Lần đầu làm đúng, tôi thấy mặt sau đùi căng hơn hẳn dù tay còn ở rất cao. Cái căng ấy mới là thứ ta cần, chứ không phải khoảng cách giữa bàn tay và mặt sàn.'],
+['h','Bài học trong đời sống'],
+['p','Điều quý nhất tôi nhận được lại không nằm trên thảm. Từ khi hiểu bản lề hông, tôi nhặt đồ, bê chậu cây, lau nhà theo cách khác: co gối, gập ở hông, giữ lưng thẳng. Cái lưng của tôi cảm ơn tôi mỗi ngày.']]},
+{id:'co-them-chut-nua',img:'img/cay.jpg',t:'sai',title:'Cái giá của “cố thêm chút nữa”',lede:'Câu nói “cố thêm chút nữa” đã theo tôi suốt nhiều năm, trong công việc lẫn cuộc sống. Trên thảm yoga, tôi phải học cách đặt nó xuống.',body:[
+['p','Thế hệ chúng tôi lớn lên với tinh thần chịu khó. Học thì cố thêm một chút, làm thì cố thêm một chút. Tôi mang nguyên tinh thần ấy lên thảm tập, và nghĩ đó là một đức tính tốt.'],
+['h','Khi đức tính trở thành rủi ro'],
+['p','Nhưng cơ thể trung niên không đáp lại sự cố gắng như cơ thể trẻ. Gân, dây chằng kém đàn hồi; cơ hồi phục chậm. Một lần cố giữ thăng bằng trên một chân thêm vài nhịp khi người đã run, tôi mất đà, chống tay xuống sàn rất mạnh. May mà không sao, nhưng tôi giật mình nghĩ: nếu không có bức tường bên cạnh thì sao?'],
+['h','Ahimsa với chính mình'],
+['p','Triết lý yoga có nguyên tắc đầu tiên là ahimsa, không gây hại. Tôi luôn nghĩ đó là không gây hại cho người khác. Rồi tôi hiểu nó cũng là không gây hại cho chính mình. Cố quá sức, ép cơ thể đi qua giới hạn, cũng là một kiểu bạo lực nhỏ, dù ý định là tốt.'],
+['h','Một kiểu can đảm khác'],
+['p','Bây giờ tôi nghĩ rằng dừng lại đúng lúc cần nhiều can đảm hơn cố thêm. Can đảm thừa nhận hôm nay mình chưa làm được. Can đảm dùng ghế, dùng tường, dùng gạch mà không thấy ngại. Và can đảm tin rằng tiến bộ chậm mà bền vẫn là tiến bộ.']]},
+{id:'hoc-tho-lai',img:'img/tranganh.jpg',t:'tho',title:'Học thở lại từ đầu',lede:'Hơn bốn mươi năm sống, tôi tưởng mình biết thở. Yoga cho tôi thấy mình đã thở sai suốt bấy lâu.',body:[
+['p','Buổi học thở đầu tiên, cô giáo bảo đặt một tay lên bụng, một tay lên ngực, rồi cứ thở bình thường. Tôi ngạc nhiên thấy tay trên ngực nhô lên rõ rệt, còn tay trên bụng gần như đứng yên. Tôi đã thở bằng ngực, nông và nhanh, có lẽ từ rất lâu rồi.'],
+['h','Hơi thở của người vội'],
+['p','Khi căng thẳng, ta thở nông bằng ngực, các cơ ở cổ và vai phải làm thay việc của cơ hoành. Tim đập nhanh hơn, cơ thể luôn ở trạng thái sẵn sàng đối phó. Nhịp sống vội khiến kiểu thở ấy thành thói quen, và ta mang nó theo cả những lúc nghỉ ngơi.'],
+['h','Những tuần đầu vụng về'],
+['p','Học thở bụng hóa ra không dễ. Lúc đầu tôi cố phình bụng ra quá mức, hít quá sâu đến choáng nhẹ. Rồi tôi học cách thở nhẹ hơn: hít vào chậm, để bụng tự phồng lên như một quả bóng nhỏ; thở ra dài hơn, để bụng tự xẹp. Tôi tập khi nằm, đặt một cuốn sách lên bụng để thấy nó nhấp nhô.'],
+['h','Khi hơi thở dài ra'],
+['p','Sau vài tháng, tôi nhận thấy mình bình tĩnh hơn trong những tình huống trước đây dễ nóng nảy. Khi thấy lòng bắt đầu xao động, tôi chỉ cần thở ra chậm vài hơi. Hơi thở trở thành nơi tôi có thể quay về, bất cứ lúc nào, ở bất cứ đâu, mà không cần tấm thảm nào cả.']]},
+{id:'dem-mat-ngu',img:'img/thugian.jpg',t:'tho',title:'Những đêm mất ngủ và năm phút nằm thở',lede:'Giấc ngủ ở tuổi trung niên mong manh hơn. Tôi không tìm được phép màu nào, chỉ có vài phút thở chậm mỗi tối.',body:[
+['p','Có một giai đoạn tôi rất khó ngủ. Nằm xuống là đầu óc bắt đầu chạy: việc ngày mai, chuyện hôm qua, những lo lắng không tên. Có đêm hai, ba giờ sáng vẫn trằn trọc nhìn trần nhà.'],
+['h','Đừng cố ngủ'],
+['p','Điều nghịch lý tôi học được: càng cố ngủ thì càng tỉnh. Cố gắng là trạng thái của hệ thần kinh hành động, trong khi giấc ngủ cần hệ thần kinh nghỉ ngơi. Thay vì cố ngủ, tôi chuyển sang một việc dễ hơn: chỉ nằm và thở.'],
+['h','Bài thở trước giờ ngủ'],
+['p','Tôi nằm ngửa, kê gối dưới khoeo chân, một tay đặt trên bụng. Hít vào bằng mũi đếm bốn, thở ra chậm đếm sáu. Thở ra dài hơn hít vào là chìa khóa: nó báo cho cơ thể rằng không có gì phải lo, có thể chậm lại. Rồi tôi thả lỏng từng phần, từ bàn chân lên đến mặt, nhất là hàm và vùng giữa hai lông mày.'],
+['p','Có đêm tôi chưa đếm hết mười vòng đã ngủ. Có đêm không. Nhưng ngay cả khi chưa ngủ, nằm thở như thế cũng dễ chịu hơn nhiều so với trằn trọc.'],
+['h','Một lời nhắn'],
+['p','Mất ngủ kéo dài có thể có nhiều nguyên nhân cần bác sĩ tìm hiểu, và hơi thở không thay thế được việc ấy. Nhưng nó là người bạn hiền, không tốn kém, luôn ở sẵn bên ta mỗi đêm.']]},
+{id:'noi-lo',img:'img/van.jpg',t:'tho',title:'Khi nỗi lo đến cùng hơi thở',lede:'Tuổi trung niên mang theo nhiều nỗi lo: sức khỏe, công việc, những người thân yêu. Tôi không thể xua chúng đi, nhưng học được cách ngồi cùng chúng.',body:[
+['p','Ở tuổi này, nỗi lo hiếm khi đến từng cái một. Chúng đến thành từng lớp: một kết quả khám sức khỏe, một quyết định trong công việc, một người thân ở xa, một tương lai chưa rõ. Có những buổi sáng tôi trải thảm ra với một lồng ngực nặng trĩu.'],
+['h','Yoga không xóa nỗi lo'],
+['p','Tôi từng mong yoga làm nỗi lo biến mất. Nó không làm thế. Nhưng nó cho tôi một khoảng cách nhỏ giữa mình và nỗi lo. Khi ngồi thở, tôi nhận ra nỗi lo như một đám mây trôi qua bầu trời: nó có thật, nhưng nó không phải là bầu trời.'],
+['h','Nỗi lo có chỗ ở trong thân'],
+['p','Một điều tôi học được là nỗi lo luôn có chỗ ở trong cơ thể: vai gồng lên, bụng thắt lại, hàm nghiến chặt, hơi thở ngắn đi. Khi tôi chú ý đến những chỗ ấy và để hơi thở đi đến đó, cơ thể dịu đi trước, rồi tâm cũng dịu theo. Có lẽ vì thân và tâm vốn chưa bao giờ tách rời.'],
+['h','Ngồi cùng, không chạy trốn'],
+['p','Bây giờ, khi lòng nặng, tôi không vội tập cho quên. Tôi ngồi xuống, đặt tay lên ngực và bụng, thở chậm, và để nỗi lo ở đó. Thường sau mười phút, nó vẫn còn, nhưng nhẹ hơn, và tôi đủ bình tĩnh để nhìn rõ việc gì mình có thể làm, việc gì đành để thời gian lo.']]},
+{id:'nam-yen',img:'img/omgoi.jpg',t:'tho',title:'Nằm yên: tư thế khó nhất',lede:'Những năm đầu, tôi hay bỏ qua tư thế nằm cuối buổi. Bây giờ đó là phần tôi trân trọng nhất.',body:[
+['p','Savasana, tư thế thư giãn cuối buổi, nghe tên đã thấy dễ: chỉ việc nằm. Ngày trước tôi thường rút ngắn nó, hoặc bỏ hẳn khi vội. Nằm thì có gì mà tập.'],
+['h','Nằm mà không ngủ, yên mà không trống rỗng'],
+['p','Rồi một lần tôi nằm trọn mười phút theo đúng hướng dẫn, và hiểu vì sao người ta gọi đây là tư thế khó nhất. Cơ thể nằm yên nhưng tâm trí không chịu yên. Ngón tay ngọ nguậy, đầu óc liệt kê việc phải làm, có lúc lại thiếp đi. Nằm yên mà vẫn tỉnh thức hóa ra là cả một nghệ thuật.'],
+['h','Lúc cơ thể ghi nhớ'],
+['p','Phần nghỉ cuối buổi là lúc cơ thể chuyển sang trạng thái phục hồi: nhịp tim chậm lại, hơi thở êm hơn. Các nghiên cứu về yoga và huyết áp cũng ghi nhận tác dụng rõ nhất khi buổi tập có đủ phần thở và thư giãn. Tôi hình dung đây là lúc cơ thể ghi nhớ những gì vừa học.'],
+['h','Tập buông'],
+['p','Với tôi, Savasana còn là bài tập buông bỏ. Buông sức nặng của thân xuống sàn. Buông những gì đã làm được và chưa làm được trong buổi tập. Buông cả mong muốn được thư giãn. Có những ngày, sau mười phút nằm yên, tôi đứng dậy thấy mình như vừa được gột rửa.']]},
+{id:'im-lang',img:'img/thalongvai.jpg',t:'tho',title:'Im lặng trên thảm tập',lede:'Tôi từng mở nhạc, mở video, mở cả tin tức khi tập. Đến một ngày tôi tắt hết, và nghe được những điều trước giờ bị át đi.',body:[
+['p','Có thời gian tôi không chịu nổi sự im lặng. Tập yoga cũng phải có tiếng gì đó: nhạc nhẹ, giọng hướng dẫn, thậm chí một bản tin để tranh thủ. Im lặng làm tôi bồn chồn.'],
+['h','Một buổi sáng không âm thanh'],
+['p','Một buổi sáng mất điện, điện thoại cũng hết pin. Tôi trải thảm và tập trong im lặng hoàn toàn. Lúc đầu thấy trống trải. Rồi tôi bắt đầu nghe: tiếng hơi thở của mình đi vào, đi ra; tiếng chim ngoài cửa sổ; tiếng khớp gối khẽ kêu khi co lại. Lúc nằm xuống, tôi nghe được cả nhịp tim.'],
+['h','Im lặng để nghe cơ thể'],
+['p','Khi không có giọng nói nào bên ngoài dẫn dắt, tôi buộc phải nghe giọng nói bên trong. Tư thế này hôm nay có dễ chịu không? Nên giữ thêm hay nên dừng? Những câu hỏi ấy luôn có câu trả lời, chỉ là trước đây chúng bị âm thanh át mất.'],
+['h','Một khoảng lặng mỗi ngày'],
+['p','Bây giờ mỗi tuần tôi có vài buổi tập hoàn toàn im lặng. Không phải vì nhạc là xấu, mà vì giữa một cuộc sống đầy tiếng ồn, một khoảng lặng nhỏ là món quà hiếm hoi ta có thể tự tặng mình.']]},
+{id:'ban-lam-viec',img:'img/gapcam.jpg',t:'doi',title:'Yoga ở bàn làm việc',lede:'Phần lớn thời gian trong ngày, tôi không ở trên thảm mà ở trên ghế. Vì thế yoga cũng phải theo tôi đến chiếc ghế ấy.',body:[
+['p','Có ngày tôi ngồi bảy, tám tiếng trước màn hình. Đến chiều, cổ cứng, lưng mỏi, mắt cay. Hai mươi phút tập buổi sáng dường như tan biến sau ngần ấy giờ ngồi.'],
+['h','Cái đầu chồm ra trước'],
+['p','Một lần nhìn ảnh chụp mình lúc đang làm việc, tôi giật mình thấy đầu chồm hẳn ra trước, cằm nhô ra, lưng gù xuống. Cái đầu nặng chừng năm ký, càng chồm ra trước thì cổ càng phải gồng giữ như một cánh tay đòn dài ra. Thảo nào cổ tôi mỏi suốt.'],
+['h','Những phút nhỏ giữa giờ'],
+['p','Tôi bắt đầu chèn yoga vào giữa giờ làm việc. Thu cằm, đưa đầu về trục, giữ vài giây. Nhún vai rồi thả rơi. Vặn người nhẹ trên ghế, mỗi bên ba hơi thở. Đứng dậy nâng gót mười lần cạnh bàn. Mỗi lần chỉ một, hai phút, không ai để ý, nhưng cuối ngày cơ thể khác hẳn.'],
+['h','Một chữ dán trên màn hình'],
+['p','Tôi dán một mẩu giấy nhỏ ở góc màn hình, chỉ ghi một chữ: “Thở”. Mỗi lần mắt lướt qua, tôi thả vai, thở ra một hơi dài. Yoga, hóa ra, không cần thời gian riêng hay không gian riêng. Nó chỉ cần một khoảnh khắc ta nhớ đến mình.']]},
+{id:'trong-bep',img:'img/nanggot.jpg',t:'doi',title:'Đứng trong bếp như đứng trên núi',lede:'Những tư thế học trên thảm dần len vào những việc bình thường nhất: đứng nấu cơm, rửa bát, phơi quần áo.',body:[
+['p','Một tối đang đứng rửa bát, tôi nhận ra mình đang dồn hết sức nặng lên một chân, hông lệch sang một bên, vai cúi xuống. Đứng như thế hai mươi phút, xong việc thì lưng mỏi nhừ.'],
+['h','Tư thế Núi bên bồn rửa'],
+['p','Tôi thử đứng lại theo tư thế Núi: hai chân rộng bằng hông, trọng lượng chia đều bốn góc bàn chân, gối mềm, bụng dưới thu nhẹ, vai thả xuống. Chỉ vậy thôi mà hai mươi phút rửa bát trôi qua nhẹ nhàng hơn hẳn.'],
+['h','Mỗi việc nhà là một bài tập'],
+['p','Từ đó tôi chơi một trò chơi nhỏ với chính mình. Lúc chờ nước sôi, tôi nâng gót. Lúc với đồ trên cao, tôi giữ lưng không võng. Lúc nhặt đồ dưới đất, tôi gập ở hông, co gối. Lúc phơi quần áo, tôi để ý hơi thở. Việc nhà không còn chỉ là việc phải làm; nó thành những khoảnh khắc tập luyện tự nhiên.'],
+['h','Yoga tự nhiên như hơi thở'],
+['p','Có lẽ đây là điều tôi muốn nói nhất trong cả trang này. Yoga không nằm ở tấm thảm. Tấm thảm chỉ là nơi ta học. Khi những điều học được đi vào từng dáng đứng, dáng ngồi, từng hơi thở trong ngày, thì yoga đã trở nên tự nhiên như hơi thở.']]},
+{id:'di-bo',img:'img/bosong.jpg',t:'doi',title:'Đi bộ cũng là một cách thiền',lede:'Có những ngày tôi không tập trên thảm mà đi bộ. Dần dần tôi nhận ra, nếu đi với sự chú tâm, những bước chân cũng là yoga.',body:[
+['p','Ngoài giờ tập, tôi đi bộ khá nhiều. Lúc đầu chỉ vì nghe nói tốt cho tim mạch, cho đường huyết. Tôi đi nhanh, tai đeo tai nghe, mắt nhìn đồng hồ đếm bước.'],
+['h','Đi mà không cần đến đâu'],
+['p','Một buổi chiều, tôi tháo tai nghe và đi chậm lại. Tôi để ý gót chân chạm đất, rồi lòng bàn chân, rồi các ngón chân đẩy đi. Tôi để hơi thở theo nhịp bước: hít vào ba bước, thở ra bốn bước. Tôi nhìn những tán cây, nghe tiếng gió. Con đường quen thuộc bỗng như mới.'],
+['h','Thiền hành'],
+['p','Sau này tôi biết trong truyền thống Thiền có thiền hành: thiền trong khi đi. Đi không để đến đâu, mà để có mặt trọn vẹn trong từng bước. Tôi thấy nó rất gần với tinh thần của yoga: thân chuyển động, hơi thở dẫn đường, tâm ở lại với hiện tại.'],
+['h','Hai cách đi, một con đường'],
+['p','Bây giờ tôi có hai kiểu đi. Những hôm đi nhanh để tim phổi làm việc, giúp cơ thể khỏe hơn. Và những hôm đi chậm để tâm lắng xuống. Cả hai đều cần. Yoga trên thảm và đi bộ trên đường bổ sung cho nhau như hai bàn chân luân phiên bước.']]},
+{id:'ru-ban',img:'img/caycau.jpg',t:'doi',title:'Rủ một người bạn cùng tập',lede:'Tập một mình cho tôi sự tĩnh lặng. Tập cùng bạn cho tôi sự bền bỉ, và cả những tiếng cười.',body:[
+['p','Phần lớn thời gian tôi tập một mình. Nhưng có một giai đoạn, tôi rủ một người bạn cùng tuổi tập chung mỗi tuần một buổi. Bạn tôi đau lưng đã lâu, ngại đến phòng tập vì sợ không theo kịp những người trẻ.'],
+['h','Chia sẻ những điều mình đã vấp'],
+['p','Những buổi tập ấy rất chậm. Tôi chỉ cho bạn những điều mình đã học, và quan trọng hơn, những lỗi mình từng mắc: đừng ép, đừng nín thở, gối đừng đổ vào trong, lưng đừng cong khi gập. Nói ra rồi tôi mới thấy mình hiểu rõ hơn. Chỉ cho người khác, hóa ra, là cách học tốt nhất.'],
+['h','Bền bỉ nhờ có nhau'],
+['p','Có những tuần tôi lười, nhưng vì đã hẹn bạn nên vẫn trải thảm. Có những hôm bạn chán, tôi kể bạn nghe lưng mình đã đỡ thế nào. Chúng tôi giữ nhau ở lại với việc tập, như hai người leo núi buộc chung một sợi dây.'],
+['h','Một sân chơi nhỏ'],
+['p','Đó cũng là lý do tôi làm trang này. Tôi mong nó như một sân chơi nhỏ, nơi những người cùng tuổi tìm thấy nhau, cùng tập chậm, cùng chia sẻ những bỡ ngỡ. Không ai phải giỏi hơn ai. Chỉ cần cùng nhau đi tiếp.']]},
+{id:'hanh-ly',img:'img/caugach.jpg',t:'doi',title:'Mang yoga theo trong hành lý',lede:'Những chuyến đi xa từng phá vỡ thói quen tập của tôi. Rồi tôi học cách mang yoga theo mà không cần mang tấm thảm.',body:[
+['p','Mỗi lần đi xa, nhịp sống bị đảo lộn: giờ giấc khác, chỗ ở lạ, ngồi xe, ngồi máy bay nhiều giờ. Những ngày đầu tôi thường bỏ tập, rồi trở về thấy lưng cứng, người nặng nề, mất cả tuần mới lấy lại nhịp.'],
+['h','Thu gọn bài tập'],
+['p','Tôi soạn cho mình một bài tập du lịch chỉ mười phút, không cần thảm: ngồi thở bụng trên giường, cong – võng lưng trên ghế, đứng tư thế Núi, nâng gót, vặn người nhẹ, gác chân lên tường phòng nghỉ. Một chiếc khăn tắm gấp lại là đủ làm đệm.'],
+['h','Trên những chặng đường dài'],
+['p','Ngồi lâu trên xe hay máy bay, tôi nâng – hạ gót chân, xoay cổ chân, thu cằm, nhún vai. Cứ khoảng một tiếng lại đứng dậy đi lại nếu được. Bắp chân co bóp giúp máu ở chân trở về, đến nơi chân đỡ nặng và đỡ phù hơn.'],
+['h','Nơi nào cũng có đất trời'],
+['p','Điều đẹp nhất của việc mang yoga theo là được tập ở những nơi mới: một buổi sáng trên ban công nhìn ra núi, một buổi chiều bên bờ hồ lạ. Ở đâu cũng có đất để đứng, có trời để thở. Ở đâu, yoga cũng là nhà.']]},
+{id:'ahimsa',img:'img/meobo.jpg',t:'hoc',title:'Ahimsa: không gây hại, bắt đầu từ chính mình',lede:'Nguyên tắc đầu tiên trong tám nhánh của yoga là không gây hại. Tôi mất nhiều năm mới hiểu nó cũng dành cho chính cơ thể mình.',body:[
+['p','Trong Bát chi yoga của Patanjali, nhánh đầu tiên là Yama, những điều nên tránh trong cách sống, và điều đứng đầu là ahimsa: không gây hại. Lần đầu đọc, tôi nghĩ ngay đến việc không làm tổn thương người khác, không sát sinh. Một nguyên tắc đạo đức đẹp, nhưng có vẻ xa với chuyện tập tư thế.'],
+['h','Ahimsa trên thảm'],
+['p','Rồi qua những lần đau vì cố quá sức, tôi bắt đầu nhìn ahimsa khác đi. Ép cơ thể vào một tư thế nó chưa sẵn sàng, chịu đựng cái đau để có hình thức đẹp, đó cũng là gây hại. Gây hại cho chính mình, nhân danh sự cố gắng.'],
+['h','Ahimsa trong lời nói với chính mình'],
+['p','Ahimsa còn ở trong những lời ta nói thầm với bản thân. “Sao mình cứng thế.” “Sao mình kém thế.” “Già rồi còn tập làm gì.” Những câu ấy cũng là một kiểu bạo lực, lặng lẽ mà dai dẳng. Tôi đang học cách nói với mình dịu dàng hơn, như nói với một người bạn đang tập cùng.'],
+['h','Không gây hại không có nghĩa là không làm gì'],
+['p','Ahimsa không phải là lười biếng hay né tránh. Không vận động cũng gây hại cho cơ thể: cơ teo đi, khớp cứng lại, xương thưa dần. Ahimsa là tìm con đường ở giữa: đủ để cơ thể mạnh lên, nhưng không quá để nó tổn thương. Con đường giữa ấy, mỗi người phải tự tìm, mỗi ngày.']]},
+{id:'biet-du',img:'img/nhansu.jpg',t:'hoc',title:'Biết đủ trên tấm thảm',lede:'Santosha, biết đủ, là một trong những điều yoga khuyên ta vun đắp. Trên thảm tập, tôi học biết đủ với cơ thể của từng ngày.',body:[
+['p','Trong nhánh thứ hai của Bát chi là Niyama, những điều nên vun đắp, có santosha: sự bằng lòng, biết đủ. Không phải buông xuôi, mà là bình an với những gì đang có, trong khi vẫn tiếp tục bước đi.'],
+['h','Một ngày thăng bằng kém'],
+['p','Có hôm tôi đứng tư thế Cây mà chân cứ lảo đảo, dù tuần trước còn đứng vững. Ngày trước tôi sẽ bực bội, cố mãi cho bằng được. Giờ tôi mỉm cười, đặt tay lên tường, và chấp nhận rằng hôm nay cơ thể mình là thế. Có thể tôi ngủ ít, có thể tôi đang lo nghĩ. Cơ thể chỉ đang nói thật.'],
+['h','Đủ không có nghĩa là dừng'],
+['p','Biết đủ không có nghĩa là thôi tập, thôi tiến bộ. Nó có nghĩa là không để cái “chưa đủ” lấy mất niềm vui của hôm nay. Tôi vẫn mong lưng khỏe hơn, thăng bằng tốt hơn, nhưng tôi không cần chờ đến lúc đó mới được hài lòng.'],
+['h','Ra khỏi tấm thảm'],
+['p','Santosha theo tôi ra khỏi tấm thảm: biết đủ với một bữa cơm giản dị, một buổi chiều yên ả, một cơ thể còn đi lại được. Ở tuổi trung niên, khi đã thấy nhiều điều mất đi, biết đủ với những gì còn lại là một cách sống an vui.']]},
+{id:'moi-ngay-mot-co-the',img:'img/tranganh.jpg',t:'hoc',title:'Mỗi ngày một cơ thể khác',lede:'Kinh Yoga nói tâm được làm lắng nhờ hai điều: tập luyện bền bỉ và không bám chấp. Tôi hiểu điều ấy qua chính sự đổi thay của cơ thể mỗi ngày.',body:[
+['p','Có một câu tôi rất thích trong Kinh Yoga (câu I.12): tâm được làm lắng nhờ <i>abhyasa</i> và <i>vairagya</i>, tức là tập luyện bền bỉ và không bám chấp. Hai điều nghe như ngược nhau: một bên là kiên trì, một bên là buông bỏ. Tôi mất khá lâu mới thấy chúng đi cùng nhau.'],
+['h','Không có hai buổi tập giống nhau'],
+['p','Sáng nay lưng tôi mềm, chiều mai có thể cứng. Hôm qua thăng bằng tốt, hôm nay lảo đảo. Mùa lạnh khớp kêu nhiều hơn mùa nóng. Cơ thể không phải cỗ máy cho cùng một kết quả mỗi lần. Nó như dòng sông, mỗi lần ta bước xuống đã là một dòng nước khác.'],
+['h','Bền bỉ mà không bám chấp'],
+['p','Abhyasa nhắc tôi trải thảm mỗi ngày, dù hôm đó thế nào. Vairagya nhắc tôi đừng bám vào kết quả: đừng buồn khi hôm nay kém hơn hôm qua, đừng tự mãn khi hôm nay giỏi hơn. Cứ tập, rồi buông. Cứ tập, rồi buông.'],
+['h','Bài học cho tuổi trung niên'],
+['p','Có lẽ đây là bài học quý nhất cho tuổi chúng ta. Cơ thể sẽ còn thay đổi, có những điều không lấy lại được. Nếu bám vào hình ảnh cũ, ta sẽ khổ. Nhưng nếu vẫn bền bỉ chăm sóc nó mỗi ngày, và đón nhận nó như nó là, thì ngày nào cũng là một ngày tốt để tập.']]},
+{id:'nhin-lai',img:'img/ngoitho.jpg',t:'hoc',title:'Nhìn lại những năm tháng trên thảm',lede:'Từ buổi sáng đầu tiên trải tấm thảm mỏng ra giữa phòng đến hôm nay đã mấy năm trời. Tôi ngồi lại, nhìn những gì yoga đã cho, và những gì nó đã lấy đi.',body:[
+['p','Mấy năm không dài so với một đời người, nhưng đủ để tôi thấy rõ những thay đổi. Lưng ít mỏi hơn. Vai biết buông hơn. Đứng dậy khỏi ghế nhẹ nhàng hơn. Những ngày tập đều, giấc ngủ sâu hơn. Không có điều gì kỳ diệu, chỉ là những cải thiện nhỏ, chồng lên nhau qua từng ngày.'],
+['h','Những gì yoga đã lấy đi'],
+['p','Yoga cũng lấy đi của tôi vài thứ. Lấy đi niềm tin rằng cố gắng nhiều hơn luôn tốt hơn. Lấy đi thói quen so sánh mình với người khác. Lấy đi mong muốn có những tư thế đẹp để khoe. Ban đầu mất những thứ ấy tôi hơi tiếc. Giờ thì tôi biết đó là những gánh nặng được đặt xuống.'],
+['h','Điều tôi ước mình biết sớm hơn'],
+['p','Nếu được nói với chính mình của ngày đầu tiên, tôi sẽ nói: hãy chậm lại. Hãy học thở trước khi học tư thế. Hãy dùng ghế, dùng tường, dùng gạch mà không ngại. Hãy dừng ở điểm căng, đừng đi đến điểm đau. Và hãy kiên nhẫn, vì những thay đổi thật sự đến rất chậm.'],
+['h','Con đường còn tiếp'],
+['p','Tôi không biết những năm tới cơ thể mình sẽ ra sao. Có thể có thêm những cơn đau mới, những giới hạn mới. Nhưng tôi biết mình vẫn sẽ trải thảm mỗi sáng. Không phải để chống lại tuổi tác, mà để đi cùng nó, nhẹ nhàng, tự nhiên như hơi thở.']]}
+];
+POSTS.sort((a,b)=>Object.keys(GT).indexOf(a.t)-Object.keys(GT).indexOf(b.t));
+function vGocNhin(){return`<section class="vhead">${pimg('img/bosong.jpg','60% center')}<div class="shade"></div><div class="wrap"><p class="kicker">Góc nhìn</p><h1>Ghi chép trên thảm tập</h1><p>Những điều đọc được, chiêm nghiệm được và viết lại từ góc nhìn của một người trung niên đến với yoga: chậm rãi, thật lòng, như lời tâm tình của một người bạn cùng đi trên con đường ấy.</p></div></section>
+<section class="band"><div class="wrap"><p class="kicker">${POSTS.length} bài viết · sáu chặng</p><div class="chips" id="gnf" style="margin:0 0 22px"><button class="chip on" data-t="">Tất cả</button>${Object.entries(GT).map(([k,v])=>`<button class="chip" data-t="${k}">${v}</button>`).join('')}</div><div class="posts">${POSTS.map(p=>`<a class="post" data-t="${p.t}" href="#bv-${p.id}"><div class="ph" style="aspect-ratio:16/9">${pimg(p.img)}</div><div class="pt"><small>${GT[p.t]}</small><h3>${p.title}</h3><p>${p.lede}</p><span class="more">Đọc tiếp →</span></div></a>`).join('')}
+<div class="post post-empty"><div><span class="seal" style="width:40px;height:40px;font-size:22px">息</span><h3>Bài viết tiếp theo đang được chắp bút</h3><p>Những trải nghiệm, những lần tập sai và điều rút ra sẽ lần lượt được ghi lại ở đây.</p></div></div></div></div></section>`}
+function vPost(p){return`<section class="vhead">${pimg(p.img,'70% center')}<div class="shade"></div><div class="wrap"><a class="back" href="#goc-nhin">← Góc nhìn</a><p class="kicker">${GT[p.t]} · Bài ${POSTS.indexOf(p)+1}/${POSTS.length}</p><h1>${p.title}</h1><p>${p.lede}</p></div></section>
+<section class="band"><article class="wrap art">${p.body.map(b=>b[0]==='h'?`<h2>${b[1]}</h2>`:b[0]==='q'?`<blockquote>${b[1]}</blockquote>`:`<p>${b[1]}</p>`).join('')}${p.note?`<p class="ev">${p.note}</p>`:''}${pnav(p)}</article></section>`}
+function pnav(p){const i=POSTS.indexOf(p),a=POSTS[i-1],b=POSTS[i+1];return`<nav class="pnav">${a?`<a href="#bv-${a.id}"><small>← Bài trước</small>${a.title}</a>`:'<span></span>'}${b?`<a href="#bv-${b.id}" style="text-align:right"><small>Bài tiếp →</small>${b.title}</a>`:'<span></span>'}</nav>`}
+
+/* ============ CỬA HÀNG ============ */
+/* Điền số Zalo tư vấn vào zalo, và link tiếp thị Shopee vào link của từng món. Có link là nút mua tự hiện. */
+const SHOPCFG={zalo:''};
+const SHOP=[
+{dc:'tham',name:'Thảm tập TPE 8 mm',price:'',link:'',spec:'TPE hoặc cao su tự nhiên, dày 6–8 mm, dài từ 183 cm, không mùi hắc.',why:'Đỡ đầu gối và cổ tay khi quỳ, bám sàn để không trượt ngã. Món nên có đầu tiên.'},
+{dc:'gach',name:'Gạch tập EVA (bộ 2 viên)',price:'',link:'',spec:'Xốp EVA mật độ cao, khoảng 23 × 15 × 7,5 cm, ấn mạnh không lún.',why:'Đỡ tay, đỡ trán, đỡ hông để vào tư thế đúng mà không phải ép người.'},
+{dc:'day',name:'Dây tập cotton',price:'',link:'',spec:'Cotton dày, dài 1,8–2,5 m, khóa kim loại chắc.',why:'Như cánh tay nối dài: với tới bàn chân, mở vai mà không phải cúi gập lưng.'},
+{dc:'goi',name:'Gối ôm tập yoga (bolster)',price:'',link:'',spec:'Dài 60–70 cm, ruột chắc không xẹp, vỏ cotton tháo giặt được.',why:'Đỡ cơ thể trong các tư thế nghỉ, nằm mở ngực, thư giãn cuối buổi.'},
+{dc:'bong',name:'Bóng mềm pilates nhỏ',price:'',link:'',spec:'Đường kính 20–25 cm, bơm vừa, bề mặt nhám.',why:'Kẹp giữa hai gối để đánh thức cơ đùi trong, cơ sàn chậu, giữ gối thẳng hàng.'},
+{dc:'tham',name:'Bộ khởi đầu: thảm + 2 gạch + dây',price:'',link:'',spec:'Ba món cơ bản đóng chung một hộp.',why:'Người mới không phải tự chọn từng món: có đủ để tập toàn bộ bài 22 phút buổi sáng.'}
+];
+function vCuaHang(){const z=SHOPCFG.zalo.trim(),open=SHOP.some(p=>p.link)||!!z;
+const btns=p=>`<div class="sp-btns">${p.link?`<a class="btn fill" href="${p.link}" target="_blank" rel="noopener">Xem trên Shopee</a>`:'<span class="btn dis" aria-disabled="true">Sắp mở bán</span>'}${z?`<a class="btn" href="https://zalo.me/${z}" target="_blank" rel="noopener">Hỏi qua Zalo</a>`:''}</div>`;
+return`<section class="vhead">${pimg('img/caugach.jpg','60% center')}<div class="shade"></div><div class="wrap"><p class="kicker">Cửa hàng</p><h1>Dụng cụ cho những buổi tập hiền lành</h1><p>Chỉ những món thật sự cần cho các bài tập trên trang, chọn theo tiêu chí an toàn cho người trung niên: êm khớp, chống trượt, dễ dùng.</p></div></section>
+<section class="band"><div class="wrap">${open?'':'<div class="shop"><div><b style="font:600 19px Lora,serif">Cửa hàng đang chuẩn bị mở</b><p style="margin:4px 0 0">Các món dưới đây đang được chọn lọc. Khi mở bán, mỗi món sẽ có nút mua ngay tại đây.</p></div><a class="btn" href="#dung-cu">Đọc cách chọn dụng cụ</a></div>'}
+<div class="eq">${SHOP.map(p=>{const d=DC[p.dc];const ex=Object.keys(P).filter(id=>P[id].dc.includes(p.dc)).slice(0,3);return`<div class="box"><svg viewBox="0 0 160 110" aria-hidden="true">${d.ico}</svg><h3 style="margin:0">${p.name}</h3><p class="sp-price">${p.price||'Giá đang cập nhật'}</p><p style="margin:0 0 8px"><b>Nên chọn:</b> ${p.spec}</p><p style="margin:0">${p.why}</p>${ex.length?`<div class="chips">${ex.map(id=>`<a class="chip" href="#dt-${id}">${P[id].vi}</a>`).join('')}</div>`:''}${btns(p)}</div>`}).join('')}</div></div></section>
+<section class="band" style="background:var(--soft)"><div class="wrap"><h2>Mua thế nào</h2><div class="pill3"><div><b>1. Chọn món</b>Đọc phần “Nên chọn” và các bài tập dùng món đó để biết mình có thật sự cần.</div><div><b>2. Đặt hàng</b>Bấm “Xem trên Shopee” để mua ngay trên sàn, hoặc “Hỏi qua Zalo” để được tư vấn trước.</div><div><b>3. Nhận hàng và tập</b>Mở lại trang này, vào bài tập có dùng món đó và tập theo từng bước có hình.</div></div>
+${z?`<p style="margin-top:22px">Zalo tư vấn: <b>${z}</b></p>`:''}<p class="disc" style="margin-top:22px">Một số nút mua là liên kết tiếp thị: khi bạn mua qua đó, trang nhận một khoản hoa hồng nhỏ từ sàn, giá bạn trả không đổi. Dụng cụ giúp tập đúng và an toàn hơn, không thay thế việc khám và điều trị của bác sĩ.</p></div></section>`}
+
+/* ============ ĐỒNG HỒ TẬP ============ */
+let PL=null;
+function chime(){try{if(!PL.ac)return;const o=PL.ac.createOscillator(),g=PL.ac.createGain();o.type='sine';o.frequency.value=528;g.gain.setValueAtTime(.0001,PL.ac.currentTime);g.gain.exponentialRampToValueAtTime(.25,PL.ac.currentTime+.02);g.gain.exponentialRampToValueAtTime(.0001,PL.ac.currentTime+2.2);o.connect(g).connect(PL.ac.destination);o.start();o.stop(PL.ac.currentTime+2.3)}catch(e){}}
+function plShow(){const [id,t]=PL.list[PL.i],p=P[id];$('#plFig').innerHTML=`<div class="ph" style="aspect-ratio:3/2">${photo(id)}</div>`+fig(p.f,'',p.vi);$('#plName').textContent=(PL.i+1)+'. '+p.vi;$('#plTime').textContent=mmss(PL.rem);$('#plProg').style.width=(100-PL.rem/t*100)+'%';
+$('#plCues').innerHTML=p.st.map(s=>`<li>${s[0]}</li>`).join('');document.querySelectorAll('#plList li').forEach((li,j)=>li.classList.toggle('on',j===PL.i));$('#plPlay').textContent=PL.run?'Tạm dừng':(PL.rem<t?'Tiếp tục':'Bắt đầu')}
+function plGo(i){PL.i=Math.max(0,Math.min(PL.list.length-1,i));PL.rem=PL.list[PL.i][1];plShow()}
+function plTick(){if(!PL||!PL.run)return;PL.rem--;if(PL.rem<=0){chime();if(PL.i<PL.list.length-1){plGo(PL.i+1)}else{PL.run=false;clearInterval(PL.tm);$('#plName').textContent='Hoàn thành. Cảm ơn bạn đã dành thời gian cho chính mình.';$('#plTime').textContent='0:00';$('#plPlay').textContent='Tập lại';PL.i=0;PL.rem=PL.list[0][1];PL.done=true;return}}plShow()}
+function plInit(list){if(PL&&PL.tm)clearInterval(PL.tm);PL={list,i:0,rem:list[0][1],run:false,tm:null,ac:PL&&PL.ac};plShow();
+$('#plPlay').onclick=()=>{try{if(!PL.ac)PL.ac=new (window.AudioContext||window.webkitAudioContext)();PL.ac.resume&&PL.ac.resume()}catch(e){}if(PL.done){PL.done=false;plGo(0)}PL.run=!PL.run;clearInterval(PL.tm);if(PL.run)PL.tm=setInterval(plTick,1000);plShow()};
+$('#plPrev').onclick=()=>plGo(PL.i-1);$('#plNext').onclick=()=>plGo(PL.i+1);
+document.querySelectorAll('#plList li').forEach(li=>li.onclick=()=>plGo(+li.dataset.i))}
+
+/* ============ ĐỊNH TUYẾN ============ */
+function route(){if(PL&&PL.tm){clearInterval(PL.tm);PL.run=false}
+let h=location.hash.slice(1)||'trang-chu';if(h==='bai-rieng'){return}
+const home=$('#v-home'),dyn=$('#v-dyn');let html='',nav='';
+if(h==='trang-chu'){home.hidden=false;dyn.hidden=true;nav='trang-chu'}
+else{home.hidden=true;dyn.hidden=false;
+if(h==='benh'){html=vBenhList();nav='benh'}
+else if(h.startsWith('benh-')){const i=B.findIndex(b=>'benh-'+b.id===h);html=i>=0?vBenh(B[i],i):vBenhList();nav='benh'}
+else if(h==='dong-tac'){html=vDongTac();nav='dong-tac'}
+else if(h.startsWith('dt-')&&P[h.slice(3)]){html=vPose(h.slice(3));nav='dong-tac'}
+else if(h==='bai-tap'){html=vBaiTap(routineDefault,'Bài tập buổi sáng 22 phút','Một trình tự nhẹ nhàng cho mọi người: thở, làm ấm cột sống, xây sức mạnh và thăng bằng, rồi thư giãn.');nav='bai-tap'}
+else if(h.startsWith('tap-')){const b=B.find(b=>'tap-'+b.id===h);if(b){html=vBaiTap(b.ds,'Bài tập hỗ trợ sức khỏe: '+b.vi.toLowerCase(),'Trình tự dành riêng, có lời nhắc từng bước. Đọc kỹ phần lưu ý của mục này trước khi bắt đầu.');}nav='benh'}
+else if(h==='an-toan'){html=vAnToan();nav='an-toan'}
+else if(h==='dung-cu'){html=vDungCu();nav='dung-cu'}
+else if(h==='cua-hang'){html=vCuaHang();nav='cua-hang'}
+else if(h==='coi-nguon'){html=vCoiNguon();nav='coi-nguon'}
+else if(h==='goc-nhin'){html=vGocNhin();nav='goc-nhin'}
+else if(h.startsWith('bv-')&&POSTS.find(p=>'bv-'+p.id===h)){html=vPost(POSTS.find(p=>'bv-'+p.id===h));nav='goc-nhin'}
+else{home.hidden=false;dyn.hidden=true;nav='trang-chu'}
+if(html)dyn.innerHTML=html}
+document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+nav));
+window.scrollTo(0,0);
+if(h==='bai-tap')plInit(routineDefault);
+if(h.startsWith('tap-')){const b=B.find(b=>'tap-'+b.id===h);if(b)plInit(b.ds)}
+if(h==='goc-nhin'){document.querySelectorAll('#gnf .chip').forEach(c=>c.onclick=()=>{const t=c.dataset.t;document.querySelectorAll('#gnf .chip').forEach(x=>x.classList.toggle('on',x===c));document.querySelectorAll('.posts .post[data-t]').forEach(p=>p.hidden=!!t&&p.dataset.t!==t)})}
+if(h==='dong-tac'){let g='',q='';const upd=()=>{$('#lib').innerHTML=vLib(g,q)};$('#q').oninput=e=>{q=e.target.value;upd()};document.querySelectorAll('#flt .chip').forEach(c=>c.onclick=()=>{g=c.dataset.g;document.querySelectorAll('#flt .chip').forEach(x=>x.classList.toggle('on',x===c));upd()})}
+}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href="#bai-rieng"]');if(a){e.preventDefault();const t=document.getElementById('bai-rieng');t&&t.scrollIntoView({behavior:'smooth'})}});
+
+/* ============ TRANG CHỦ ============ */
+{const hs=$('.hero .scene');if(hs)hs.outerHTML=scene('sen',3,true).replace('class="sc"','class="scene"');}
+{const G2=[['img/chienbinh2.jpg','Biển lúc bình minh','Mở rộng vòng tay, hít đầy lồng ngực.'],['img/hero.jpg','Hồ sen buổi sớm','Ngồi yên, mười hơi thở bụng trước khi bắt đầu ngày mới.'],['img/cay.jpg','Rừng thông mờ sương','Đứng như một cái cây: rễ bám đất, ngọn vươn trời.'],['img/nui.jpg','Đồi ruộng bậc thang','Đứng vững trên đôi chân, nhìn xa, thở chậm.'],['img/ngoitho.jpg','Hiên nhà nhìn ra núi','Một tay trên ngực, một tay trên bụng — lắng nghe hơi thở.'],['img/tranganh.jpg','Sông núi đá vôi','Mặt nước lặng, lòng cũng lặng.'],['img/hoanghon.jpg','Đồi chiều hoàng hôn','Cuối ngày ngồi bên nhau, buông bỏ những mỏi mệt.'],['img/bosong.jpg','Bờ sông sớm mai','Những bước chân chậm rãi, đều như hơi thở.']];
+$('#gal').innerHTML=G2.map((g,i)=>`<figure class="gi"><div class="ph">${g[0].startsWith('img/')?pimg(g[0]):scene(g[0],101+i*7,true,g[3]||undefined)}</div><figcaption><b>${g[1]}</b>${g[2]}</figcaption></figure>`).join('');
+const row=$('#gal'),step=()=>row.querySelector('.gi').offsetWidth+16;$('#galP').onclick=()=>row.scrollBy({left:-step(),behavior:'smooth'});$('#galN').onclick=()=>row.scrollBy({left:step(),behavior:'smooth'});
+row.addEventListener('keydown',e=>{if(e.key==='ArrowRight')row.scrollBy({left:step()});if(e.key==='ArrowLeft')row.scrollBy({left:-step()})});}
+$('#footB').innerHTML=B.map(b=>`<li><a href="#benh-${b.id}">${b.vi}</a></li>`).join('');
+$('#homeTiles').innerHTML=B.map((b,i)=>`<a class="tile" href="#benh-${b.id}"><span class="sc" style="position:relative;display:block">${condImg(b,30+i)}</span><div class="tt"><b>${b.vi}</b><span>${b.one}</span></div></a>`).join('');
+$('#homeBreathFig').innerHTML=`<div style="background:var(--soft);border-radius:18px;padding:16px">${fig('ghetay','94 66 106 66','Ngồi thở bụng')}</div>`;
+{let on=false,tm=null;const lbl=$('#breathLbl'),sub=$('#breathSub'),btn=$('#breathBtn'),rings=btn.querySelectorAll('.rg');
+const cycle=()=>{lbl.textContent='Hít vào…';tm=setTimeout(()=>{lbl.textContent='Thở ra…';tm=setTimeout(cycle,6000)},4000)};
+btn.onclick=()=>{on=!on;clearTimeout(tm);if(on){rings.forEach(r=>{r.style.animation='none';void r.offsetWidth;r.style.animation=''});cycle();sub.textContent='Bấm lần nữa để dừng'}else{lbl.textContent='Thở cùng tôi';sub.textContent='Hít 4 nhịp – thở ra 6 nhịp'}}}
+
+window.addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
